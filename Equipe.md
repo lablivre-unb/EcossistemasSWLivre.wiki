@@ -20,7 +20,7 @@
 
 ## DevOps
 1. Luan
-1. Jhonatan
+1. Jonathan
 
 ## Design
 1. Peter
