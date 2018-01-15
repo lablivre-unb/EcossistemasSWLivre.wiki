@@ -1,0 +1,39 @@
+## Chatbot
+1. Matheus Farias
+1. Felipe Duerno
+1. Matheus Miranda
+1. Izabela
+1. Eduardo Nunes
+
+## API
+1. Marcos Ronaldo
+1. Luciano
+1. Joenio Costa
+1. Edson Ma
+1. Fábio Teixera
+1. Victor Navarro
+1. Bruna Pinos
+1. Joao Guilherme
+1. Marlon
+1. Arthur Temporim
+1. Alexandre Torres
+
+## DevOps
+1. Luan
+1. Jhonatan
+
+## Design
+1. Peter
+1. Rodrigo Maia
+1. _novo bolsista 1_
+1. _novo bolsista 2_
+
+## Coordenação
+1. Alê Gomes (?)
+1. Carla Rocha
+1. Fábio Mendes
+1. Lilian
+
+## Pesquisa
+1. Paulo Meirelles
+1. Hilmer Neri
