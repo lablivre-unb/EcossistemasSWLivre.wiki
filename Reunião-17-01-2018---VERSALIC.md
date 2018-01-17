@@ -15,9 +15,9 @@ Hora: 11h - 12h
   o que ocorre nestas etapas?
 * Levantar os principais indicadores junto ao Minc, qual informação
   é importante? No primeiro momento será sefic
-
 * Responsável: Maia, Joenio, Edson, Ronaldo
 * Quando: semana do dia 22
+* Carla enviou email para marcelo com todos em cópia solicitando uma data para a reunião
 
 #### Outras questões
 
