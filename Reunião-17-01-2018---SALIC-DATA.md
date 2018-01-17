@@ -1,3 +1,6 @@
+* Presentes: Carla, Maia, Ronaldo, Fabio, Joenio, Felipe, Luciano, Matheus M., Matheus F.
+* Hora: 15h - 16h
+
 Objetivo geral:
 Realizar inferências sobre as propostas, proponentes, etc do SALIC
 
