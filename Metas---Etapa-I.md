@@ -1,9 +1,10 @@
-# Planejamento Estratégico Etapa 1 
+# Planejamento Estratégico Etapa I
+
 Planejamento referente à Etapa I do projeto (Novembro 2017 à Janeiro 2018)
 
-1. Levantamento de necessidades Etapa 1 - Nitai + time Lappis - 07/11
-2. Proposta Planejamento Estratégico Etapa 1- Time Lappis - 14/11
-3. Aprovação Planejamento Estratégico Etapa 1 - Time Lappis + Time MinC - 22/11
+1. Levantamento de necessidades Etapa I - Nitai + time Lappis - 07/11
+2. Proposta Planejamento Estratégico Etapa I- Time Lappis - 14/11
+3. Aprovação Planejamento Estratégico Etapa I - Time Lappis + Time MinC - 22/11
 
 ## Metas Estratégicas
 
