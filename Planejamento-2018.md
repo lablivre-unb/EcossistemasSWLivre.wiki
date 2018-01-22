@@ -1,3 +1,5 @@
+**ATENÇÃO: [conteúdo movido para o planejamento e metas da Etapa II](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Metas---Etapa-II)**
+
 # Planejamento 2018/2019
 
 ## BOT Rouana
