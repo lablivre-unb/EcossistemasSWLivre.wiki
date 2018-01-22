@@ -5,14 +5,12 @@ Planejamento referente à Etapa I do projeto (Novembro 2017 à Janeiro 2018)
 2. Proposta Planejamento Estratégico Etapa 1- Time Lappis - 14/11
 3. Aprovação Planejamento Estratégico Etapa 1 - Time Lappis + Time MinC - 22/11
 
-
-
 ## Metas Estratégicas
 
 *   Primeiros passos para transformar software culturais para dinâmica de práticas colaborativas e aberta
 *   Desburocratizar o acesso à lei Rouanet (proposta) 
 
-## Épicas
+## Épicas
 
 * Avaliar sociabilidade de software culturais ao ecossistema de SWL
 * Começar cultura de entrega contínua de SW
