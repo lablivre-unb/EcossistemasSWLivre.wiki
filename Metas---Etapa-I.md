@@ -1,8 +1,8 @@
 # Planejamento Estratégico Etapa 1 (Novembro 2017 à Janeiro 2018)
 
-1º - Levantamento de necessidades Etapa 1 - Nitai + time Lappis - 07/11
-2º - Proposta Planejamento Estratégico Etapa 1- Time Lappis - 14/11
-3º - Aprovação Planejamento Estratégico Etapa 1 - Time Lappis + Time MinC - 22/11
+1. Levantamento de necessidades Etapa 1 - Nitai + time Lappis - 07/11
+2. Proposta Planejamento Estratégico Etapa 1- Time Lappis - 14/11
+3. Aprovação Planejamento Estratégico Etapa 1 - Time Lappis + Time MinC - 22/11
 
 
 
@@ -19,7 +19,7 @@
 
 ## Features
 * Avaliar sociabilidade de software culturais ao ecossistema de SWL
-- [] diagnóstico do repositório para a comunidade (mapas)
+- [ ] diagnóstico do repositório para a comunidade (mapas)
 [ ] prognóstico do repositório para a comunidade (mapas)
 [ ] diagnóstico do repositório para a comunidade (salic-br)
 [ ] prognóstico do repositório para a comunidade (salic-br)
