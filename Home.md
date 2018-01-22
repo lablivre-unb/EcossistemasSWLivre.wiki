@@ -1,8 +1,9 @@
 # Ecossistemas de Software Livre
 
-* [Plano de Trabalho Completo](https://github.com/lappis-unb/EcossistemasSWLivre/tree/master/plano-de-trabalho)
+* [Plano de Trabalho Completo](https://github.com/lappis-unb/EcossistemasSWLivre/blob/master/plano-de-trabalho/plano-minc.pdf)
 * [[Metas e objetivos do projeto|Metas]]
 * [[Metas e objetivos do projeto - Etapa I|Metas---Etapa-I]]
+* [Material Entrega I (relatório, anexos, aprensetação etc)](https://github.com/lappis-unb/EcossistemasSWLivre/tree/master/Relatorios/R1)
 
 ## Equipe
 
