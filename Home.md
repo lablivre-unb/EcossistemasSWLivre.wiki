@@ -6,7 +6,7 @@
 ## Equipe
 
 * [[Equipe]] ([google docs](https://docs.google.com/spreadsheets/d/1fwVpBOp1cfotRP6j9SUZGDSEPuDjGL67LqG5eXvB6Yw/edit?ts=59de3ef1))
-* Horários: https://docs.google.com/spreadsheets/d/1rarZKro9gHjja13GdhZDMm4jAuso4DVTAD6dFe5wHpA/edit#gid=413568575
+* [Horários de presença no Lappis](https://docs.google.com/spreadsheets/d/1rarZKro9gHjja13GdhZDMm4jAuso4DVTAD6dFe5wHpA/edit#gid=413568575)
 * [Plano de Pesquisa Individual (PPI)](https://drive.google.com/drive/folders/0B4qnsyJHIkRkNlZYbXlld0FtdVU)
 
 ## Etapa I
