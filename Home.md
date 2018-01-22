@@ -2,9 +2,8 @@
 
 * [Plano de Trabalho Completo](https://github.com/lappis-unb/EcossistemasSWLivre/blob/master/plano-de-trabalho/plano-minc.pdf)
 * [[Metas e objetivos do projeto|Metas]]
-* [[Metas e objetivos do projeto - Etapa I|Metas---Etapa-I]]
-* [Material Entrega I (relatório, anexos, apresentação etc)](https://github.com/lappis-unb/EcossistemasSWLivre/tree/master/Relatorios/R1)
-
+* [[Metas e objetivos do projeto - Etapa I (Out 2017 à Jan 2018)|Metas---Etapa-I]]
+* [Material Acompanhamento Entrega I (relatório, anexos, apresentação etc)](https://github.com/lappis-unb/EcossistemasSWLivre/tree/master/Relatorios/R1)
 
 ## Equipe
 
