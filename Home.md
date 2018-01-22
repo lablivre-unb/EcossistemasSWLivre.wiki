@@ -2,8 +2,6 @@
 
 * [Plano de Trabalho Completo](https://github.com/lappis-unb/EcossistemasSWLivre/blob/master/plano-de-trabalho/plano-minc.pdf) (pdf)
 * [[Metas e objetivos do projeto|Metas]]
-* [[Metas e objetivos do projeto - Etapa I (Out 2017 à Jan 2018)|Metas---Etapa-I]]
-* [Material Acompanhamento Entrega I (relatório, anexos, apresentação etc)](https://github.com/lappis-unb/EcossistemasSWLivre/tree/master/Relatorios/R1)
 
 ## Equipe
 
@@ -12,18 +10,18 @@
 * Equipe: https://docs.google.com/spreadsheets/d/1fwVpBOp1cfotRP6j9SUZGDSEPuDjGL67LqG5eXvB6Yw/edit?ts=59de3ef1
 * Plano de Pesquisa Individual (PPI): https://drive.google.com/drive/folders/0B4qnsyJHIkRkNlZYbXlld0FtdVU
 
-## Desenvolvimento
+## Etapa 1
 
-* Taiga (Usado Entrega I): https://tree.taiga.io/project/lappis-ecossistema-software-livre/
+* [[Metas e objetivos do projeto - Etapa I (Out 2017 à Jan 2018)|Metas---Etapa-I]]
+* [Material Acompanhamento Entrega I (relatório, anexos, apresentação etc)](https://github.com/lappis-unb/EcossistemasSWLivre/tree/master/Relatorios/R1)
 
-### Releases e Sprints
+## Etapa 2
 
-* [[Release 1]]
-* [[Release 2]]
 * ...
 
-## Outros documentos
+## Links externos
 
+* Taiga (Usado durante a Etapa/Entrega I): https://tree.taiga.io/project/lappis-ecossistema-software-livre/
 * Relatório: https://hackmd.io/MYBhwEwJgMwQwLQEYDMTEBYDsA2YC4BWCfCDYAUzhQA4BOHGdIA=?both
 * Slides chatbot SALIC: https://docs.google.com/presentation/d/1hDU8vJ4Jmwn633UdEGVthBdpsLHAqLqvLkMeYRaFSYg/edit#slide=id.p
 * Lista (??????): http://dontpad.com/listaminc
