@@ -1,3 +1,5 @@
+# Metas Estratégicas
+
 ## Meta 1: Transformação de software legado em comunidades de software aberto
 
 Objetivos:
