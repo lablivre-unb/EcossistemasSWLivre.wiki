@@ -1,5 +1,6 @@
 # Ecossistemas de Software Livre
 
+* [Plano de Trabalho Completo](https://github.com/lappis-unb/EcossistemasSWLivre/tree/master/plano-de-trabalho)
 * [[Metas e objetivos do projeto|Metas]]
 * [[Metas e objetivos do projeto - Etapa I|Metas---Etapa-I]]
 
