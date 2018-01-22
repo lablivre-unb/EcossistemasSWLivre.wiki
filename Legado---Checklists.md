@@ -8,7 +8,7 @@ O template foi baseado em algumas referências:
 
 - Boas práticas padrão de comunidades de software livre: [https://opensource.guide](https://opensource.guide)
 - Artigos científicos:
-* Assessing the Health of Open Source Communities ([link](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=1631952))
+     * Assessing the Health of Open Source Communities ([link](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=1631952))
 
 # Projetos Avaliados
 
