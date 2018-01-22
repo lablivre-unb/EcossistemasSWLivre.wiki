@@ -3,7 +3,8 @@
 * [Plano de Trabalho Completo](https://github.com/lappis-unb/EcossistemasSWLivre/blob/master/plano-de-trabalho/plano-minc.pdf)
 * [[Metas e objetivos do projeto|Metas]]
 * [[Metas e objetivos do projeto - Etapa I|Metas---Etapa-I]]
-* [Material Entrega I (relatório, anexos, aprensetação etc)](https://github.com/lappis-unb/EcossistemasSWLivre/tree/master/Relatorios/R1)
+* [Material Entrega I (relatório, anexos, apresentação etc)](https://github.com/lappis-unb/EcossistemasSWLivre/tree/master/Relatorios/R1)
+
 
 ## Equipe
 
@@ -14,7 +15,7 @@
 
 ## Desenvolvimento
 
-* Taiga: https://tree.taiga.io/project/lappis-ecossistema-software-livre/
+* Taiga (Usado Entrega I): https://tree.taiga.io/project/lappis-ecossistema-software-livre/
 
 ### Releases e Sprints
 
