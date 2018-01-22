@@ -19,7 +19,7 @@
 
 ## Features
 * Avaliar sociabilidade de software culturais ao ecossistema de SWL
-[ ] diagnóstico do repositório para a comunidade (mapas)
+- [] diagnóstico do repositório para a comunidade (mapas)
 [ ] prognóstico do repositório para a comunidade (mapas)
 [ ] diagnóstico do repositório para a comunidade (salic-br)
 [ ] prognóstico do repositório para a comunidade (salic-br)
