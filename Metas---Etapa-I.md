@@ -12,24 +12,25 @@ Planejamento referente à Etapa I do projeto (Novembro 2017 à Janeiro 2018)
 
 ## Épicas
 
-* Avaliar sociabilidade de software culturais ao ecossistema de SWL
-* Começar cultura de entrega contínua de SW
-* Avaliação do fluxo de preenchimento de proposta
+1. Avaliar sociabilidade de software culturais ao ecossistema de SWL
+2. Começar cultura de entrega contínua de SW
+3. Avaliação do fluxo de preenchimento de proposta
 
 ## Features
-* Avaliar sociabilidade de software culturais ao ecossistema de SWL
+
+### 1. Avaliar sociabilidade de software culturais ao ecossistema de SWL
 - [x] diagnóstico do repositório para a comunidade (mapas)
 - [x] prognóstico do repositório para a comunidade (mapas)
 - [x] diagnóstico do repositório para a comunidade (salic-br)
 - [x] prognóstico do repositório para a comunidade (salic-br)
 
-* Começar cultura de entrega contínua de SW
+### 2. Começar cultura de entrega contínua de SW
 - [x] Criação de uma stack de desenvolvimento
 - [x] Criação do mecanismo de chatops que auxilie a equipe na gestão da infra-estrutura
 - [x] Criação de uma stack de análise Graylog para aferição da saúde dos serviços e da infra-estrutura.
 - [x] monitorar/visualizar o fluxo de trabalho da TI do MinC
 
-* Avaliação do fluxo de preenchimento de proposta
+### 3. Avaliação do fluxo de preenchimento de proposta
 - [x] Escolha das estratégias e ferramentas de Machine Learning para o chatbot
 - [x] Elaboração e implementação da interação inicial do chatbot para o portal da Lei Rouanet
 - [x] Treinamento e refinamento das informações e técnicas utilizadas no chatbot
