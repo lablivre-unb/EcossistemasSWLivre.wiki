@@ -1,6 +1,6 @@
 # Ecossistemas de Software Livre
 
-* [[Metas e objetivos do projeto - Etapa I|Metas]]
+* [[Metas e objetivos do projeto|Metas]]
 
 ## Equipe
 
