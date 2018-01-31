@@ -1,5 +1,3 @@
-# Agenda E1
-
 ## Outubro 2017
   * 02.10, segunda-feira: assinatura TED UnB/MinC
   * 16.10, segunda-feira: repasse financeiro
