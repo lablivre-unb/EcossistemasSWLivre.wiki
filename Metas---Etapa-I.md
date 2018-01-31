@@ -8,14 +8,15 @@ Planejamento referente à Etapa I do projeto (Outubro 2017 à Dezembro 2018)
 
 ## Metas Estratégicas
 
-*   Primeiros passos para transformar software culturais para dinâmica de práticas colaborativas e aberta ([meta estratégica 1](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Metas#meta-1-transforma%C3%A7%C3%A3o-de-software-legado-em-comunidades-de-software-aberto))
-*   Desburocratizar o acesso à lei Rouanet (proposta) 
+* Primeiros passos para transformar software culturais para dinâmica de práticas colaborativas e aberta ([meta estratégica 1](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Metas#meta-1-transforma%C3%A7%C3%A3o-de-software-legado-em-comunidades-de-software-aberto))
+* Desburocratizar o acesso à lei Rouanet (proposta) 
 
 ## Épicas
 
 1. Avaliar sociabilidade de software culturais ao ecossistema de SWL
 2. Começar cultura de entrega contínua de SW
 3. Avaliação do fluxo de preenchimento de proposta
+4. Escrever documentos de visão de cada frente de trabalho
 
 ## Features
 
