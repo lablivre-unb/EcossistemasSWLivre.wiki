@@ -1,7 +1,7 @@
 * Data: 31 de Janeiro de 2018
 * Hora: 10h ~ 11h
 
-# O QUE FOI BOM
+## O QUE FOI BOM
 
 * Houve bastante troca de conhecimento e compartilhamento de assuntos novos e interessantes, especialmente sobre Docker
 * A experiência de palestras e workshops foi muito bom, todos gostaram!
@@ -11,7 +11,7 @@
 * O Lappis conseguiu se renovar, com uma nova equipe, mesclado com membros antigos, a cultura e boas práticas se manteve, novos professores na liderança do laboratório mandando bem!
 * As palestrantes/pessoas externas visitando a FGA/Lappis proporcionou uma boa interação entre os alunos
 
-# O QUE PODE MELHORAR?
+## O QUE PODE MELHORAR?
 
 * Faltou planejamento em relação a palestras e workshops para manter a frequencia e continuidade
 * Planejar workshops com objetivos mais conservadores (mais atingíveis)
