@@ -23,9 +23,13 @@ A forma de treinamento do bot, inicialmente, será feita via arquivos de texto `
 
 Esta primeira meta do bot será feita utilizando o `hubot-natural` com o treinamento feito via texto YAML. Este bot será treinado com as dúvidas da ouvidoria da SEFIC. Esta será uma versão inicial que possui limitações devido a tecnologia que utiliza.
 
+O bot contará com um módulo interno de coleta de métricas para o acompanhamento de sua eficiência.
+
 ### Meta 2: Re-implementar o bot usando tecnologias mais "inteligentes"
 
 Nesta meta será feita um estudo de várias ferramentas de chatbot que estão no mercado. Para suprir as deficiências do `hubot-natural`. Após o estudo, será escolhida uma delas para ser implementada e testada. O teste será confrontado com os dados da primeira implementação, que já estará em uso.
+
+Além das melhorias no bot, será dado início ao desenvolvimento da interface gráfica para treinamento do mesmo.
 
 ### Meta 3: Adicionar bot no sistema salic para auxiliar preenchimento dos formulários
 
