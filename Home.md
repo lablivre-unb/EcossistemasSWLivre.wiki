@@ -10,6 +10,10 @@
 * [Horários de presença no Lappis](https://docs.google.com/spreadsheets/d/1rarZKro9gHjja13GdhZDMm4jAuso4DVTAD6dFe5wHpA/edit#gid=413568575)
 * [Plano de Pesquisa Individual (PPI)](https://drive.google.com/drive/folders/0B4qnsyJHIkRkNlZYbXlld0FtdVU)
 
+## Etapa 0
+
+* start do projeto ([veja o mês 1 no cronograma para detalhes sobre esta etapa](https://docs.google.com/spreadsheets/d/1zZGTrlYAiDfj4ezYtsOulN9JAc8MWr5eLovIHiih1fw/edit?usp=sharing))
+
 ## Etapa I
 
 * [[Metas e objetivos do projeto - Etapa I (Out 2017 à Jan 2018)|Metas---Etapa-I]]
