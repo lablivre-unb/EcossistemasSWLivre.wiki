@@ -8,7 +8,6 @@
 ## API
 1. Marcos Ronaldo
 1. Luciano
-1. Joenio Costa
 1. Edson Ma
 1. Fábio Teixera
 1. Victor Navarro
@@ -33,7 +32,11 @@
 1. Carla Rocha
 1. Fábio Mendes
 1. Lilian
+1. Joenio Costa
 
 ## Pesquisa
 1. Paulo Meirelles
 1. Hilmer Neri
+
+## Governança
+1. Ricardo Poppi
