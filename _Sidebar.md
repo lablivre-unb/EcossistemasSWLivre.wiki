@@ -7,7 +7,7 @@
  * [Planejamento Metas 2018](Planejamento-2018)
  * [Checklist Legado](Legado-Checklists)
 
-﻿<h2 align="left">Termos de Abertura do Projeto</h2>
+## Termos de Abertura do Projeto
 
  * [TAP Roaunet Bot](TAP-Rouanet-Bot)
 
