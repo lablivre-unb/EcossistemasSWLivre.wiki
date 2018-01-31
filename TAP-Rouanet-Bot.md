@@ -33,5 +33,7 @@ Além das melhorias no bot, será dado início ao desenvolvimento da interface g
 
 ### Meta 3: Adicionar bot no sistema salic para auxiliar preenchimento dos formulários
 
+Após a estabilização e uso da tecnolgia do bot no portal da Lei Rouanet, o bot será aplicado no SALIC com foco no preenchimento de proposta. Isto será feito com intuito de responder questões relacionadas ao preenchimento da proposta.
+
 ## Entregas
 (levantamento da expectativa de entrega das features em 3, 6, 9 e 12 meses)
