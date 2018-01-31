@@ -17,12 +17,12 @@
 
 ## Etapa 1
 
-* [[Metas e objetivos do projeto - Etapa I (Novembro 2017 à Fevereiro 2018)|Metas---Etapa-I]]
+* [[Metas e objetivos do projeto - Etapa I|Metas---Etapa-I]] (Novembro 2017 à Fevereiro 2018)
 * [Material Acompanhamento Entrega I (relatório, anexos, apresentação etc)](https://github.com/lappis-unb/EcossistemasSWLivre/tree/master/Relatorios/R1)
 
 ## Etapa 2
 
-* [[Metas e objetivos do projeto - Etapa II (Março 2018 à Junho 2018)|Metas---Etapa-II]]
+* [[Metas e objetivos do projeto - Etapa II|Metas---Etapa-II]] (Março 2018 à Junho 2018)
 
 ## Etapa 3
 
