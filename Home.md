@@ -38,7 +38,7 @@
 
 ## Etapa final
 
-* [[Metas e objetivos do projeto - Etapa final|Metas---Etapa-final]] (Julho 2019 à Setembro 2019)
+* finalização do projeto (Julho 2019 à Setembro 2019) ([ver meses 22, 23 e 24 no cronograma para detalhes sobre esta etapa](https://docs.google.com/spreadsheets/d/1zZGTrlYAiDfj4ezYtsOulN9JAc8MWr5eLovIHiih1fw/edit?usp=sharing))
 
 ## Links externos
 
