@@ -40,3 +40,4 @@
 
 ## Governança
 1. Ricardo Poppi
+1. _novo bolsista 3_
