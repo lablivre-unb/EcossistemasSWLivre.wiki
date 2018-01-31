@@ -2,6 +2,7 @@
 
 * [Plano de Trabalho Completo](https://github.com/lappis-unb/EcossistemasSWLivre/blob/master/plano-de-trabalho/plano-minc.pdf) (pdf)
 * [Cronograma Projeto](https://docs.google.com/spreadsheets/d/1zZGTrlYAiDfj4ezYtsOulN9JAc8MWr5eLovIHiih1fw/edit?usp=sharing) (google docs)
+* [[Agenda de reuniões, encontros e feriados|Agenda]]
 * [[Metas e objetivos do projeto|Metas]]
 
 ## Equipe
