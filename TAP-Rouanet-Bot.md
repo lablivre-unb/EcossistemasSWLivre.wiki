@@ -12,13 +12,22 @@ Afim de melhorar a interação entre usuário e bot, algumas técnologias serão
 
 Além disto, o bot terá uma personalidade prórpia para manter a consistência na escrita de suas respostas. No futuro irá se testar diferentes personalidades, via teste A/B, caso haja público o suficiente para o teste.
 
+A forma de treinamento do bot, inicialmente, será feita via arquivos de texto `YAML`. Vindo a ser implementada uma forma diferente ao longo do ano, via interface gráfica e texto.
+
 ## Não escopo
 (não escopo do trabalho a ser desenvolvido em 2018)
 
 ## Planejamento
-Meta 1: Adicionar bot na página da lei rouanet
-Meta 2: Re-implementar o bot usando tecnologias mais "inteligentes"
-Meta 3: Adicionar bot no sistema salic para auxiliar preenchimento dos formulários
+
+### Meta 1: Adicionar bot na página da lei rouanet
+
+Esta primeira meta do bot será feita utilizando o `hubot-natural` com o treinamento feito via texto YAML. Este bot será treinado com as dúvidas da ouvidoria da SEFIC. Esta será uma versão inicial que possui limitações devido a tecnologia que utiliza.
+
+### Meta 2: Re-implementar o bot usando tecnologias mais "inteligentes"
+
+Nesta meta será feita um estudo de várias ferramentas de chatbot que estão no mercado. Para suprir as deficiências do `hubot-natural`. Após o estudo, será escolhida uma delas para ser implementada e testada. O teste será confrontado com os dados da primeira implementação, que já estará em uso.
+
+### Meta 3: Adicionar bot no sistema salic para auxiliar preenchimento dos formulários
 
 ## Entregas
 (levantamento da expectativa de entrega das features em 3, 6, 9 e 12 meses)
