@@ -14,8 +14,10 @@ Além disto, o bot terá uma personalidade prórpia para manter a consistência 
 
 A forma de treinamento do bot, inicialmente, será feita via arquivos de texto `YAML`. Vindo a ser implementada uma forma diferente ao longo do ano, via interface gráfica e texto.
 
-## Não escopo
-(não escopo do trabalho a ser desenvolvido em 2018)
+## Riscos
+
+- O bot depende de dados vindos do Ministério da Cultura para ser alimentado e responder as perguntas. Caso estes dados sejam insuficientes, incompletos ou não fornecidos, o bot não terá a capacidade de responder de maneira satisfatória.
+- Todas as tecnologias utilizados no projeto estão em evolução pela acadêmia e comunidade de software livre, caso a evolução delas cessem, ou se demonstre não própria para o uso em chatbots, o bot não poderá ser evoluido com elas. Isto requer uma troca de tecnologia. 
 
 ## Planejamento
 
@@ -36,4 +38,14 @@ Além das melhorias no bot, será dado início ao desenvolvimento da interface g
 Após a estabilização e uso da tecnolgia do bot no portal da Lei Rouanet, o bot será aplicado no SALIC com foco no preenchimento de proposta. Isto será feito com intuito de responder questões relacionadas ao preenchimento da proposta.
 
 ## Entregas
-(levantamento da expectativa de entrega das features em 3, 6, 9 e 12 meses)
+
+### Entrega 1 (3 meses)
+- Versão inicial do bot com a tecnologia `hubot-natural`
+- Evolução do `hubot-natural`
+- Definição da nova tecnlogia utilizada para bots
+
+### Entrega 2 (6 meses)
+
+### Entrega 3 (9 meses)
+
+### Entrega 4 (12 meses)
