@@ -25,6 +25,11 @@ Levando em conta os seguintes critérios:
 * Não há NLP (Natural Language Processing) nativo, entretando é fácil a integração com módulos com NLP, como RASA, API.AI (Dialogflow), WIT.AI, entre outros. 
 * Apesar de possibilitar integração externa, é necessária a criação de um conector. Há conectores tanto oficiais, quanto criados pela comunidade. Já existe um conector para páginas web criado pela comunidade, porém em versão alpha, ainda não contemplando o envio de imagens, vídeos, áudios e etc.
 
+### Licença
+O bot utiliza duas licenças: [AGPLv3](https://github.com/botpress/botpress/blob/master/licenses/LICENSE_AGPL3) e a [Botpress Proprietary License](https://github.com/botpress/botpress/blob/master/licenses/LICENSE_BOTPRESS).
+
+A Botpress Proprietary License permite que os módulos sejam usados apenas para a construção de chatbots.
+
 ### Analytics
 O botpress oferece uma dashborad onde é possível visualizar as seguintes informações:
 * Número total de usuários por plataforma
