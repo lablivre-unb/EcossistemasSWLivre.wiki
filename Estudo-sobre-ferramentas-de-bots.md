@@ -13,4 +13,25 @@ Levando em conta os seguintes critérios:
 
 ## Botpress
 
+![botpress](https://raw.githubusercontent.com/botpress/botpress/HEAD/assets/shot_01.png)
+
+### Vantagens
+* Permite que o bot faça perguntas ao usuário
+* Permite que sejam enviadas opções para que o usuário selecione
+* Possui ferramenta de análise
+* Possibilita integração externa
+
+### Limitações
+* Não há NLP (Natural Language Processing) nativo, entretando é fácil a integração com módulos com NLP, como RASA, API.AI (Dialogflow), WIT.AI, entre outros. 
+* Apesar de possibilitar integração externa, é necessária a criação de um conector. Há conectores tanto oficiais, quanto criados pela comunidade. Já existe um conector para páginas web criado pela comunidade, porém em versão alpha, ainda não contemplando o envio de imagens, vídeos, áudios e etc.
+
+## Analytics
+O botpress oferece uma dashborad onde é possível visualizar as seguintes informações:
+* Número total de usuários por plataforma
+* Uso por gênero
+* Quantidade de usuários ativos nas últimas duas semanas
+* Média de interações que os usuários têm com o bot em um dia
+* Retenção por dia
+* Horas em que o bot esteve ocupado para os últimos sete dias
+
 
