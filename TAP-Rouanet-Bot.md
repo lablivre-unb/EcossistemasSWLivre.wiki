@@ -40,18 +40,22 @@ Após a estabilização e uso da tecnolgia do bot no Portal da Lei Rouanet, o bo
 ## Entregas
 
 ### Entrega 1 (3 meses)
-- Versão inicial do bot com a tecnologia Hubot Natural;
+- Versão inicial do bot com o framework Hubot Natural;
 - Criação da base de conhecimentos baseada na ouvidoria da SEFIC;
-- Evolução da framework Hubot Natural, com contribuições da equipe no repositório oficial da ferramenta;
+- Evolução do Hubot Natural, com contribuições da equipe no repositório oficial da ferramenta;
 - Estudo e definição da tecnologia para criação da nova versão do bot.
 
 ### Entrega 2 (6 meses)
-- Desenvolvimento da interface gráfica para manipulação da base de conhecimentos de treinamento do bot;
 - Implementação da nova versão do bot, já utilizando uma abordagem mais poderosa de desenvolvimento de bots;
 - Criação de um ambiente de testes dos diferentes bots desenvolvidos.
 
 ### Entrega 3 (9 meses)
-- 
+- Desenvolvimento da interface gráfica para manipulação da base de conhecimentos de treinamento do bot;
+- Coletar métricas de uso do bot:
+  * Testes de usabilidade;
+  * Testes A/B entre diferentes implementações ou bases de conhecimento do bot.
 
 ### Entrega 4 (12 meses)
+- Coletar métricas de uso do bot:
+  * Número de atendimentos a usuários pelos servidores antes e depois da implementação do bot;
 - 
