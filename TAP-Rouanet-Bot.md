@@ -2,50 +2,56 @@
 
 ## Visão
 
-O objetivo deste projeto é produzir um chatbot capaz de atender parte das dúvidas relacionadas a Lei Rouanet e do sistema SALIC. O bot será inserido nestes sistemas e deve responder as perguntas de acordo com o seu contexto sem a ajuda externa de um humano. Caso o bot não consiga responder, o usuário deve ser encaminhado para uma outra forma de contato.
+O objetivo deste projeto é produzir um chatbot capaz de atender parte das dúvidas relacionadas à Lei Rouanet, no [Portal da Lei Rouanet](http://rouanet.cultura.gov.br), e ao sistema Salic, no próprio [Salic](http://salic.cultura.gov.br). O bot será inserido em tais sistemas e deve responder às perguntas de acordo com o seu contexto, sem a ajuda externa de um humano. Caso o bot não consiga responder, serão apresentados ao usuário outros meios de contato com os sistemas.
 
 ## Escopo
 
-O bot é capaz de responder perguntas definidas nos arquivos de treinamento. Ele não será capaz de criar novas perguntas ou respostas. E também não conseguirá atender 100% dos chamados, pois existem perguntas que não serão mapeadas no treinamento.
+O bot é capaz de responder perguntas definidas nos arquivos de treinamento. Ele não será capaz de criar novas perguntas ou respostas. E também não conseguirá atender a todos os chamados, pois existem perguntas que não serão mapeadas no treinamento.
 
-Afim de melhorar a interação entre usuário e bot, algumas técnologias serão testadas com diferentes formas de "inteligencia".
+Afim de melhorar a interação entre usuário e bot, algumas tecnologias serão testadas com diferentes formas de inteligência artificial.
 
-Além disto, o bot terá uma personalidade prórpia para manter a consistência na escrita de suas respostas. No futuro irá se testar diferentes personalidades, via teste A/B, caso haja público o suficiente para o teste.
+Além disto, o bot terá uma personalidade própria para manter a consistência na escrita de suas respostas. No futuro, serão testadas diferentes personalidades. Seus respectivos desempenhos serão comparados via teste A/B, caso haja público suficiente para tal teste.
 
 A forma de treinamento do bot, inicialmente, será feita via arquivos de texto `YAML`. Vindo a ser implementada uma forma diferente ao longo do ano, via interface gráfica e texto.
 
 ## Riscos
 
-- O bot depende de dados vindos do Ministério da Cultura para ser alimentado e responder as perguntas. Caso estes dados sejam insuficientes, incompletos ou não fornecidos, o bot não terá a capacidade de responder de maneira satisfatória.
-- Todas as tecnologias utilizados no projeto estão em evolução pela acadêmia e comunidade de software livre, caso a evolução delas cessem, ou se demonstre não própria para o uso em chatbots, o bot não poderá ser evoluido com elas. Isto requer uma troca de tecnologia. 
+- O bot depende de dados vindos do Ministério da Cultura para ser alimentado e responder as perguntas. Caso estes dados sejam insuficientes, incompletos ou não fornecidos, o bot não terá a capacidade de atender os usuários de maneira satisfatória.
+- Todas as tecnologias utilizados no projeto estão em evolução pela acadêmia e comunidade de software livre, caso a evolução delas cessem, ou se demonstre não própria para o uso em chatbots, o bot não poderá ser evoluído com elas. Isto requer uma troca de tecnologia.
 
 ## Planejamento
 
-### Meta 1: Adicionar bot na página da lei rouanet
+### Meta 1: Adicionar o bot ao Portal da Lei Rouanet
 
-Esta primeira meta do bot será feita utilizando o `hubot-natural` com o treinamento feito via texto YAML. Este bot será treinado com as dúvidas da ouvidoria da SEFIC. Esta será uma versão inicial que possui limitações devido a tecnologia que utiliza.
+Nesta primeira etapa, será utilizado o framework [Hubot Natural](https://github.com/RocketChat/hubot-natural) integrado a um conjunto de arquivos (com formatação YAML) para realizar o treinamento do bot. Tal bot será treinado com uma série de dúvidas frequentes do Portal da Lei Rouanet e do Salic, fornecidas da ouvidoria da [SEFIC](http://www.cultura.gov.br/sefic). Esta será uma versão inicial que possui limitações devido à tecnologia utilizada.
 
 O bot contará com um módulo interno de coleta de métricas para o acompanhamento de sua eficiência.
 
-### Meta 2: Re-implementar o bot usando tecnologias mais "inteligentes"
+### Meta 2: Reimplementar o bot usando outras tecnologias
 
-Nesta meta será feita um estudo de várias ferramentas de chatbot que estão no mercado. Para suprir as deficiências do `hubot-natural`. Após o estudo, será escolhida uma delas para ser implementada e testada. O teste será confrontado com os dados da primeira implementação, que já estará em uso.
+Será feito um estudo de diversos frameworks de criação de chatbots que estão no mercado. Para suprir as limitações do Hubot Natural. Após o estudo, um framework será escolhido para implementar uma nova versão do bot. Serão realizados diversos testes de eficiência comparando a primeira e a nova versão do bot.
 
-Além das melhorias no bot, será dado início ao desenvolvimento da interface gráfica para treinamento do mesmo.
+Nesta etapa, ainda será dado início ao desenvolvimento da interface gráfica para manipulação da base de conhecimentos de treinamento do bot.
 
-### Meta 3: Adicionar bot no sistema salic para auxiliar preenchimento dos formulários
+### Meta 3: Adicionar bot ao Salic para auxiliar o preenchimento dos formulários
 
-Após a estabilização e uso da tecnolgia do bot no portal da Lei Rouanet, o bot será aplicado no SALIC com foco no preenchimento de proposta. Isto será feito com intuito de responder questões relacionadas ao preenchimento da proposta.
+Após a estabilização e uso da tecnolgia do bot no Portal da Lei Rouanet, o bot será aplicado no Salic com foco inicial na etapa de admissibilidade. O intuito desta etapa é fazer com que o bot consiga responder questões relacionadas ao preenchimento da proposta.
 
 ## Entregas
 
 ### Entrega 1 (3 meses)
-- Versão inicial do bot com a tecnologia `hubot-natural`
-- Evolução do `hubot-natural`
-- Definição da nova tecnlogia utilizada para bots
+- Versão inicial do bot com a tecnologia Hubot Natural;
+- Criação da base de conhecimentos baseada na ouvidoria da SEFIC;
+- Evolução da framework Hubot Natural, com contribuições da equipe no repositório oficial da ferramenta;
+- Estudo e definição da tecnologia para criação da nova versão do bot.
 
 ### Entrega 2 (6 meses)
+- Desenvolvimento da interface gráfica para manipulação da base de conhecimentos de treinamento do bot;
+- Implementação da nova versão do bot, já utilizando uma abordagem mais poderosa de desenvolvimento de bots;
+- Criação de um ambiente de testes dos diferentes bots desenvolvidos.
 
 ### Entrega 3 (9 meses)
+- 
 
 ### Entrega 4 (12 meses)
+- 
