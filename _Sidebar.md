@@ -11,3 +11,9 @@
 
  * [TAP Roaunet Bot](TAP-Rouanet-Bot)
 
+
+## Conteúdo Extra
+ * [Estudo sobre ferramentas de bots](Estudo-sobre-ferramentas-de-bots)
+
+
+
