@@ -57,5 +57,4 @@ Após a estabilização e uso da tecnolgia do bot no Portal da Lei Rouanet, o bo
 
 ### Entrega 4 (12 meses)
 - Coletar métricas de uso do bot:
-  * Número de atendimentos a usuários pelos servidores antes e depois da implementação do bot;
-- 
+  * Número de atendimentos a usuários pelos servidores antes e depois da implementação do bot.
