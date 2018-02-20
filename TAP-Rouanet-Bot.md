@@ -1,5 +1,3 @@
-# TAP Rouanet Bot
-
 ## Visão
 
 O objetivo deste projeto é produzir um chatbot capaz de atender parte das dúvidas relacionadas à Lei Rouanet, no [Portal da Lei Rouanet](http://rouanet.cultura.gov.br), e ao sistema Salic, no próprio [Salic](http://salic.cultura.gov.br). O bot será inserido em tais sistemas e deve responder às perguntas de acordo com o seu contexto, sem a ajuda externa de um humano. Caso o bot não consiga responder, serão apresentados ao usuário outros meios de contato com os sistemas.
