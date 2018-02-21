@@ -1,4 +1,4 @@
-# Planejamento Estratégico Etapa II
+# Planejamento Estratégico Etapa 2 - E2
 
 Planejamento referente à Etapa II do projeto (Março 2018 à Junho 2018)
 
