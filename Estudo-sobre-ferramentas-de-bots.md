@@ -93,6 +93,8 @@ Crie uma aplicação no WIT.AI e cadastre os contextos com suas respectivas ques
 
 Copie o **Service Access Token** na aba **Settings** do WIT.AI e cole no campo **Access Token** da opção Wit.ai no Botpress, marcando a opção Understanding.
 
+[[witi-set.png]]
+
 Neste exemplo, no arquivo content.yml foram configuradas as respostas para cada contexto definido no WIT.AI:
 
 ```yaml
@@ -125,3 +127,7 @@ module.exports = function(bp) {
   })
 }
 ```
+
+Teste o bot:
+
+[[bot.png]]
