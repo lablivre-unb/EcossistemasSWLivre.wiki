@@ -18,8 +18,11 @@
 1. Alexandre Torres
 
 ## DevOps
-1. Luan
-1. Jonathan
+1. ~~Luan~~
+1. ~~Jonathan~~
+1. Vitor Falcão
+1. Victor Moura
+1. Guilherme
 
 ## Design
 1. Peter
@@ -28,7 +31,7 @@
 1. _novo bolsista 2_
 
 ## Coordenação
-1. Alê Gomes (?)
+1. ~~Alê Gomes~~
 1. Carla Rocha
 1. Fábio Mendes
 1. Lilian
