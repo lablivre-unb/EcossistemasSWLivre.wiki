@@ -136,3 +136,64 @@ Há ainda módulos prontos para a integração com outras ferramentas, além do 
 
 ![botpress nlu demo](https://raw.githubusercontent.com/botpress/botpress-nlu/master/assets/banner_demo.gif)
 
+## IBM Watson Conversation
+
+O [watson conversation](https://watson-conversation.ng.bluemix.net)
+é a solução da IBM para chatbots. Há um
+[curso online](https://cognitiveclass.ai/courses/how-to-build-a-chatbot/)
+que dá uma breve introdução sobre os chatbots e o IBM watson
+
+O fluxo de trabalho no Watson é:
+
+1. Criar as `intents`: que são intenções que o usuário possui. Cada intenção é
+formada por um conjunto de perguntas / frases, no mínimo 5, e um título identificador da
+intenção. Nesta etapa é bom prever muitas variações das perguntas e possíveis erros
+gramaticais que o usuário pode cometer para melhorar a acuracia do treinamento.
+1. Criar as `entities`: repsentam partes elementares de uma mensagem, por exemplo,
+um local, uma data ou um tipo de relação pessoal. Cada entidade possui um texto que
+representa ela, e vários sinônimos.
+1. Criar o diálogo: O diálogo é um fluxo de conversa com os passos em que ocorre um
+fluxo natural de conversa real. Ele é descrito como uma sequencia de estatos, e
+cada estado possui: intent ou ação, uma série de respostas para mostrar pro usuário,
+uma ação que deve ser tomada ao fim daquele estado. A ação do fim pode ser pular para
+um estado específico, pedir input para o o usuário, entre outras. Cada estado pode
+ter sub-estados.
+
+**Intents**
+
+[[images/intents-watson.png]]
+
+**Entities**
+
+[[images/entities-watson.png]]
+
+**Dialog**
+
+[[images/dialog-watson.png]]
+
+### Vantagens
+
+* Tem integração por padrão com o Slack e o Facebook Messenger
+* É possível integrar com outras aplicações
+* Inteface simples e agradável
+* Suporte a analytics, com poucas métricas
+
+### Limitações
+
+* Reconhecimento semi-automatico de entidades. Você precisa pré-cadastrar as opções
+* Código fechado e precificação por uso
+
+### Licença
+
+Copyright - código fechado da IBM.
+
+O Pricing é baseado no número de conversas feitas por mês.
+
+### Analytics
+
+O IBM Watson extrai as seginte métricas:
+
+- Gráfico de número de chats por hora
+- Número total de chats
+- Número de mensagens sem classificação (não identificou intenção ou entidade)
+- Top 3 intenções e entidades
