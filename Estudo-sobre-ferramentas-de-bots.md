@@ -43,9 +43,9 @@ O botpress oferece uma dashborad onde é possível visualizar as seguintes infor
 * Retenção por dia
 * Horas em que o bot esteve ocupado para os últimos sete dias
 
-## Exemplos
+### Exemplos
 
-### Integração com páginas web
+#### Integração com páginas web
 
 Para integração do bot com páginas web é necessária a instalação do módulo botpress-web através do seguinte comando:
 
@@ -79,7 +79,7 @@ Se a URL do host não for https, dentro do diretório do seu projeto, vá até o
 
 Reinicie a aplicação do bot e a janela de chat deverá aparecer na página web.
 
-### Integração com wit.ai
+#### Integração com wit.ai
 
 Para adicionar NLP ao bot é necessária a integração com algum módulo que forneça essas funcionalidades. A seguir será mostrado um exemplo de integração com o WIT.AI.
 
