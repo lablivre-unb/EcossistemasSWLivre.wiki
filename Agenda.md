@@ -6,7 +6,7 @@
   * 23.10, segunda-feira: [Hackday com Diego Dorgam - Chatops](https://social.lab.cultura.gov.br/system/media_attachments/files/000/006/485/original/90f7d4b604f90b92.jpg?1508844083)
   * 24.10, terça-feira: workshop python com Fabio Mendes
   * 24.10, terça-feira: Definição metodologia - Modelo de processo ágil + definição de ferramenta
-  * 25.10, quarta-feira: workshop infra Lappis com Luan Guimarães]
+  * 25.10, quarta-feira: workshop infra Lappis com Luan Guimarães
 
 ## Novembro 2017
 
@@ -20,3 +20,4 @@
 ## Fevereiro 2018
   * 07.02, quarta-feira: folga carnaval
   * 15.02, quinta-feira: volta às atividades
+  * 22.02, quinta-feita: reunião de planejamento sobre versalic [minc]
