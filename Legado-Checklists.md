@@ -10,6 +10,9 @@ O template foi baseado em algumas referências:
 - Artigos científicos:
      * Assessing the Health of Open Source Communities ([link](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=1631952))
      * Open Source Project Management in Government-Academia Collaboration
+- Sugestão de artigos para incluir num próximo ciclo:
+  * Why Modern Open Source Projects Fail, 2017, Jailton Coelho, Marco Tulio Valente
+  * Measuring the health of open source software ecosystems: Beyond the scope of project health, 2014, Slinger Jansen
 
 # Projetos Avaliados
 
