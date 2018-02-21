@@ -40,6 +40,10 @@
 
 * finalização do projeto (Julho 2019 à Setembro 2019) ([ver meses 22, 23 e 24 no cronograma para detalhes sobre esta etapa](https://docs.google.com/spreadsheets/d/1zZGTrlYAiDfj4ezYtsOulN9JAc8MWr5eLovIHiih1fw/edit?usp=sharing))
 
+## Documentação de Apoio
+
+* [Documentos sobre o processo da Lei Rouanet](https://drive.google.com/drive/folders/1TgcB14WjYwJcbFvHbkeJuyyTkM8chYMf)
+
 ## Documentação Técnica
 
 * [Documentação LAPPIS - Gitlab](https://gitlab.com/lappis-unb/internal/docs)
