@@ -35,7 +35,7 @@
 1. Joenio Costa
 
 ## Pesquisa
-1. Paulo Meirelles
+1. Paulo Meirelles (Melissa e Léo Leite)
 1. Hilmer Neri
 
 ## Governança
