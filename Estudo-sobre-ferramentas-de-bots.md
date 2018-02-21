@@ -93,7 +93,7 @@ Crie uma aplicação no WIT.AI e cadastre os contextos com suas respectivas ques
 
 Copie o **Service Access Token** na aba **Settings** do WIT.AI e cole no campo **Access Token** da opção Wit.ai no Botpress, marcando a opção Understanding.
 
-[[witi-set.png]]
+[[images/witi-set.png]]
 
 Neste exemplo, no arquivo content.yml foram configuradas as respostas para cada contexto definido no WIT.AI:
 
@@ -130,7 +130,7 @@ module.exports = function(bp) {
 
 Teste o bot:
 
-[[bot.png]]
+[[images/bot.png]]
 
 Há ainda módulos prontos para a integração com outras ferramentas, além do [Botpress NLU](https://github.com/botpress/botpress-nlu) que permite a integração com o RASA ou LUIS de forma que possam ser configurados pela própria interface do Botpress:
 
