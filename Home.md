@@ -42,7 +42,7 @@
 
 ## Documentação Técnica
 
-[Documentação LAPPIS](https://gitlab.com/lappis-unb/internal/docs)
+[Documentação LAPPIS - Gitlab](https://gitlab.com/lappis-unb/internal/docs)
 
 [Google Drive Lappis](https://drive.google.com/drive/folders/0B3DSTBkA0nfXdmtxVUZRUnlWc1U)
 
