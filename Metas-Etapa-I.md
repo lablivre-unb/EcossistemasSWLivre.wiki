@@ -1,4 +1,4 @@
-# Planejamento Estratégico Etapa I
+# Planejamento Estratégico Etapa 1 - E1
 
 Planejamento referente à Etapa I do projeto (Novembro 2017 à Fevereiro 2018)
 
