@@ -132,7 +132,7 @@ Teste o bot:
 
 [[bot.png]]
 
-Há ainda módulos prontos para a integração com outras ferramentas, além do [https://github.com/botpress/botpress-nlu](Botpress NLU) que permite a integração com o RASA ou LUIS de forma que possam ser configurados pela própria interface do Botpress:
+Há ainda módulos prontos para a integração com outras ferramentas, além do [Botpress NLU](https://github.com/botpress/botpress-nlu) que permite a integração com o RASA ou LUIS de forma que possam ser configurados pela própria interface do Botpress:
 
 ![botpress nlu demo](https://raw.githubusercontent.com/botpress/botpress-nlu/master/assets/banner_demo.gif)
 
