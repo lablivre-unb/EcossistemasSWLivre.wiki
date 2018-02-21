@@ -40,6 +40,12 @@
 
 * finalização do projeto (Julho 2019 à Setembro 2019) ([ver meses 22, 23 e 24 no cronograma para detalhes sobre esta etapa](https://docs.google.com/spreadsheets/d/1zZGTrlYAiDfj4ezYtsOulN9JAc8MWr5eLovIHiih1fw/edit?usp=sharing))
 
+## Documentação Técnica
+
+[Documentação LAPPIS](https://gitlab.com/lappis-unb/internal/docs)
+
+[Google Drive Lappis](https://drive.google.com/drive/folders/0B3DSTBkA0nfXdmtxVUZRUnlWc1U)
+
 ## Links externos
 
 * Taiga (Usado durante a Etapa/Entrega I): https://tree.taiga.io/project/lappis-ecossistema-software-livre/
