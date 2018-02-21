@@ -6,7 +6,7 @@ Planejamento referente à Etapa II do projeto (Março 2018 à Junho 2018)
 
 * Transformar software culturais para dinâmica de práticas colaborativas e aberta ([meta estratégica 1](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Metas#meta-1-transforma%C3%A7%C3%A3o-de-software-legado-em-comunidades-de-software-aberto))
 * Estruturar a equipe e definir os primeiros passos da frente Governança ([meta estratégica 3](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Metas#meta-3-estudos-sobre-pr%C3%A1ticas-de-gest%C3%A3o-colaborativa-em-comunidades-de-software-aberto))
-* Refatorar e re-escrever chatbot ...
+* Refatorar e re-escrever chatbot usando tecnologias mais "inteligentes" ([meta estratégica 4](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Metas#meta-4-aprendizado-de-m%C3%A1quina-para-apoiar-a-fiscaliza%C3%A7%C3%A3o-da-lei-rouanet))
 
 ## Épicas
 
