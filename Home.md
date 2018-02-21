@@ -15,24 +15,24 @@
 
 * start do projeto (Outubro 2017) ([ver mês 1 no cronograma para detalhes sobre esta etapa](https://docs.google.com/spreadsheets/d/1zZGTrlYAiDfj4ezYtsOulN9JAc8MWr5eLovIHiih1fw/edit?usp=sharing))
 
-## Etapa 1
+## Etapa 1 - E1
 
 * [[Metas e objetivos do projeto - Etapa 1|Metas-Etapa-I]] (Novembro 2017 à Fevereiro 2018)
 * [Material Acompanhamento Entrega I (relatório, anexos, apresentação etc)](https://github.com/lappis-unb/EcossistemasSWLivre/tree/master/Relatorios/R1)
 
-## Etapa 2
+## Etapa 2 - E2
 
 * [[Metas e objetivos do projeto - Etapa 2|Metas-Etapa-II]] (Março 2018 à Junho 2018)
 
-## Etapa 3
+## Etapa 3 - E3
 
 * [[Metas e objetivos do projeto - Etapa 3|Metas-Etapa-3]] (Julho 2018 à Outubro 2018)
 
-## Etapa 4
+## Etapa 4 - E4
 
 * [[Metas e objetivos do projeto - Etapa 4|Metas-Etapa-4]] (Novembro 2018 à Fevereiro 2019)
 
-## Etapa 5
+## Etapa 5 - E5
 
 * [[Metas e objetivos do projeto - Etapa 5|Metas-Etapa-5]] (Março 2019 à Junho 2019)
 
