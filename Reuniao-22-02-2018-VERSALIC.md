@@ -3,7 +3,7 @@ Presentes:
 
 Hora: 10h - 11h30
 
-##Pauta
+## Pauta
 
 1. Entender o histórico do projeto
 1. Levantar quais necessidades existem, quais são as prioridades, "Quero entender como está ocorrendo o investimento da cultura no Brasil - Jorge/Minc"
