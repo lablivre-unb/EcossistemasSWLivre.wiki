@@ -43,4 +43,53 @@ O botpress oferece uma dashborad onde é possível visualizar as seguintes infor
 * Retenção por dia
 * Horas em que o bot esteve ocupado para os últimos sete dias
 
+## Exemplos
+
+### Integração com páginas web
+
+Para integração do bot com páginas web é necessária a instalação do módulo botpress-web através do seguinte comando:
+
+```
+npm install botpress-web@next
+```
+
+Inclua o código abaixo dentro da tag `<body>` da página a qual você quer integrar o chat:
+
+```javascript
+<script>
+    window.botpressSettings = {
+        hostname: "localhost:3000" // <<-- Mude para o hostname do seu bot
+    };
+</script>
+<script>
+    !function() { 
+        function t() { 
+	    var t = n.createElement("script");
+	    t.type="text/javascript", t.async=!0,t.src="http://"+a.hostname+"/api/botpress-web/inject.js";
+	    var e = n.getElementsByTagName("script")[0];
+	    e.parentNode.insertBefore(t,e) 
+        }
+
+	var e = window, a = e.botpressSettings,n = document;
+	e.attachEvent ? e.attachEvent("onload",t): e.addEventListener("load",t,!1)
+    }();
+</script>
+```
+Se a URL do host não for https, dentro do diretório do seu projeto, vá até o diretório **node_modules/botpress-web/bin** e no arquivo **node.bundle.js** troque a URL da definição do host para http.
+
+Reinicie a aplicação do bot e a janela de chat deverá aparecer na página web.
+
+### Integração com wit.ai
+
+Para adicionar NLP ao bot é necessária a integração com algum módulo que forneça essas funcionalidades. A seguir será mostrado um exemplo de integração com o WIT.AI.
+
+Primeiramente é necessária a instalação do módulo através do seguinte módulo:
+
+```
+botpress install wit
+```
+
+Crie uma aplicação no WIT.AI e cadastre os contextos com suas respectivas questões, conforme este [este tutorial](https://wit.ai/docs/quickstart).
+
+Copie o **Service Access Token** na aba **Settings** do WIT.AI e cole no campo **Access Token** da opção Wit.ai no Botpress.
 
