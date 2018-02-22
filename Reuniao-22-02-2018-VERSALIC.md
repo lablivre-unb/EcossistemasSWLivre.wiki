@@ -1,7 +1,7 @@
-Presentes:
-* (listar presentes aqui)
-
-Hora: 10h - 11h30
+* Presentes: Marcos Ronaldo, Victor Navarro, Edson Ma, Luciano Go, Joenio, Maia, Peter, Nitai, Decko, Moisés, Marcos
+* Início: 10:30
+* Fim: 11:30
+* Local: MinC
 
 ## Pauta
 
