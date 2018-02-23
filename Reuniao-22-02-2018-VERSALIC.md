@@ -15,23 +15,24 @@
 
 ### 1. Entender o histórico do projeto
 
-Matheus, aluno da UFG, desenvolveu o VerSALIC através de uma iniciativa particular,
-Leo Germani desta iniciativa e conectou com outra iniciativa de um APP que consome
-a API do SALIC tb, em um mês Matheus desenvolveu o projeto, foi em Janeiro 2017.
+Matheus, aluno da UFG, desenvolveu o VerSALIC como um app que consumia a API do SALIC. Foi uma iniciativa particular e projeto de graduação. Leo Germani, professor da UFG, soube da iniciativa e conectou com com o MinC. 
+A partir daí surgiu a versão web. Em um mês Matheus desenvolveu o projeto, foi em Janeiro 2017.
 
-O versalic é apenas uma "roupinha" para a API do Salic, não é uma aplicação grande,
-irá possivelmente continuar neste caminho, dessa forma iremos concentar o desenvolvimento
-da inteligência na própria API.
+
+O versalic foi pensado inicialmente como "roupinha" para a API do Salic. Inicilmente tinha uma busca geral (semântica) e uma série de indicadores. O Nitai sugeriu de reduzir o escopo para simplificar o projeto e poder viabilizá-lo. Por isso a busca é por categorias e por isso só aparece o total de registros de cada categoria.
+
+Hoje não é uma aplicação grande. Irá possivelmente continuar neste caminho, por outro lado tem um potencial alavancar a promoção de projetos culturais. Por enquanto, iremos concentar o desenvolvimento
+da inteligência na própria API enquanto exploramos as possibilidades do VerSALIC.
 
 Do ponto de vista do Minc, o Matheus validou a hipótese de que um desenvolvedor
 externo conseguiria criar aplicações rapidamente consumindo a API do Salic.
 
-Como a SEFIC recebeu o VerSalic? Só chegou "reclamação" da SEFIC, mas o versalic
-ficou, até hoje não abraçam a ideia, não falam no VerSalic, mas o ministro gosta,
-a secretária executiva tb, etc.
+Como foi uma iniciativa externa ao MinC e de caráter eminentemente técnico, a SEFIC não foi consultada a respeito. O que gerou um certo ruído de comunicação entre essa área e a CGTEC. Apesar disso, outros stakeholders gostam do VerSALIC como a secretária executiva e o próprio ministro.
 
 Os dados de 2009 pra trás não estão exibidos no versalic, é preciso incluir e atualizar
 os dados disponíveis.
+
+Não houve pesquisa sobre as necessidades reais da sociedade em termos de visilibidade dos projetos dentro da Lei Rouanet. O VerSALIC é praticamente uma prova de conceito da utilidade da API. Por isso, as informações são exibidas com uma pegada muito gerencial ou de fiscalização (CGU & TCU). 
 
 ### 2. Levantar quais necessidades existem, quais são as prioridades
 
@@ -39,9 +40,11 @@ Criar um dump de todos os dados, snapshot semanal? mensal? (útil para quem quis
 
 Implementar monitoramento via Piwik no versalic (como a navegação é via ajax será um pouco diferenciado).
 
-QRCode, tela do evento (hoje a visão é gerencial, a gente (minc) olha pro registro como um projeto,
+Hoje a visão é gerencial, a gente (minc) olha pro registro como um projeto,
 é tudo orientado a gerência, de quem administra a política, no banco há agentes culturais, outras
 entidades que não estão modeladas dessa forma porque o TCU exige algumas informações e dados.
+Por um lado isso é bom porque torna transparente o processo de incentivo à cultura. Por outro, não deixa claro o impacto positivo dos projetos culturais. A caça aos problemas é superestimulada ao passo que não há muita valorização do impacto positivo.
+Seria necessária uma página do evento tanto pra tornar cada proposta de incentivo mais atrativa quanto para fazer o acompanhamento ao longo do projeto. 
 
 Gastos poderia ter uma aba, os textos poderiam ser melhorados (existem issues sobre API mapeadas nos repositórios do minc).
 
@@ -53,7 +56,7 @@ Nital e equipe fez uma reflexão do que deve haver na API.
 
 Vitrine? O ideal é que a tela do projeto seja uma tela do projeto na lei rouanet.
 
-Dimensões: social, econômica e simbólica (o social tem sido desenvolvido com wordpress).
+Dimensões da cultura: social, econômica e simbólica. O econômico tem sido supervalorizado no VerSALIC enquanto as outras dimentsões não aparecem muito. (o social tem sido desenvolvido com wordpress). 
 
 Perguntas que o VerSalic poderia responder: "Quais os eventos/projetos que ocorreram no mesmo lugar?"
 
@@ -64,7 +67,7 @@ para os realizadores dos eventos, proponentes, ao realizar peça teatral no CCBB
 cartaz para o público possa interagir e acessar os dados, discutir, reclamar, etc... (página do evento,
 mas pode ser obra tb, outros projetos como fica isso?). É necessário aprimorar o conceito de projeto,
 quais tipos de projetos? Podemos começar com um piloto implementando isso para peça teatral por exemplo,
-e aos poucos ir abraçando os outros tipos de projetos.
+e aos poucos ir abraçando os outros tipos de projetos. Os tipos de projeto variam muito. Poderia ter 5 modelos diferentes dependendo do tipo (ex: plano anual, evento, restauração, etc) 
 
 Issue! Fazer os dados do VerSalic serem indexados no Google.
 
@@ -83,6 +86,7 @@ Metabase (BI) = visão gerencial. Tem uma frente que está levantando indicadore
 
 * Jornalistas hackers
 * Público da lei rouanet
+* Produtores culturais
 * A preocupação não é fazer discussão em nível de dados abertos.
 
 ### 5. Levantar referências de ferramentas similares
