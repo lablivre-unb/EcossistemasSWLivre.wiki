@@ -34,7 +34,7 @@
 
 ## Coordenação
 1. ~~Alê Gomes~~
-1. Carla Rocha
+1. **Carla Rocha**
 1. Fábio Mendes
 1. Lilian
 1. Joenio Costa
