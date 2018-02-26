@@ -1,7 +1,7 @@
 * **Choach em negrito**
 
 ## Chatbot
-1. Matheus Farias
+1. **Matheus Faria**
 1. Felipe Duerno
 1. Matheus Miranda
 1. Izabela
