@@ -21,3 +21,4 @@
   * 07.02, quarta-feira: folga carnaval
   * 15.02, quinta-feira: volta às atividades
   * 22.02, quinta-feita: [[reunião de planejamento do VerSalic|Reuniao-22-02-2018-VERSALIC]] [local: minc, hora: 10h]
+  * 26.02, segunda-feira: [[Reunião API|Reuniao-26-02-2018-API]]
