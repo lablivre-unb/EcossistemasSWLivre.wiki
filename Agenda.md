@@ -22,3 +22,6 @@
   * 15.02, quinta-feira: volta às atividades
   * 22.02, quinta-feita: [[reunião de planejamento do VerSalic|Reuniao-22-02-2018-VERSALIC]] [local: minc, hora: 10h]
   * 26.02, segunda-feira: [[Reunião API|Reuniao-26-02-2018-API]]
+  * 26.02, segunda-feira: [[Reunião CHATBOT|Reuniao-26-02-2018-CHATBOT]]
+  * 26.02, segunda-feira: [[Reunião DEVOPS|Reuniao-26-02-2018-DEVOPS]]
+  * 26.02, segunda-feira: [[Reunião COORDENACAO/PESQUISA|Reuniao-26-02-2018-COORDENACAO-PESQUISA]]
