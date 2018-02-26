@@ -1,4 +1,4 @@
-* **Choach em negrito**
+* **Coach em negrito**
 
 ## Chatbot
 1. **Matheus Faria**
