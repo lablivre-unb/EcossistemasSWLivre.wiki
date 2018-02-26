@@ -22,7 +22,7 @@
 ## DevOps
 1. ~~Luan~~
 1. ~~Jonathan~~
-1. Vitor Falcão
+1. **Vitor Falcão**
 1. Victor Moura
 1. Guilherme
 
