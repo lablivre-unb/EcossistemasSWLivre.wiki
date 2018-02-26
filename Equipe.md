@@ -1,3 +1,5 @@
+* **Choach em negrito**
+
 ## Chatbot
 1. Matheus Farias
 1. Felipe Duerno
@@ -6,8 +8,8 @@
 1. Eduardo Nunes
 
 ## API
-1. Marcos Ronaldo
-1. Luciano
+1. **Marcos Ronaldo**
+1. **Luciano**
 1. Edson Ma
 1. Fábio Teixera
 1. Victor Navarro
