@@ -6,7 +6,7 @@
 * Atualizar status das issues da Sprint 3 com data final em 06/03
   (o acesso ao banco está sendo um gargalo a pelo menos 1 sprint)
 
-* Atividades novas (falta criar issues):
+* **Atividades novas (falta criar issues)**:
 1. testar e validar o acesso ao banco pela VPN [ ronaldo/luciano ]
 2. comparar o que está em produção com o nosso (depende de 1)
 3. estudo e pesquisa aplicada ao metabase (BI) [ joão/navarro ]
