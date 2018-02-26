@@ -56,6 +56,16 @@ Nital e equipe fez uma reflexão do que deve haver na API.
 
 Vitrine? O ideal é que a tela do projeto seja uma tela do projeto na lei rouanet.
 
+Nitai sugeriu tela VerSalic no Portal Rouanet, tendo foco na visão social e simbólica (eventos, qual o público, onde ocorreu).
+
+Usuários Rouanet e Jornalistas, devem ser considerados, durante as melhorias.
+
+Disponibilizar QRCode para produtores culturais terem feedback dos visitantes.
+
+Ter imagens dos projetos na vitrine.
+
+Iniciar melhorias, a partir das Peças Teatrais.
+
 Dimensões da cultura: social, econômica e simbólica. O econômico tem sido supervalorizado no VerSALIC enquanto as outras dimentsões não aparecem muito. (o social tem sido desenvolvido com wordpress). 
 
 Perguntas que o VerSalic poderia responder: "Quais os eventos/projetos que ocorreram no mesmo lugar?"
