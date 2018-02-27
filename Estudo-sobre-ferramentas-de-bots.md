@@ -22,13 +22,13 @@ Levando em conta os seguintes critérios:
 * Possibilita integração externa
 
 ### Limitações
-* Não há NLP (Natural Language Processing) nativo, entretanto é fácil a integração com módulos com NLP, como RASA, API.AI (Dialogflow), WIT.AI, entre outros. 
+* Não há NLP (Natural Language Processing) nativo, entretanto é fácil a integração com módulos com NLP, como RASA, API.AI (Dialogflow), WIT.AI, entre outros.
 * Apesar de possibilitar integração externa, é necessária a criação de um conector. Há conectores tanto oficiais, quanto criados pela comunidade. Já existe um conector para páginas web criado pela comunidade, porém em versão alpha, ainda não contemplando o envio de imagens, vídeos, áudios e etc.
 
 ### Licença
 O bot utiliza duas licenças: [AGPLv3](https://github.com/botpress/botpress/blob/master/licenses/LICENSE_AGPL3) e a [Botpress Proprietary License](https://github.com/botpress/botpress/blob/master/licenses/LICENSE_BOTPRESS).
 
-A Botpress Proprietary License permite que os módulos sejam usados apenas para a construção de chatbots, não podendo ser utilizados para construção de outras plataformas comerciais, como uma própria plataforma de desenvolvimento de chatbots, sem permissão prévia da Botpress. 
+A Botpress Proprietary License permite que os módulos sejam usados apenas para a construção de chatbots, não podendo ser utilizados para construção de outras plataformas comerciais, como uma própria plataforma de desenvolvimento de chatbots, sem permissão prévia da Botpress.
 
 O core e os módulos utilizados em um projeto devem utilizar a mesma licensa.
 
@@ -62,12 +62,12 @@ Inclua o código abaixo dentro da tag `<body>` da página a qual você quer inte
     };
 </script>
 <script>
-    !function() { 
-        function t() { 
+    !function() {
+        function t() {
 	    var t = n.createElement("script");
 	    t.type="text/javascript", t.async=!0,t.src="http://"+a.hostname+"/api/botpress-web/inject.js";
 	    var e = n.getElementsByTagName("script")[0];
-	    e.parentNode.insertBefore(t,e) 
+	    e.parentNode.insertBefore(t,e)
         }
 
 	var e = window, a = e.botpressSettings,n = document;
@@ -98,7 +98,7 @@ Copie o **Service Access Token** na aba **Settings** do WIT.AI e cole no campo *
 Neste exemplo, no arquivo content.yml foram configuradas as respostas para cada contexto definido no WIT.AI:
 
 ```yaml
-projetos: 
+projetos:
   - typing: true
     text: |
       Para a Pessoa Física e para o Empresário Individual – EI com enquadramento em Microempresário Individual – MEI o valor máximo é de R$ 700.000,00 (setecentos mil reais).
@@ -197,3 +197,58 @@ O IBM Watson extrai as seginte métricas:
 - Número total de chats
 - Número de mensagens sem classificação (não identificou intenção ou entidade)
 - Top 3 intenções e entidades
+
+## Rasa NLU e Rasa Core
+
+### Rasa NLU
+
+O [Rasa NLU](https://nlu.rasa.ai/) é uma ferramenta open source para processamento de linguagem natural, sendo focada em classificação de intenções e extração de identidades.
+Rasa é um conjunto de API's para construção de um parser que utiliza as bibliotecas de NLP e ML existentes. Sendo que, este pode ser utilizado como uma alternativa à ferramentas como: `wit`,`LUIS`,`Dialog Flow`, e etc.
+
+Segundo o estudo [Evaluating Natural Language Understanding Services for Conversational Question Answering Systems](http://www.sigdial.org/workshops/conference18/proceedings/pdf/SIGDIAL22.pdf), é possível perceber que o Rasa possui um desempenho muito bom comparado às principais ferramentas comerciais de processamento de linguagem natural, tanto em relação à desempenho quanto à acurácia da extração de entidades e intenções.
+
+### Utilizando o Rasa NLU
+
+Para utilizar o Rasa basta instalar o pacote do Rasa NLU, escolher o modelo de backend que melhor se aplica ao contexto em questão, e seguir o [tutorial de instalação](https://nlu.rasa.ai/installation.html). Como o Rasa utiliza bibliotecas python de ML para processamento, tanto o rasa_nlu quanto o backend podem ser instalados utilizando o `pip`.
+
+Os dados para treinamento do Rasa NLU seguem um padrão que consiste na entrada de texto a ser processada, definição da intenção correspondente àquela entrada e das entidades presentes. Os arquivos de treinamento ficam no diretório `data`.
+
+Para selecionar o pipeline de backend a ser utilizado, para isso o Rasa NLU utiliza um arquivo `JSON` que define o pipeline a ser utilizado, o diretório onde estão os arquivos para treinamento, onde devem ser criados os modelos gerados a partir do treinamento e outros metadados. Todas as possíveis configurações que podem ser utilizadas no arquivo de configuração podem ser encontradas na [documentação oficial](https://nlu.rasa.ai/config.html#section-configuration). Se o pipeline sendo utilizado for o do `SPACY + SKLEARN` por exemplo, pode-se criar um arquivo chamado `config_spacy.json`.
+
+Depois de especificar o arquivo de configuração bastará rodar a linha de comando para treinar os modelos, e em seguida subir o server do rasa. A partir daí já será possível processar textos e o Rasa NLU devolverá um `JSON` com a classificação da intenção e as entidades identificadas.
+Para um melhor entendimento da execução desses passos, basta seguir as instruções de construção de um [bot básico](https://nlu.rasa.ai/tutorial.html).
+
+### Rasa Core
+
+O [RASA Core](https://core.rasa.ai/) é uma ferramenta livre para construção de sistemas de conversação, como Messengers e Chat Bots.
+
+### Utilizando o Rasa Core
+
+Para utilização do Rasa Core, além das dependências instaladas para utilização do Rasa NLU, é necessário instalar apenas o seu pacote, seguindo a [documentação](https://core.rasa.ai/installation.html).
+
+É preciso ter um arquivo `domain.yml` que define o universo de atuação do bot. Dentro desse arquivo são especificadas as intenções e ações a serem utilizadas durante a execução do bot.
+
+Dentro do diretório `data` deve existir um arquivo `nlu.md` que define os textos relacionados à cada intenção. E um arquivo `stories.md` que descreve os contextos de conversação esperados a partir das intenções.
+
+Na pasta raiz do projeto é necessário um arquivo de configuração como o utilizado no Rasa NLU, que defina as configurações da pipeline a ser utilizada.
+
+Por último, é necessário executar os comandos para treinar o Rasa NLU e o Rasa Core. São nesses passos onde serão gerados os modelos e os arquivos de treinamento que o bot consumirá. E então, executar o comando para subir o server do Rasa Core.
+Para mais informações a respeito da execução destes passos, basta seguir os passos para [construção de um bot básico usando o Rasa Core](https://core.rasa.ai/tutorial_basics.html).
+
+### Vantagens
+  * Livre e grátis;
+  * Todos os serviços citados acima não informações relevantes à respeito das tecnologias usadas(algoritmos de ML e datasets), diferentemente do RASA, que é mais flexível e te permite facilmente escolher às ferramentas a serem utilizadas no módulo de backend;
+  * O Rasa apresenta performance similar ou superior aos serviços acima citados;
+  * Possui funcionalidade de importar dados em lote;
+
+### Limitações
+  * Uma das desvantagens em relação aos serviços NLU que são baseados em nuvem é que o Rasa não é tão facilmente escalável;
+  * O Rasa possui uma pequena base para treinamento inicial. Por exemplo, para o backend usando o MITIE, o Rasa vem com um modelo de linguagem inicial de aproximadamente 300 MB. Enquanto que as outras ferramentas, por serem comerciais, são alimentadas com grandes entradas de dados;  
+
+### Licença
+
+Tanto o Rasa NLU como o Rasa Core utilizam a licença permissiva **Apache License 2.0** - [Rasa NLU license](https://github.com/RasaHQ/rasa_nlu/blob/master/LICENSE.txt)/[Rasa Core license](https://github.com/RasaHQ/rasa_core/blob/master/LICENSE.txt).
+
+### Analytics
+
+Ambas as bibliotecas, Rasa core e Rasa NLU, não oferecem nativamente suporte à extração e análise de métricas.
