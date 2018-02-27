@@ -37,22 +37,32 @@ Após a estabilização e uso da tecnolgia do bot no Portal da Lei Rouanet, o bo
 
 ## Entregas
 
-### Entrega 1 (3 meses)
+### Entrega 1 (mar/2018)
 - Versão inicial do bot com o framework Hubot Natural;
 - Criação da base de conhecimentos baseada na ouvidoria da SEFIC;
 - Evolução do Hubot Natural, com contribuições da equipe no repositório oficial da ferramenta;
-- Estudo e definição da tecnologia para criação da nova versão do bot.
+- Estudo e definição da tecnologia para criação da nova versão do bot;
+- Colocar a primeira versão do bot em homologação nos servidores do MinC e lappis;
+- Colocar a primeira versão do bot em produção, a depender da decisão do MinC;
+- Assim que o bot for colocado em produção, iniciar o suporte ao MinC e a coleta de dados para posterior análise de desempenho e testes comparativos.
 
-### Entrega 2 (6 meses)
+### Entrega 2 (jun/2018)
 - Implementação da nova versão do bot, já utilizando uma abordagem mais poderosa de desenvolvimento de bots;
-- Criação de um ambiente de testes dos diferentes bots desenvolvidos.
+- Criação de um ambiente de testes dos diferentes bots desenvolvidos;
+- Suporte à versão de produção do bot;
+- Coleta de dados para análise e testes comparativos.
 
-### Entrega 3 (9 meses)
+### Entrega 3 (set/2018)
 - Desenvolvimento da interface gráfica para manipulação da base de conhecimentos de treinamento do bot;
-- Coletar métricas de uso do bot:
+- Suporte à versão de produção do bot;
+- Coletar e processar métricas de uso do bot:
   * Testes de usabilidade;
   * Testes A/B entre diferentes implementações ou bases de conhecimento do bot.
 
-### Entrega 4 (12 meses)
-- Coletar métricas de uso do bot:
+### Entrega 4 (dez/2018)
+- Colocar a segunda versão do bot em homologação nos servidores do MinC e lappis;
+- Colocar a segunda versão do bot em produção, a depender da decisão do MinC;
+- Melhoria da base de conhecimento;
+- Suporte à versão de produção do bot;
+- Coletar e processar métricas de uso do bot:
   * Número de atendimentos a usuários pelos servidores antes e depois da implementação do bot.
