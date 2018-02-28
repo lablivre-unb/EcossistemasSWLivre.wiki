@@ -3,7 +3,7 @@
 Frente Pesquisa/Paulo está ok:
 
 * A frente com paulo está andando bem, os formulários dos sêniors
-  e do cliente foi enviado hoje
+  e do cliente foram enviados hoje
 * Melissa pesquisando software livre e Léo devops, os dois
   estao usando o Lappis como estudo de caso, esta pesquisa
   dura o ano inteiro, estão hoje fazendo revisão sistemática
