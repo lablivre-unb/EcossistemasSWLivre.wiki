@@ -32,7 +32,7 @@ Agora basta fazer a conexão com o banco:
 
 [[images/DBeaver_step_1.png]]
 
-3. Preencha os campos ``` User name ``` e ``` Password ``` com suas credenciais, e os demais campos podem ficar com o default. Clique em ``` Next ```.
+3. Preencha os campos ``` User name ``` e ``` Password ``` com suas credenciais. Preencha o campo ``` Port ``` com o valor ``` 9000 ```, ou o número da porta mapeada no ``` docker-run ```, e os demais campos podem ficar com o default. Clique em ``` Next ```.
 
 [[images/DBeaver_step_2.png]]
 
