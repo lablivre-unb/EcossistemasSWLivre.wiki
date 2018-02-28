@@ -32,6 +32,13 @@ Agora basta fazer a conexão com o banco:
 
 [[images/DBeaver_step_1.png]]
 
+3. Preencha os campos ``` User name ``` e ``` Password ``` com suas credenciais, e os demais campos podem ficar com o default. Clique em ``` Next ```.
+
+[[images/DBeaver_step_2.png]]
+
+3. Clique em next
+
+[[images/DBeaver_step_3.png]]
 
 
 
