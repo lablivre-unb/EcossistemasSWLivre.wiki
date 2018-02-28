@@ -47,7 +47,7 @@ Agora basta fazer a conexão com o banco:
 
 5. De volta ao DBeaver, na lateral esquerda deve haver uma conexão (um item) com o nome "MS SQL Server - master". Inicie a conexão com um duplo clique no ítem ou clicando com o botão direito do mouse e clicando em "Connect". Baixe as depedências necessárias, caso o DBeaver informa que precisa.
 
-[[DBeaver_step_4.png]]
+[[images/DBeaver_step_4.png]]
 
 
 
