@@ -24,5 +24,13 @@ O container do VPN deve estar em execução, para visualizar as tabelas, procedu
 
     ``` $ dbeaver & ```
 
+Agora basta fazer a conexão com o banco:
+
+1. No menu superior, clique em **Database**, depois em **New Connection**
+
+2. Na coluna Name, selecione **MS SQL Server**, e depois selecione **jTDS driver**
+
+
+
 
 
