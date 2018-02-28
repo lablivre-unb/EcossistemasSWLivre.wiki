@@ -54,6 +54,11 @@
 * [Documentação LAPPIS - Gitlab](https://gitlab.com/lappis-unb/internal/docs)
 * [Google Drive Lappis](https://drive.google.com/drive/folders/0B3DSTBkA0nfXdmtxVUZRUnlWc1U)
 
+## Repositórios do MinC
+
+* https://github.com/culturagovbr
+* https://git.cultura.gov.br/sistemas
+
 ## Links externos
 
 * Taiga (Usado durante a Etapa/Entrega I): https://tree.taiga.io/project/lappis-ecossistema-software-livre/
