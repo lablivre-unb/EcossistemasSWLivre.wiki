@@ -30,7 +30,7 @@ Agora basta fazer a conexão com o banco:
 
 2. Na coluna Name, selecione **MS SQL Server**, e depois selecione **jTDS driver**
 
-[[DBeaver_step_1.png]]
+[[images/DBeaver_step_1.png]]
 
 
 
