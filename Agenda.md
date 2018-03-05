@@ -1,3 +1,22 @@
+## Fevereiro 2018
+  * 07.02, quarta-feira: folga carnaval
+  * 15.02, quinta-feira: volta às atividades
+  * 22.02, quinta-feita: [[reunião de planejamento do VerSalic|Reuniao-22-02-2018-VERSALIC]] [local: minc, hora: 10h]
+  * 26.02, segunda-feira: [[Reunião API|Reuniao-26-02-2018-API]]
+  * 26.02, segunda-feira: [[Reunião CHATBOT|Reuniao-26-02-2018-CHATBOT]]
+  * 26.02, segunda-feira: [[Reunião DEVOPS|Reuniao-26-02-2018-DEVOPS]]
+  * 26.02, segunda-feira: [[Reunião COORDENACAO/PESQUISA|Reuniao-26-02-2018-COORDENACAO-PESQUISA]]
+
+
+## Janeiro 2018
+  * 08.01, segunda-feira: volta às atividades
+
+## Dezembro 2107
+
+  * 20.12, quarta-feira: fim das atividades Lappis
+
+## Novembro 2017
+
 ## Outubro 2017
   * 02.10, segunda-feira: assinatura TED UnB/MinC
   * 16.10, segunda-feira: repasse financeiro
@@ -7,21 +26,3 @@
   * 24.10, terça-feira: workshop python com Fabio Mendes
   * 24.10, terça-feira: Definição metodologia - Modelo de processo ágil + definição de ferramenta
   * 25.10, quarta-feira: workshop infra Lappis com Luan Guimarães
-
-## Novembro 2017
-
-## Dezembro 2107
-
-  * 20.12, quarta-feira: fim das atividades Lappis
-
-## Janeiro 2018
-  * 08.01, segunda-feira: volta às atividades
-
-## Fevereiro 2018
-  * 07.02, quarta-feira: folga carnaval
-  * 15.02, quinta-feira: volta às atividades
-  * 22.02, quinta-feita: [[reunião de planejamento do VerSalic|Reuniao-22-02-2018-VERSALIC]] [local: minc, hora: 10h]
-  * 26.02, segunda-feira: [[Reunião API|Reuniao-26-02-2018-API]]
-  * 26.02, segunda-feira: [[Reunião CHATBOT|Reuniao-26-02-2018-CHATBOT]]
-  * 26.02, segunda-feira: [[Reunião DEVOPS|Reuniao-26-02-2018-DEVOPS]]
-  * 26.02, segunda-feira: [[Reunião COORDENACAO/PESQUISA|Reuniao-26-02-2018-COORDENACAO-PESQUISA]]
