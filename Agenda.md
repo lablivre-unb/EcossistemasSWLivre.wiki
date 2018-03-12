@@ -1,3 +1,12 @@
+## Março 2018
+
+  * 12.03, segunda-feira: [[Reunião CHATBOT|Reuniao-12-03-2018-CHATBOT]]
+  * 12.03, segunda-feira: [[Reunião API|Reuniao-12-03-2018-DESIGN]]
+  * 12.03, segunda-feira: [[Reunião GOVERNANÇA|Reuniao-12-03-2018-GOVERNANCA]]
+  * 12.03, segunda-feira: [[Reunião COORDENAÇÃO/PESQUISA|Reuniao-12-03-2018-COORDENACAO-PESQUISA]]
+  * 12.03, segunda-feira: [[Reunião API|Reuniao-12-03-2018-API]]
+  * 12.03, segunda-feira: [[Reunião DEVOPS|Reuniao-12-03-2018-DEVOPS]]
+
 ## Fevereiro 2018
   * 07.02, quarta-feira: folga carnaval
   * 15.02, quinta-feira: volta às atividades
