@@ -42,15 +42,3 @@ Planejamento referente à Etapa II do projeto (Março 2018 à Junho 2018)
 4. [Concluir e documentar principais serviços oferecidos pelo Lappis](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Reuni%C3%A3o-17-01-2018---DEVOPS) (frente: DevOps)
 -->
 
-### BOT Rouana
-
-...
-
-### Ver-Salic
-
-
-### Sali-Data
-
-
-### Devops
-
