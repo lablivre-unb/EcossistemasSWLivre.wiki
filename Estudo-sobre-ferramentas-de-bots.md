@@ -243,7 +243,7 @@ Para mais informações a respeito da execução destes passos, basta seguir os 
 
 ### Limitações
   * Uma das desvantagens em relação aos serviços NLU que são baseados em nuvem é que o Rasa não é tão facilmente escalável;
-  * O Rasa possui uma pequena base para treinamento inicial. Por exemplo, para o backend usando o MITIE, o Rasa vem com um modelo de linguagem inicial de aproximadamente 300 MB. Enquanto que as outras ferramentas, por serem comerciais, são alimentadas com grandes entradas de dados;  
+  * O Rasa possui uma pequena base para treinamento inicial. Por exemplo, para o backend usando o MITIE, o Rasa vem com um modelo de linguagem inicial de aproximadamente 300 MB. Enquanto que as outras ferramentas, por serem comerciais, são alimentadas com grandes entradas de dados;
 
 ### Licença
 
@@ -252,3 +252,75 @@ Tanto o Rasa NLU como o Rasa Core utilizam a licença permissiva **Apache Licens
 ### Analytics
 
 Ambas as bibliotecas, Rasa core e Rasa NLU, não oferecem nativamente suporte à extração e análise de métricas.
+
+## Integração dos serviços: BotPress + Rasa NLU + Spacy
+
+### Utilização do BotPress
+
+É preciso instalar o pacote do BotPress através do npm.
+```bash
+  npm install -g botpress
+```
+
+Para iniciar um projeto com o BotPress é preciso utilizar o comando abaixo indicando o nome do seu projeto.
+
+```bash
+  botpress init my-bot
+```
+
+Por último basta iniciar o serviço do BotPress.
+
+```bash
+  botpress start
+```
+
+Após a execução dos passos anteriores, o BotPress estará rodando por padrão na porta 5000.
+
+Para o BotPress se comunicar com o rasa é preciso instalar o Middleware do rasa, utilizando o comando abaixo.
+
+```bash
+  botpress install rasa
+```
+Em seguida, na aba `Rasa NLU` no dashboard à esquerda é necessário configurar o endereço do host onde o seu Rasa NLU está rodando no campo `Rasa Address`. Se o servidor do Rasa estiver rodando no mesmo host basta apontar para a respectiva porta, que por padrão é a porta 5000.
+Também é preciso definir no campo `Project Name` o nome da pasta de projeto onde estão os modelos do rasa, que por padrão é a pasta `default`.
+
+Se o servidor do Rasa NLU estiver rodando corretamente o Botpress já estará conectado corretamente e para utilizar o Rasa como backend basta configurar uma resposta que utilize o Middleware do Rasa no arquivo `index.js`. Como no exemplo abaixo, em que sempre que o Rasa NLU indentificar a intenção `greet` o Botpress usará uma das respostas definidas na tag 'greet_response', dentro do arquivo 'content.yml'.
+
+```javascript
+bp.hear({'rasa_nlu.intent.name': 'greet'}, (event) => {
+  event.reply('#greet_response')
+})
+```
+### Utilização do Rasa NLU
+
+É possível instalar o Rasa NLU diretamente pelo pip. No contexto desenvolvimento é mais interessante clonar o [repositório do Rasa](https://github.com/RasaHQ/rasa_nlu) uma vez que provavelmente vários arquivos serão modificados.
+
+Uma vez configurados os arquivos de acordo com o contexto em questão, é necessário executar o comando abaixo para treinar os modelos com o backend em questão.
+
+```bash
+python -m rasa_nlu.train -c sample_configs/config_spacy.json
+```
+E então basta subir o servidor do Rasa.
+
+```bash
+python -m rasa_nlu.server -c sample_configs/config_spacy.json
+```
+
+### Utilizando Botpress web
+
+O [Botpress web](https://github.com/botpress/modules/tree/master/packages/botpress-channel-web) permite a utilização do chat de duas formas, com um iframe que pode ser utilizado embutido em qualquer página, ou como um web-app na tela inteira.
+Para utilizar o Botpress web é necessário instalar o pacote via botpress ou npm:
+```bash
+botpress install botpress-platform-webchat
+```
+Uma vez instalado o Middleware web, é possível ver se este está ativado na aba Middleware no menu principal do Botpress, à esquerda no dashboard.  
+
+Para utilizar a `view mobile` basta acessar o link a seguir a partir do seu hostname:
+ ${HOSTNAME}/lite/?m=platform-webchat&v=fullscreen (e.g http://localhost:3000/lite/?m=platform-webchat&v=fullscreen
+
+Para embutir o chat em uma página qualquer basta adicionar o código abaixo ao final da tag `<body>` em qualquer arquivo html.
+
+```html
+<script src="<host>/api/botpress-platform-webchat/inject.js"></script>
+<script>window.botpressWebChat.init({ host: '<host>' })</script>
+```
