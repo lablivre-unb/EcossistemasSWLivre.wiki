@@ -324,3 +324,27 @@ Para embutir o chat em uma página qualquer basta adicionar o código abaixo ao 
 <script src="<host>/api/botpress-platform-webchat/inject.js"></script>
 <script>window.botpressWebChat.init({ host: '<host>' })</script>
 ```
+
+## Integração dos serviços: Rasa NLU + Rasa Core
+
+Para a instalação do Rasa Core através do [pip](https://pip.pypa.io/en/stable/installing/), utilize o comando abaixo:
+
+```bash
+  pip install rasa_core
+```
+
+Para a instalação do Rasa NLU, utilize o comando abaixo ou instale através do repositório conforme descrito no tópico anterior (Integração dos serviços: BotPress + Rasa NLU + Spacy).
+
+```bash
+  pip install rasa_nlu
+```
+É possível utilizar o sklearn, spaCy e MITIE como backend para o Rasa NLU. Para utilização do spaCy, execute os seguintes comandos:
+
+```bash
+pip install rasa_nlu[spacy]
+python -m spacy download en_core_web_md
+python -m spacy link en_core_web_md en
+```
+
+O tutorial do [Rasa Core](https://core.rasa.ai/tutorial_basics.html) descreve um passo a passo para a criação de um bot simples utilizando estas tecnologias.
+
