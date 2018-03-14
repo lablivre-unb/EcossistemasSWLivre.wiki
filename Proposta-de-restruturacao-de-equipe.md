@@ -18,7 +18,6 @@ Proposta feita por Carla e Joenio:
 
 ## API:
 1. **Luciano**
-1. Victor Navarro
 1. Bruna Pinos
 1. _nova bolsista_
 
@@ -33,7 +32,7 @@ Proposta feita por Carla e Joenio:
 1. Rodrigo Maia
 1. Fábio Teixera
 1. Eduardo Nunes
-1. _novA bolsista_
+1. Victor Navarro
 1. "joenio e carla"
 
 ## Coordenação
