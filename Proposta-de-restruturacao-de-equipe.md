@@ -7,16 +7,16 @@ Proposta feita por Carla e Joenio:
 ## Chatbot
 1. **Matheus Faria**
 1. Matheus Miranda
-1. Izabela
+1. Izabel 
 1. Arthur Temporim
 
-##SALIC-ML:
+## SALIC-ML:
 1. **Marcos Ronaldo**
 1. **Felipe Duerno**
 1. Marlon
 1. Alexandre Torres
 
-## API / SALIC-DATA:
+## API:
 1. **Luciano**
 1. Victor Navarro
 1. Bruna Pinos
