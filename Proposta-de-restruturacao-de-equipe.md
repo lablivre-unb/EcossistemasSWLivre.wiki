@@ -7,18 +7,17 @@ Proposta feita por Carla e Joenio:
 ## Chatbot
 1. **Matheus Faria**
 1. Matheus Miranda
-1. Izabel 
-1. Arthur Temporim
+1. Izabela
+1. Bruna Pinos
 
 ## SALIC-ML:
-1. **Marcos Ronaldo**
 1. **Felipe Duerno**
 1. Marlon
 1. Alexandre Torres
 
 ## API:
 1. **Luciano**
-1. Bruna Pinos
+1. **Marcos Ronaldo**
 1. _nova bolsista_
 
 ## DevOps
@@ -26,6 +25,7 @@ Proposta feita por Carla e Joenio:
 1. **Vitor Falcão**
 1. Victor Moura
 1. Guilherme
+1. Arthur Temporim
 
 ## Design / VerSalic
 1. Peter 
