@@ -48,7 +48,6 @@
 ## Documentação de Apoio
 
 * [Documentos sobre o processo da Lei Rouanet](https://drive.google.com/drive/folders/1TgcB14WjYwJcbFvHbkeJuyyTkM8chYMf)
-* [[Programação da Frente Power Vis|Frente-Power-Vis]]
 
 ## Documentação Técnica
 
