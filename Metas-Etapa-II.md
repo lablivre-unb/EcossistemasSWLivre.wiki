@@ -25,7 +25,7 @@ Planejamento referente à Etapa II do projeto (Março 2018 à Junho 2018)
 * Protótipos da solução VerSalic
 
 ### Salic-ML
-* Sistematizar modelo de processo e trabalho com machile learning
+* Sistematizar modelo de processo e trabalho com machine learning
 * Desenhar arquitetura da solução ML
 
 ### Pesquisa/Paulo
