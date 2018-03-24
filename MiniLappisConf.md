@@ -1,0 +1,7 @@
+### Segunda-feira, 26 de março de 2018, 17h
+
+* Ricardo Poppi: Máquina de Anticítera [20 min]
+* Fábio Mendes: FGAme [30 min]
+* Marcos Ronaldo: ???
+* Jonathan Moraes: Paradigma funcional e Elixir [30 min]
+* Gabriel: ???
