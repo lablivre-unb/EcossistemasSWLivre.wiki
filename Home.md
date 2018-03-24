@@ -15,7 +15,7 @@
 
 * Email: https://groups.google.com/d/forum/lappis-minc
 * Chat: https://chat.lappis.rocks/
-* [[MiniLappisConf|MiniLappisConf]
+* [[MiniLappisConf]]
 
 ## Etapa 0
 
