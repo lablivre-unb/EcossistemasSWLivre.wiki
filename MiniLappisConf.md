@@ -7,3 +7,4 @@
 | Marcos Ronaldo  | ???                          |         |
 | Jonathan Moraes | Paradigma funcional e Elixir | 30 min  |
 | Gabriel         | ???                          |         |
+| Edson Ma        | Derbake e clarinete          | 30 min  |
