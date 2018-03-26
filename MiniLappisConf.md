@@ -9,5 +9,7 @@
 
 ### Segunda-feira, 02 de abril de 2018, 17h
 
+| Palestrante     | Tema                         | Duração |
+| --------------- | ---------------------------- | ------- |
 | Marcos Ronaldo  | ???                          |         |
 | Gabriel         | ???                          |         |
