@@ -2,38 +2,36 @@
 
 ## Chatbot
 1. **Matheus Faria**
-1. Felipe Duerno
 1. Matheus Miranda
 1. Izabela
-1. Eduardo Nunes
-
-## API
-1. **Marcos Ronaldo**
-1. **Luciano**
-1. Edson Ma
-1. Fábio Teixera
-1. Victor Navarro
 1. Bruna Pinos
-1. Joao Guilherme
+
+## SALIC-ML:
+1. **Felipe Duerno**
 1. Marlon
-1. Arthur Temporim
 1. Alexandre Torres
 
+## API:
+1. **Luciano**
+1. **Marcos Ronaldo**
+1. _nova bolsista_
+
 ## DevOps
-1. ~~Luan~~
-1. ~~Jonathan~~
+1. Edson Ma
 1. **Vitor Falcão**
 1. Victor Moura
 1. Guilherme
+1. Arthur Temporim
 
-## Design
-1. Peter
-1. Rodrigo Maia
-1. _novo bolsista 1_
-1. _novo bolsista 2_
+## Design / VerSalic
+1. **Peter**
+1. **Rodrigo Maia**
+1. Fábio Teixera
+1. Eduardo Nunes
+1. Victor Navarro
+1. "joenio e carla"
 
 ## Coordenação
-1. ~~Alê Gomes~~
 1. **Carla Rocha**
 1. Fábio Mendes
 1. Lilian
@@ -44,5 +42,6 @@
 1. Hilmer Neri
 
 ## Governança
-1. Ricardo Poppi
-1. _novo bolsista 3_
+1. **Ricardo Poppi**
+1. Valéssion Brito
+1. Joao Guilherme
