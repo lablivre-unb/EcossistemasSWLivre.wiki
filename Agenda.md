@@ -6,6 +6,7 @@
   * 12.03, segunda-feira: [[Reunião COORDENAÇÃO/PESQUISA|Reuniao-12-03-2018-COORDENACAO-PESQUISA]]
   * 12.03, segunda-feira: [[Reunião API|Reuniao-12-03-2018-API]]
   * 12.03, segunda-feira: [[Reunião DEVOPS|Reuniao-12-03-2018-DEVOPS]]
+  * 27.03, terça-feira: [[Reunião alinhamento Salic-ML com Minc|Reuniao-27-03-2018-SALICML-MINC]]
 
 ## Fevereiro 2018
   * 07.02, quarta-feira: folga carnaval
