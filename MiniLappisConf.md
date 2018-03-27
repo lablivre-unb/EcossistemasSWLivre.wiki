@@ -1,12 +1,5 @@
 ## Próximos eventos
 
-### Segunda-feira, 09 de abril de 2018, 17h
-
-| Palestrante     | Tema                         | Duração |
-| --------------- | ---------------------------- | ------- |
-| Fabiana Goa     | GNU Health                   | 30 min (?) |
-
-
 ### Segunda-feira, 02 de abril de 2018, 17h
 
 | Palestrante     | Tema                         | Duração |
@@ -14,8 +7,13 @@
 | Marcos Ronaldo  | ???                          |         |
 | Gabriel         | ???                          |         |
 | Heloise Cullen  | ???                          |         |
-| Fabiana Goa     | ???                          |         |
 | Carla           | ???                          |         |
+
+### Segunda-feira, 09 de abril de 2018, 17h
+
+| Palestrante     | Tema                         | Duração |
+| --------------- | ---------------------------- | ------- |
+| Fabiana Goa     | GNU Health                   | 30 min (?) |
 
 ## Eventos passados
 
