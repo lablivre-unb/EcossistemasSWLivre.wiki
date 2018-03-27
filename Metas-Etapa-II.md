@@ -4,9 +4,9 @@ Planejamento referente à Etapa II do projeto (Março 2018 à Junho 2018)
 
 ## Metas Estratégicas
 
-* Transformar software culturais para dinâmica de práticas colaborativas e aberta ([meta estratégica 1](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Metas#meta-1-transforma%C3%A7%C3%A3o-de-software-legado-em-comunidades-de-software-aberto))
+* Transformar softwares culturais abrindo-os para práticas colaborativas e abertas ([meta estratégica 1](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Metas#meta-1-transforma%C3%A7%C3%A3o-de-software-legado-em-comunidades-de-software-aberto))
 * Estruturar a equipe e definir os primeiros passos da frente Governança ([meta estratégica 3](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Metas#meta-3-estudos-sobre-pr%C3%A1ticas-de-gest%C3%A3o-colaborativa-em-comunidades-de-software-aberto))
-* Refatorar e re-escrever chatbot usando tecnologias mais "inteligentes" ([meta estratégica 4](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Metas#meta-4-aprendizado-de-m%C3%A1quina-para-apoiar-a-fiscaliza%C3%A7%C3%A3o-da-lei-rouanet))
+* Refatorar e re-escrever chatbot usando tecnologias mais "inteligentes", iniciando a modelagem de um produto lappis de assistentes virtuais para serviços públicos ([meta estratégica 4](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Metas#meta-4-aprendizado-de-m%C3%A1quina-para-apoiar-a-fiscaliza%C3%A7%C3%A3o-da-lei-rouanet))
 * Coleta de dados para estudo sobre melhoria das práticas de gestão e desenvolvimento de software livre ([meta estratégica 3](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Metas#meta-3-estudos-sobre-pr%C3%A1ticas-de-gest%C3%A3o-colaborativa-em-comunidades-de-software-aberto))
 * Primeitos passos para estudos sobre processos técnicos e gerenciais para aferição e aceitação de produtos de software ([meta estratégica 6](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Metas#meta-6-estudos-dos-processos-t%C3%A9cnicos-e-gerenciais-minc-para-aferi%C3%A7%C3%A3o-e-aceita%C3%A7%C3%A3o-de-produtos-de-software))
 
