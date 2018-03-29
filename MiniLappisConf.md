@@ -4,11 +4,11 @@
 
 | Palestrante     | Tema                         | Duração |
 | --------------- | ---------------------------- | ------- |
+| Carla Rocha     | ???                          |         |
+| Bruna Moreira   | Inkscape for Dummies         | 30 min  |
 | Marcos Ronaldo  | ???                          |         |
 | Gabriel         | ???                          |         |
 | Heloise Cullen  | ???                          |         |
-| Carla Rocha     | ???                          |         |
-| Bruna Moreira   | Inkscape for Dummies         | 30 min  |
 
 ### Segunda-feira, 09 de abril de 2018, 17h
 
