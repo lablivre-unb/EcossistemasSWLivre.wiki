@@ -7,14 +7,14 @@
 | Marcos Ronaldo  | ???                          |         |
 | Gabriel         | ???                          |         |
 | Heloise Cullen  | ???                          |         |
-| Carla           | ???                          |         |
+| Carla Rocha     | ???                          |         |
 | Bruna Moreira   | Inkscape for Dummies         | 30 min  |
 
 ### Segunda-feira, 09 de abril de 2018, 17h
 
 | Palestrante     | Tema                         | Duração |
 | --------------- | ---------------------------- | ------- |
-| Fabiana Goa     | GNU Health                   | 30 min (?) |
+| Fabiana Goa     | GNU Health                   | 30 min  |
 
 ## Eventos passados
 
