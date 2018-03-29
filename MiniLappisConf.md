@@ -8,6 +8,7 @@
 | Gabriel         | ???                          |         |
 | Heloise Cullen  | ???                          |         |
 | Carla           | ???                          |         |
+| Bruna Moreira   | Inkscape for Dummies         | 30 min  |
 
 ### Segunda-feira, 09 de abril de 2018, 17h
 
