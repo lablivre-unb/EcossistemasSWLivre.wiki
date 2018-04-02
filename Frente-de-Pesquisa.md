@@ -221,3 +221,70 @@ Cabe a ressalva de que a palavra utilizada – "essencial" – é uma palavra fo
 **Análise**: 3 pessoas se sentem "pouco confortáveis". Não há correlação disso com o envolvimento ou não com o cliente. Todos os 3 disseram que entendem "moderadamente" da parte técnica com as quais estão envolvidas. Coerente. Mas há outros 4 que mesmo entendendo moderadamente, se sentem "confortáveis" para resolver os problemas técnicos. Nenhum dos líderes se sentem "pouco confortáveis", o que sinaliza uma boa escolha dos líderes.
 
 **Resposta do LAPPIS**: ...
+
+***
+
+**Pergunta**: Você sente-se confortável em adicionar novas funcionalidades ou recursos no projeto?
+
+**Análise**: Tem alunos que se sente mais a vontade para adicionar funcionalidades do que para resolver problemas técnicos; e tem alunos que se sente mais a vontade para resolver problemas técnicos do que para adicionar novas funcionalidades. Interessante e positiva essa variação de perfil.
+
+**Resposta do LAPPIS**: ...
+
+
+***
+
+**Pergunta**: Você sente-se confortável em revisar contribuições técnicas (merge request, código etc) de outras pessoas da equipe?
+
+**Análise**: 2 alunos se sentem pouco confortáveis. Mas aparentemente não há correlação com outras características dos alunos. Isso talvez se deva ao fato de que nesse projeto a produção de código-fonte é relativamente pequena.
+
+**Resposta do LAPPIS**: ...
+
+***
+
+**Pergunta**: Você acha necessário para o projeto a presença de um time específico de DevOps?
+
+**Análise**: Essa é uma questão polêmica na comunidade DevOps. Afinal, se DevOps é a colaboração entre dois times (devs e ops), pode parecer contraditório a existência de uma equipe DevOps. Talvez o time de DevOps seja, nesse caso, um "time de automação". Após a automação estar configurada, seria esse time dissolvido? No formulário temos meio a meio "muito importante" vs "importante". Ninguém achou pouco importante ou não opinou.
+
+**Resposta do LAPPIS**: A ideia é dissolver e disseminar o conhecimento na equipe.
+
+_Joenio:_ caso a equipe seja dissolvida alerto para a necessidade de continuar existindo alguém responsável pelo “ops”, ou como se dizia antigamente “sysadmin”. Cuidar de infraestrutura é um trabalho que consome tempo e exige cuidado, corre-se o risco da infra se degradar ao longo do tempo quando não há uma equipe (mesmo que seja de apenas 1 pessoa), usualmente os/as “dev” por estarem lidando com responsabilidades de entrega ao cliente não conseguem ter tempo para cuidar da infraestrutura adequadamente.
+
+***
+
+**Pergunta**: Você teria algum outro comentário sobre o seu envolvimento técnico com o projeto?
+
+**Análise**: Um aluno defende que todos devem ter conhecimento de DevOps, mesmo que alguns tenha mais que os outros. Essa é uma possível prática seguida nas organizações no contexto de times multi-funcionais.
+
+**Resposta do LAPPIS**: ...
+
+***
+
+**Pergunta**: É confortável para você fazer um relato durante o stand-up?
+
+**Análise**: Ninguém está desconfortável.
+
+**Resposta do LAPPIS**: ...
+
+***
+
+**Pergunta**: É confortável para você parear com os demais alunos?
+
+**Análise**: Ninguém está desconfortável. E é mais confortável que fazer o stand-up!
+
+**Resposta do LAPPIS**: Cremos que seja pela afinidade / amizade entre os alunos dos times.
+
+***
+
+**Pergunta**: É confortável para você parear com os desenvolvedores seniores?
+
+**Análise**: 2 nunca parearam com os seniores. É importante garantir que isso aconteça.
+
+**Resposta do LAPPIS**: ...
+
+***
+
+**Pergunta**: É confortável para você tirar dúvidas com os desenvolvedores seniores remotamente?
+
+**Análise**: 2 estão "poucos confortáveis". Aparentemente nenhuma correlação dos dados. Relevante investigar substantivamente os casos concretos.
+
+**Resposta do LAPPIS**: ...
