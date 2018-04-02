@@ -4,7 +4,7 @@
 
 |    | Palestrante     | Tema                         | Duração |
 | -- | --------------- | ---------------------------- | ------- |
-| 1º | Jonathan Moraes | Integração Gitlab com Github | 30 min  |
+| 1º | Jonathan Moraes | Integração Gitlab e Github   | 30 min  |
 | 2º | Milene          | ?                            | 30 min  |
 | 3º | Bruna Moreira   | Inkscape for Dummies         | 30 min  |
 | 4º | _todos_         | _lightning talks_            | 30 min  |
