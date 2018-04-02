@@ -157,3 +157,67 @@ Cabe a ressalva de que a palavra utilizada – "essencial" – é uma palavra fo
 **Análise**: Mesmo estando no início do projeto, metade dos alunos (6) dizem que "muito". Apenas 1 aluno disse que ainda não interagiu com o cliente. Nesse estágio do projeto, me parece um bom sinal de que o cliente está disposto a colaborar.
 
 **Resposta do LAPPIS**: ...
+
+***
+
+**Pergunta**: A perspectiva de lançar continuamente novas versões de um produto de software em produção é motivador para você?
+
+**Análise**: 9 dizem que "muito e 2 "moderadamente". Não há correlação total, mas esses 2 do "moderadamente" são mais novos em idade do que a média.
+
+**Resposta do LAPPIS**: ...
+
+***
+
+**Pergunta**: A participação do cliente real (equipe do MinC) nas reuniões de planejamento e de encerramento de Sprints está sendo importante para o desenvolvimento do projeto?
+
+**Análise**: 6 "muito" e 3 "moderadamente". Interessante seria investigar substantivamente a opinião dos 2 que "não sabem / não querem opinar".
+
+**Resposta do LAPPIS**: _INVESTIGAR: acho que é porque não tiveram oportunidade_
+
+***
+
+**Pergunta**: O que você acha de escrever os requisitos junto com o cliente (funcionários do MinC)?
+
+**Análise**: De forma geral positivo, sendo que só 2 não tiveram essa experiência.
+
+**Resposta do LAPPIS**: ...
+
+***
+
+**Pergunta**: Você tem vontade de participar de reuniões estratégicas do projeto com o MinC?
+
+**Análise**: Esperaríamos uma aceitação de 100% aqui, mas apenas 7 desejam ter essa experiência. 3 ainda estão na dúvida e 1 explicitamente disse "não". Talvez a inexperiência dificulte aos alunos entender o valor na participação dessas reuniões. Uma verificação desse sentimento seria interessante.
+
+**Resposta do LAPPIS**: Muitos julgam as reuniões muito longas e desnecessárias, pois estamos tendo um volume de reuniões muito grande, o que tem tirado o foco do trabalho prático.
+
+***
+
+**Pergunta**: Em linhas gerais, como você descreve até aqui a interação entre a equipe da UnB e a equipe do MinC?
+
+**Análise**: No geral, comentários positivos. Destaque para "A Equipe do MinC está bem presente e envolvida no projeto".
+
+**Resposta do LAPPIS**: ...
+
+***
+
+**Pergunta**: Você teria algum outro comentário sobre as suas experiências dentro do projeto?
+
+**Análise**: Uma pessoa relatou sobre a dificuldade de se fazer os requisitos quando "não há um produto/serviço específico que o cliente quer, e sim objetivos gerais a serem atendidos". Essa indagação é razoável, mas talvez caiba esclarecer aos alunos no que um projeto de pesquisa difere de projetos de software mais convencionais.
+
+**Resposta do LAPPIS**: ...
+
+***
+
+**Pergunta**: Até aqui, você entende tecnicamente (ex.: a arquitetura geral, pipeline de entrega etc) a frente de trabalho que está envolvido?
+
+**Análise**: Todos entendem mais que "pouco", o que é bom.
+
+**Resposta do LAPPIS**: As frentes de trabalho até então estavam muito mutáveis, tendo um mesmo alunos lidando com vários softwares legados. Então era difícil fixar um conhecimento profundo sobre os mesmos.
+
+***
+
+**Pergunta**: Você sente-se confortável para resolver problemas técnicos do projeto?
+
+**Análise**: 3 pessoas se sentem "pouco confortáveis". Não há correlação disso com o envolvimento ou não com o cliente. Todos os 3 disseram que entendem "moderadamente" da parte técnica com as quais estão envolvidas. Coerente. Mas há outros 4 que mesmo entendendo moderadamente, se sentem "confortáveis" para resolver os problemas técnicos. Nenhum dos líderes se sentem "pouco confortáveis", o que sinaliza uma boa escolha dos líderes.
+
+**Resposta do LAPPIS**: ...
