@@ -7,7 +7,7 @@
 | 1º | Jonathan Moraes | Integração Gitlab com Github | 30 min  |
 | 2º | Milene          | ?                            | 30 min  |
 | 3º | Bruna Moreira   | Inkscape for Dummies         | 30 min  |
-| 4º || _lightning talks_                             | 30 min  |
+| 4º | _todos_         | _lightning talks_            | 30 min  |
 
 ### Segunda-feira, 09 de abril de 2018, 17h
 
@@ -17,7 +17,7 @@
 | Marcos Ronaldo  | Game Design                  | 10 min  |
 | Heloise Cullen  | ???                          |         |
 | Izabela Cardoso | ???                          |         |
-| Carla Rocha     | ???                          | 30 min  |
+| Carla Rocha     | Reconstrução 3D              | 30 min  |
 
 ## Eventos passados
 
