@@ -5,9 +5,9 @@
 |    | Palestrante     | Tema                         | Duração |
 | -- | --------------- | ---------------------------- | ------- |
 | 1º | Jonathan Moraes | Integração Gitlab com Github | 30 min  |
-| 2º | Milene          | ???                          | 30 min  |
+| 2º | Milene          | ?                            | 30 min  |
 | 3º | Bruna Moreira   | Inkscape for Dummies         | 30 min  |
-| 4º || _lightning talks                              | 30 min  |
+| 4º || _lightning talks_                             | 30 min  |
 
 ### Segunda-feira, 09 de abril de 2018, 17h
 
