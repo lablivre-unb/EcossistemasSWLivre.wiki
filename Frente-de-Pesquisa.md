@@ -288,3 +288,119 @@ _Joenio:_ caso a equipe seja dissolvida alerto para a necessidade de continuar e
 **Análise**: 2 estão "poucos confortáveis". Aparentemente nenhuma correlação dos dados. Relevante investigar substantivamente os casos concretos.
 
 **Resposta do LAPPIS**: ...
+
+***
+
+**Pergunta**: Você teria algum outro comentário sobre a comunicação dentro do projeto?
+
+**Análise**: Time valoriza o compartilhamento de tempo-espaço entre os integrantes, já que em times distribuídos a dificuldade com a comunicação é maior.
+
+**Resposta do LAPPIS**: ...
+
+
+***
+
+**Pergunta**: Você está contribuindo para algum software livre no contexto do projeto MinC?
+
+**Análise**: 9 sim! Bom! 1 pessoa não sabe, interessante... talvez isso não esteja sendo ressaltado para os alunos
+
+**Resposta do LAPPIS**: ...
+
+
+***
+
+**Pergunta**: Para quais projetos de software livre você contribui no contexto do projeto MinC?
+
+**Análise**: Alguns projetos (ex Rocket Chat, Hubot) parecem ser bem sofisticados. Bem positivo.
+
+**Resposta do LAPPIS**: ...
+
+
+***
+
+**Pergunta**: Essa é a primeira vez que você contribui com um software livre?
+
+**Análise**: 9 não! Esse resultado se deve, em parte, à disciplina de manutenção e evolução de software.
+
+**Resposta do LAPPIS**: Existem muitos membros que já eram do LAPPIS, e tiveram contato com software livre em outros projetos também.
+
+
+***
+
+**Pergunta**: Você contribui para os mesmos sistemas de software livre do projeto MinC fora do horário/contexto do projeto?
+
+**Análise**: Apenas 2 disseram que sim. Mas se os alunos não têm horários fixos no projeto, cabe ressalvar que talvez fazer essa separação de “hora/contexto fora do projeto” talvez não seja tão simples.
+
+**Resposta do LAPPIS**: ...
+
+
+***
+
+**Pergunta**: Sobre a sua interação com a comunidade (externa) de software livre dos projetos que fazem parte do contexto do MinC, quais meios de comunicação você utiliza com mais frequência?
+
+**Análise**: Issues e merge request na frente.
+
+**Resposta do LAPPIS**: ...
+
+
+***
+
+**Pergunta**: Você teve ajuda da(s) comunidade(s) do(s) projeto(s) de software livre para o(s) qual(is) você contribui no contexto do projeto MinC?
+
+**Análise**: 3 ainda não pediram ajuda. Mas 4 tiveram "pouca" ajuda. Isso parece mostrar o clássico problema das comunidades de software livre não receberam os novatos da forma mais adequada.
+
+**Resposta do LAPPIS**: ...
+
+
+***
+
+**Pergunta**: Você contribui fora do horário do projeto MinC para outros projetos de software livre (não relacionados com o MinC)?
+
+**Análise**: 8 sim. Bastante! Em alguns casos, isso parece se dever a disciplinas da faculdade.
+
+**Resposta do LAPPIS**: ...
+
+
+***
+
+**Pergunta**: Qual é a sua principal motivação para contribuir com um projeto de software livre?
+
+**Análise**: Aprendizado técnico na frente. Embora no caso dos alunos a experiência esteja mais ligada às disciplinas, esse enfoque no aprendizado como motivação pode talvez ser usado pelas comunidades para ajudar a atrair contribuintes.
+
+**Resposta do LAPPIS**: ...
+
+
+***
+
+**Pergunta**: Você acredita que contribuir para um projeto de software livre seja importante profissionalmente?
+
+**Análise**: Nenhum "não"! Apenas 1 "indiferente". Aparente valorização do Software Livre.
+
+**Resposta do LAPPIS**: Esta pergunta no contexto do LAPPIS não dá muita liberdade para a pessoa dar uma opinião sincera, já que há uma cultura forte de software livre no laboratório. Não estou certo se o resultado pode ser considerado, talvez explorar o tema com outras perguntas mais subjetivas.
+
+
+***
+
+**Pergunta**: Para você, de que maneira contribuir com software livre pode ajudar outras pessoas e/ou a sociedade?
+
+**Análise**: No geral "compartilhando conhecimento". Nos chamou a atenção uma resposta: "Fornecendo serviços de forma gratuita para as pessoas". Embora não haja resposta errada, essa resposta mostra um certo descompasso com as ideias centrais do movimento Software Livre e mesmo do Código Aberto. Mas essa confusão é razoável considerando a pouca experiência dos alunos.
+
+**Resposta do LAPPIS**: ...
+
+
+***
+
+**Pergunta**: Você teria outros comentários sobre seu envolvimento com software livre?
+
+**Análise**: Nenhum comentário!
+
+**Resposta do LAPPIS**: ...
+
+
+***
+
+**Pergunta**: Sobre práticas de DevOps
+
+**Análise**: Equipe aparentemente experiente. Um dos líderes já usou todas as práticas mencionadas! O que mais uma vez reforça a aparente boa escolha das lideranças. A prática mais desconhecida é a automação de teste de infraestrutura, que de fato é algo mais raro nas organizações. Nos chamou a atenção o fato de que 3 respondentes não saberem o que é "teste de desempenho". Todos eles têm experiência com máquinas virtuais / contêineres! Todos sabem o que é entrega contínua. Ou seja, os conhecimentos DevOps parecem bem difundidos na equipe.
+
+**Resposta do LAPPIS**: ...
