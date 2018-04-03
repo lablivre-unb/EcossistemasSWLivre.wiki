@@ -1,14 +1,5 @@
 ## Próximos eventos
 
-### Segunda-feira, 02 de abril de 2018, 17h
-
-|    | Palestrante     | Tema                         | Duração |
-| -- | --------------- | ---------------------------- | ------- |
-| 1º | Jonathan Moraes | Integração Gitlab e Github   | 30 min  |
-| 2º | Milene          | ?                            | 30 min  |
-| 3º | Bruna Moreira   | Inkscape for Dummies         | 30 min  |
-| 4º | _todos_         | _lightning talks_            | 30 min  |
-
 ### Segunda-feira, 09 de abril de 2018, 17h
 
 | Palestrante     | Tema                         | Duração |
@@ -20,6 +11,14 @@
 | Carla Rocha     | Reconstrução 3D              | 30 min  |
 
 ## Eventos passados
+
+### Segunda-feira, 02 de abril de 2018, 17h
+
+|    | Palestrante     | Tema                         | Duração |
+| -- | --------------- | ---------------------------- | ------- |
+| 1º | Jonathan Moraes | Integração Gitlab e Github   | 30 min  |
+| 2º | Milene          | Computação Ubíqua            | 30 min  |
+| 3º | Bruna Moreira   | Inkscape for Dummies         | 30 min  |
 
 ### Segunda-feira, 26 de março de 2018, 17h
 
