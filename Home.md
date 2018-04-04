@@ -29,6 +29,8 @@
 ## Etapa 2 - E2
 
 * [[Metas e objetivos do projeto - Etapa 2|Metas-Etapa-II]] (Março 2018 à Junho 2018)
+* [Material Acompanhamento Entrega II (relatório, anexos, apresentação etc)](https://github.com/lappis-unb/EcossistemasSWLivre/tree/master/Relatorios/R2)
+
 
 ## Etapa 3 - E3
 
