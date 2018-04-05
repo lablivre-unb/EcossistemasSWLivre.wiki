@@ -1,4 +1,9 @@
-# Rouna - Homologação
+# Rouana - Homologação
+
+Inicie um diálogo com o assistente virtual de incentivo à cultura (bot Rouana) disponível
+no endereço abaixo e tente compreender e aprender os objetivos de aprendizagem que seguem.
+
+* http://endereço-do-bot-rouana-aqui.gov.br
 
 ## Perguntas - Objetivos de Aprendizagem
 
