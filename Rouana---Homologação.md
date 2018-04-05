@@ -1,0 +1,17 @@
+# Rouna - Homologação
+
+## Perguntas - Objetivos de Aprendizagem
+
+1. Aprenda o que é a Lei Rouanet.
+1. Descubra quantos projetos já participaram da Lei Rouanet.
+1. Entenda o papel da SEFIC e MinC na Lei Rouanet.
+
+1. Você fez sua proposta de projeto, e quer saber quando você pode começar a captar os recursos para ele, descubra como e quando você estará autorizado para fazer isso.
+1. Seu projeto está na situação D52, descubra o que isso significa.
+1. Seu projeto já foi enquadrado, aprenda como desistir do prazo recursal.
+1. Descubra como recuperar sua senha no SALIC.
+1. Descubra como fazer o cadastramento de proponentes no SALIC.
+
+1. Descubra como você pode vincular o seu CPF ao CNPJ.
+1. Aprenda a como fazer sua proposta de projeto. 
+1. O valor do ingresso do seu projeto é maior que 250 reais, descubra como é possível cadastrar um valor maior.
