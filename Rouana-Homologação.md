@@ -16,3 +16,9 @@
 1. Aprenda a como fazer sua proposta de projeto. 
 1. O valor do ingresso do seu projeto é maior que 250 reais, descubra como é possível cadastrar um valor maior.
 1. Você passou a manhã de hoje preenchendo a proposta no SALIC, porém ao retornar ao sistema você notou que ela não tinha sido salva, descubrar como resolver isso.
+
+1. Descubra a diferença entre contrato de patrocínio e carta de intenção.
+1. Descubra em qual banco você pode abrir a conta do seu projeto
+1. Aprenda se você pode utilizar o dinheiro captado em aplicações financeiras.
+1. Seu projeto já começou a captar recursos, descubra quando você pode movimentar o recurso captado.
+1. Você conseguiu captar mais do que o requistado para o seu projeto, descubra o que fazer nesta situação.
