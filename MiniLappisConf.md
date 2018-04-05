@@ -6,7 +6,6 @@
 | --------------- | ---------------------------- | ------- |
 | Fabiana Goa     | GNU Health                   | 30 min  |
 | Marcos Ronaldo  | Game Design                  | 10 min  |
-| Heloise Cullen  | ???                          |         |
 | Izabela Cardoso | ???                          |         |
 | Carla Rocha     | Reconstrução 3D              | 30 min  |
 
