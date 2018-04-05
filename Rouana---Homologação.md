@@ -15,3 +15,4 @@
 1. Descubra como você pode vincular o seu CPF ao CNPJ.
 1. Aprenda a como fazer sua proposta de projeto. 
 1. O valor do ingresso do seu projeto é maior que 250 reais, descubra como é possível cadastrar um valor maior.
+1. Você passou a manhã de hoje preenchendo a proposta no SALIC, porém ao retornar ao sistema você notou que ela não tinha sido salva, descubrar como resolver isso.
