@@ -9,6 +9,13 @@
 | Izabela Cardoso | ???                          |         |
 | Carla Rocha     | Reconstrução 3D              | 30 min  |
 
+### Segunda-feira, 16 de abril de 2018, 17h
+
+| Palestrante     | Tema                               | Duração |
+| --------------- | ---------------------------------- | ------- |
+| Luan            | Sintetizador de som com Puredata   | 30 min  |
+| Valéssio Brito  | ?                                  | 30 min  |
+
 ## Eventos passados
 
 ### Segunda-feira, 02 de abril de 2018, 17h
