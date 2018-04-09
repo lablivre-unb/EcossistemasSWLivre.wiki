@@ -22,7 +22,7 @@
 
 | Palestrante     | Tema                                    | Duração |
 | --------------- | --------------------------------------- | ------- |
-| Arthur temporim | Conhecimento empírico em Arch Linux     | 30 min  |
+| Arthur Temporim | Conhecimento empírico em Arch Linux     | 30 min  |
 | ???             | ???                                     | 30 min  |
 | ???             | ???                                     | 30 min  |
 
