@@ -17,6 +17,16 @@
 | Fabiana Goa     | GNU Health                              | 30 min  |
 | David Carlos    | Introdução a Web Components com Polymer | ?       |
 
+
+### Segunda-feira, 23 de abril de 2018, 17h
+
+| Palestrante     | Tema                                    | Duração |
+| --------------- | --------------------------------------- | ------- |
+| Arthur temporim | Conhecimento empírico em Arch Linux     | 30 min  |
+| ???             | ???                                     | 30 min  |
+| ???             | ???                                     | 30 min  |
+
+
 ## Eventos passados
 
 ### Segunda-feira, 02 de abril de 2018, 17h
