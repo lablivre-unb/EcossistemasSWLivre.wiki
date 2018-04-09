@@ -6,12 +6,15 @@ Esta versão se utiliza de técnicas simples de Aprendizagem de Máquina aliment
 
 ## Testes para homologação
 
-Inicie um diálogo com o assistente virtual de incentivo à cultura (bot Rouana) disponível
-no endereço abaixo e tente compreender e aprender os objetivos de aprendizagem que seguem.
+A **chatbot Rouana** está em fase final de desenvolvimento da sua primeira versão e será disponibilizada em produção no portal da Lei de Incentivo à Cultura (Lei Rouanet) após homologação desta versão inicial, dessa forma, com objetivo de homologar a **chatbot Rouana** inicie um diálogo com o assistente virtual de incentivo à cultura (chatbot Rouana) disponível no endereço abaixo e tente compreender e aprender os objetivos de aprendizagem que seguem.
 
 * https://rouana.lappis.rocks/
 
-Para fins dessa homologação, a Rouana vai te pedir nome e email. Preencha corretamente para podermos analisar com qualidade os dados dos testes.
+É importante que durante a interação com a **Rouana** você assuma o papel de um cidadão comum sem conhecimento prévio sobre a Lei Rouanet ou sobre o sistema SALIC e seus procedimentos internos. Nesta fase de homologação a **chatbot Rouana** irá solicitar sua identificação através de **Nome** e **Email**, peeencha corretamente para podermos analisar com qualidade os dados dos testes, esta identificação não será solicitada ao cidadão quando a **Rouana** entrar em produção.
+
+Ao final dos testes solicitamos que você responda a pesquisa no link abaixo se identificando com o mesmo **Nome** e **Email** informados ao **chatbot Rouana**, os resultados desta pesquisa irão guiar os próximos passos do desenvolvimento do assistente virtual, além de servir como fonte para correções de eventuais falhas e problemas nesta primeira versão do assistente.
+
+* https://rouana.lappis.rocks/pesquisa
 
 ## Objetivos de Aprendizagem
 
