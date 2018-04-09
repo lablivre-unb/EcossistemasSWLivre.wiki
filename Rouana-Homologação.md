@@ -20,6 +20,8 @@ Ao final dos testes solicitamos que você responda a pesquisa no link abaixo se 
 
 ## Objetivos de Aprendizagem
 
+Tente aprender através do diálogo com a **Rouana** dois objetivos de aprendizagem de cada um dos grupos abaixo, selecione 2 objetivos quaisquer de cada grupo usando seus próprios critérios.
+
 ### Objetivos de Aprendizagem - Grupo 01
 
 1. Aprenda o que é a Lei Rouanet.
