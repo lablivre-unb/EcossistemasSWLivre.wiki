@@ -20,9 +20,13 @@ Ao final dos testes solicitamos que você responda a pesquisa no link abaixo se 
 
 ## Objetivos de Aprendizagem
 
+### Objetivos de Aprendizagem - Grupo 01
+
 1. Aprenda o que é a Lei Rouanet.
 1. Descubra quantos projetos já participaram da Lei Rouanet.
 1. Entenda o papel da SEFIC e MinC na Lei Rouanet.
+
+### Objetivos de Aprendizagem - Grupo 02
 
 1. Imagine que você fez sua proposta de projeto, e quer saber quando você pode começar a captar os recursos para ele, descubra como e quando você estará autorizado para fazer isso.
 1. Seu projeto está na situação D52, descubra o que isso significa.
@@ -30,10 +34,14 @@ Ao final dos testes solicitamos que você responda a pesquisa no link abaixo se 
 1. Descubra como recuperar sua senha no SALIC.
 1. Descubra como fazer o cadastramento de proponentes no SALIC.
 
+### Objetivos de Aprendizagem - Grupo 03
+
 1. Descubra como você pode vincular o seu CPF ao CNPJ.
 1. Aprenda como fazer sua proposta de projeto. 
 1. O valor do ingresso do seu projeto é maior que 250 reais, descubra como é possível cadastrar um valor maior.
 1. Você passou a manhã de hoje preenchendo a proposta no SALIC, porém ao retornar ao sistema você notou que ela não tinha sido salva, descubrar como resolver isso.
+
+### Objetivos de Aprendizagem - Grupo 04
 
 1. Descubra a diferença entre contrato de patrocínio e carta de intenção.
 1. Descubra em qual banco você pode abrir a conta do seu projeto.
