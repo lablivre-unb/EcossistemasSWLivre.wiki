@@ -2,11 +2,11 @@
 
 ### Segunda-feira, 09 de abril de 2018, 17h
 
-| Palestrante     | Tema                               | Duração |
-| --------------- | ---------------------------------- | ------- |
-| Marcos Ronaldo  | Uso básico dos componentes Android | 10 min  |
-| Izabela Cardoso | Tecnologias na Netflix             | 30 min  |
-| Carla Rocha     | Reconstrução 3D                    | 30 min  |
+|    | Palestrante     | Tema                               | Duração |
+| -- | --------------- | ---------------------------------- | ------- |
+| 1º | Carla Rocha     | Reconstrução 3D                    | 30 min  |
+| 2º | Izabela Cardoso | Tecnologias na Netflix             | 30 min  |
+| 3º | Marcos Ronaldo  | Uso básico dos componentes Android | 30 min  |
 
 ### Segunda-feira, 16 de abril de 2018, 17h
 
