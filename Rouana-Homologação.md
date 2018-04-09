@@ -2,19 +2,19 @@
 
 ## O que é a Rouana?
 
-A **chatbot Rouana** é a assistente virtual de incentivo à Cultura em desenvolvimento pelo MinC, em parceria com o LAPPIS (UnB - FGA), para interagir com os cidadãos (produtores culturais e outros interessados na lei Rouanet) de forma simplificada com objetivo de apoiá-los no entendimento da Lei Rouanet e no uso da plataforma SALIC.
+A **chatbot Rouana** é a assistente virtual de incentivo à Cultura em desenvolvimento pelo MinC, em parceria com o LAPPIS (UnB - FGA), para interagir com os cidadãos (produtores culturais e outros interessados) de forma simplificada com objetivo de apoiá-los no entendimento da Lei Rouanet e no uso da plataforma SALIC.
 
-Esta versão se utiliza de técnicas simples de Aprendizagem de Máquina alimentada (treinada) com as perguntas e respostas fornecidas pela ouvidoria da SEFIC (Secretaria de Fomento e Incentivo a Cultura).
+Esta **versão 0.1 (beta)** se utiliza de técnicas simples de Aprendizagem de Máquina alimentada (treinada) com as perguntas e respostas fornecidas pela ouvidoria da SEFIC (Secretaria de Fomento e Incentivo a Cultura).
 
 ## Testes para homologação
 
-A **chatbot Rouana** está em fase final de desenvolvimento da sua primeira versão e será disponibilizada em produção no portal da Lei de Incentivo à Cultura (Lei Rouanet) após homologação desta versão inicial, dessa forma, com objetivo de homologar a **chatbot Rouana** inicie um diálogo com o assistente virtual de incentivo à cultura (chatbot Rouana) disponível no endereço abaixo e tente compreender e aprender os objetivos de aprendizagem que seguem.
+A **chatbot Rouana** está prestes a ser disponibilizada em produção no portal da Lei de Incentivo à Cultura (Lei Rouanet) e para cumprir este objetivo sua ajuda é necessária. Assim, com objetivo de homologar a **chatbot Rouana** versão 0.1 (beta) inicie um diálogo com o assistente virtual através do endereço abaixo e tente compreender e aprender os objetivos de aprendizagem que seguem.
 
 * https://rouana.lappis.rocks/
 
-É importante que durante a interação com a **Rouana** você assuma o papel de um cidadão comum sem conhecimento prévio sobre a Lei Rouanet ou sobre o sistema SALIC e seus procedimentos internos. Nesta fase de homologação a **chatbot Rouana** irá solicitar sua identificação através de **Nome** e **Email**, peeencha corretamente para podermos analisar com qualidade os dados dos testes, esta identificação não será solicitada ao cidadão quando a **Rouana** entrar em produção.
+É importante que durante a interação com a **Rouana** você assuma o papel de um cidadão sem conhecimento prévio sobre a Lei Rouanet ou sobre o sistema SALIC e seus procedimentos internos. Nesta fase de homologação a **chatbot Rouana** irá solicitar sua identificação (**Nome** e **Email**), preencha seus dados corretamente para podermos analisar com qualidade os dados dos testes de homologação, esta identificação não será solicitada ao cidadão quando a **Rouana** entrar em produção.
 
-Ao final dos testes solicitamos que você responda a pesquisa no link abaixo se identificando com o mesmo **Nome** e **Email** informados ao **chatbot Rouana**, os resultados desta pesquisa irão guiar os próximos passos do desenvolvimento do assistente virtual, além de servir como fonte para correções de eventuais falhas e problemas nesta primeira versão do assistente.
+Ao final dos testes solicitamos que você responda a pesquisa no link abaixo se identificando com o mesmo **Nome** e **Email** informados anteriormente, os resultados desta pesquisa irão guiar o desenvolvimento das próximas versões do assistente virtual.
 
 * https://rouana.lappis.rocks/pesquisa
 
