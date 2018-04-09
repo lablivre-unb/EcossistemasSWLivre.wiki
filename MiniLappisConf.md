@@ -5,7 +5,7 @@
 | Palestrante     | Tema                               | Duração |
 | --------------- | ---------------------------------- | ------- |
 | Marcos Ronaldo  | Uso básico dos componentes Android | 10 min  |
-| Izabela Cardoso | ???                                | 30 min  |
+| Izabela Cardoso | Tecnologias na Netflix             | 30 min  |
 | Carla Rocha     | Reconstrução 3D                    | 30 min  |
 
 ### Segunda-feira, 16 de abril de 2018, 17h
