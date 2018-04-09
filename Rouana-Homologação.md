@@ -1,3 +1,5 @@
+* Versão: 0.1 (beta)
+
 ## O que é a Rouana?
 
 A **chatbot Rouana** é a assistente virtual de incentivo à Cultura em desenvolvimento pelo MinC, em parceria com o LAPPIS (UnB - FGA), para interagir com os cidadãos (produtores culturais e outros interessados na lei Rouanet) de forma simplificada com objetivo de apoiá-los no entendimento da Lei Rouanet e no uso da plataforma SALIC.
