@@ -7,7 +7,7 @@ no endereço abaixo e tente compreender e aprender os objetivos de aprendizagem 
 
 Para fins dessa homologação, a Rouana vai te pedir nome e email. Preencha corretamente para podermos analisar com qualidade os dados dos testes.
 
-## Perguntas - Objetivos de Aprendizagem
+## Objetivos de Aprendizagem
 
 1. Aprenda o que é a Lei Rouanet.
 1. Descubra quantos projetos já participaram da Lei Rouanet.
