@@ -20,7 +20,7 @@ Ao final dos testes solicitamos que você responda a pesquisa no link abaixo se 
 
 ## Objetivos de Aprendizagem
 
-Tente aprender dois objetivos de aprendizagem de cada um dos grupos abaixo, selecione 2 objetivos quaisquer usando seus próprios critérios.
+Selecione 02 objetivos de aprendizagem de cada um dos 04 grupos abaixo e dialogue com o assistente virtual com o objetivo de aprender tais objetivos.
 
 ### Objetivos de Aprendizagem - Grupo 01
 
