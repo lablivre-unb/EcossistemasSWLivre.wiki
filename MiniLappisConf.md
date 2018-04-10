@@ -17,7 +17,8 @@
 | ???             | ???                                     | 30 min  |
 | ???             | ???                                     | 30 min  |
 | Arthur Diniz    | ?                                       | ?       |
-| Luciano         | ?                                       | ?       |
+| Luciano Prestes | Blender                                 | 30 min  |
+| Matheus         | Unity                                   | 30 min  |
 | Jonathan Moraes | ?                                       | ?       |
 
 ## Eventos passados
