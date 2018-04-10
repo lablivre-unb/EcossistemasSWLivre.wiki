@@ -24,7 +24,7 @@
 | Palestrante     | Tema                                    | Duração |
 | --------------- | --------------------------------------- | ------- |
 | Arthur Temporim | Conhecimento empírico em Arch Linux     | 30 min  |
-| Arthur Diniz    | ?                                       | 30 min  |
+| Arthur Diniz    | Aplicações nativas com Flutter          | 30 min  |
 | ???             | ???                                     | 30 min  |
 | ???             | ???                                     | 30 min  |
 | ???             | ???                                     | 30 min  |
