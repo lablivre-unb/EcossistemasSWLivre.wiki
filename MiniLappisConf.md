@@ -1,13 +1,5 @@
 ## Próximos eventos
 
-### Segunda-feira, 09 de abril de 2018, 17h
-
-|    | Palestrante     | Tema                               | Duração |
-| -- | --------------- | ---------------------------------- | ------- |
-| 1º | Carla Rocha     | Reconstrução 3D                    | 30 min  |
-| 2º | Izabela Cardoso | Tecnologias na Netflix             | 30 min  |
-| 3º | Marcos Ronaldo  | Uso básico dos componentes Android | 30 min  |
-
 ### Segunda-feira, 16 de abril de 2018, 17h
 
 | Palestrante     | Tema                                    | Duração |
@@ -15,8 +7,7 @@
 | Luan            | Sintetizador de som com Puredata        | 30 min  |
 | Valéssio Brito  | ?                                       | 30 min  |
 | Fabiana Goa     | GNU Health                              | 30 min  |
-| David Carlos    | Introdução a Web Components com Polymer | ?       |
-
+| David Carlos    | Introdução a Web Components com Polymer | 30 min  |
 
 ### Segunda-feira, 23 de abril de 2018, 17h
 
@@ -25,9 +16,19 @@
 | Arthur Temporim | Conhecimento empírico em Arch Linux     | 30 min  |
 | ???             | ???                                     | 30 min  |
 | ???             | ???                                     | 30 min  |
-
+| Arthur Diniz    | ?                                       | ?       |
+| Luciano         | ?                                       | ?       |
+| Jonathan Moraes | ?                                       | ?       |
 
 ## Eventos passados
+
+### Segunda-feira, 09 de abril de 2018, 17h
+
+|    | Palestrante     | Tema                               | Duração |
+| -- | --------------- | ---------------------------------- | ------- |
+| 1º | Carla Rocha     | Reconstrução 3D                    | 30 min  |
+| 2º | Izabela Cardoso | Tecnologias na Netflix             | 30 min  |
+| 3º | Marcos Ronaldo  | Uso básico dos componentes Android | 30 min  |
 
 ### Segunda-feira, 02 de abril de 2018, 17h
 
