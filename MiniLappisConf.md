@@ -1,4 +1,4 @@
-## Próximos eventos
+## Próximo evento
 
 ### Segunda-feira, 16 de abril de 2018, 17h
 
@@ -9,17 +9,27 @@
 | Fabiana Goa     | GNU Health                              | 30 min  |
 | David Carlos    | Introdução a Web Components com Polymer | 30 min  |
 
+## Próximos eventos
+
 ### Segunda-feira, 23 de abril de 2018, 17h
 
 | Palestrante     | Tema                                    | Duração |
 | --------------- | --------------------------------------- | ------- |
 | Arthur Temporim | Conhecimento empírico em Arch Linux     | 30 min  |
+| Luciano Prestes | Blender                                 | 30 min  |
+| Matheus Faria   | Unity                                   | 30 min  |
+| Jonathan Moraes | ?                                       | ?       |
 | ???             | ???                                     | 30 min  |
 | ???             | ???                                     | 30 min  |
 | Arthur Diniz    | ?                                       | ?       |
-| Luciano Prestes | Blender                                 | 30 min  |
-| Matheus         | Unity                                   | 30 min  |
-| Jonathan Moraes | ?                                       | ?       |
+
+### Segunda-feira, 30 de abril de 2018, 17h
+
+| Palestrante     | Tema                                    | Duração |
+| --------------- | --------------------------------------- | ------- |
+| Arthur Diniz    | ?                                       | ?       |
+| ???             | ???                                     | 30 min  |
+| ???             | ???                                     | 30 min  |
 
 ## Eventos passados
 
