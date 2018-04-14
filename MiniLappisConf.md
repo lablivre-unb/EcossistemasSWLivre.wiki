@@ -25,9 +25,15 @@
 | --------------- | --------------------------------------- | ------- |
 | Arthur Temporim | Conhecimento empírico em Arch Linux     | 30 min  |
 | Arthur Diniz    | Aplicações nativas com Flutter          | 30 min  |
+| Heloise Cullen  | Design e Usabilidade                    | 30 min  |
 | ???             | ???                                     | 30 min  |
 | ???             | ???                                     | 30 min  |
-| ???             | ???                                     | 30 min  |
+
+### Segunda-feira, 07 de maio de 2018, 17h
+
+| Palestrante     | Tema                                    | Duração |
+| --------------- | --------------------------------------- | ------- |
+| Heloise Cullen  | Net Art                                 | 30 min  |
 | ???             | ???                                     | 30 min  |
 | ???             | ???                                     | 30 min  |
 
