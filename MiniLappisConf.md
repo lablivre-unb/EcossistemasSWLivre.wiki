@@ -5,9 +5,9 @@
 | Palestrante     | Tema                                    | Duração |
 | --------------- | --------------------------------------- | ------- |
 | Luan            | Sintetizador de som com Puredata        | 30 min  |
-| Valéssio Brito  | ?                                       | 30 min  |
 | Fabiana Goa     | GNU Health                              | 30 min  |
 | David Carlos    | Introdução a Web Components com Polymer | 30 min  |
+| Arthur Jahn     | PRPL Pattern e estratégias para servir progressive web applications | 30 min |
 
 ## Próximos eventos
 
@@ -26,6 +26,7 @@
 | Arthur Temporim | Conhecimento empírico em Arch Linux     | 30 min  |
 | Arthur Diniz    | Aplicações nativas com Flutter          | 30 min  |
 | Heloise Cullen  | Design e Usabilidade                    | 30 min  |
+| Valéssio Brito  | ?                                       | 30 min  |
 | ???             | ???                                     | 30 min  |
 | ???             | ???                                     | 30 min  |
 
