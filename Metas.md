@@ -2,6 +2,8 @@
 
 ## Meta 1: Transformação de software legado em comunidades de software aberto
 
+Pacote de Trabalho: 7.1.1.
+
 Objetivos:
 
 * Estudos e documentação do processo de conteinerização, testes automatizados, refatoração de sistemas legados em uma estrutura de DevOps para viabilizar trabalhos futuros;
