@@ -2,7 +2,9 @@
 
 ## Meta 1: Transformação de software legado em comunidades de software aberto
 
-**7.1.1. Pacote de Trabalho: Estratégia/modelo de transformação de softwares legados em comunidades de software aberto**
+Pacote de trabalho na EAP:
+
+* 7.1.1. Pacote de Trabalho: Estratégia/modelo de transformação de softwares legados em comunidades de software aberto
 
 Objetivos:
 
@@ -12,7 +14,9 @@ Objetivos:
 
 ## Meta 2: Disponibilizar catálogo de softwares de apoio às atividades culturais
 
-**7.1.2. Pacote de Trabalho: Estudo sobre catálogos de Software Culturais**
+Pacote de trabalho na EAP:
+
+* 7.1.2. Pacote de Trabalho: Estudo sobre catálogos de Software Culturais
 
 Objetivos:
 
@@ -23,7 +27,9 @@ Objetivos:
 
 ## Meta 3: Estudos sobre práticas de gestão colaborativa em comunidades de software aberto
 
-**7.1.3. Pacote de Trabalho: Estudos sobre práticas de gestão colaborativa em comunidades de software aberto**
+Pacote de trabalho na EAP:
+
+* 7.1.3. Pacote de Trabalho: Estudos sobre práticas de gestão colaborativa em comunidades de software aberto
 
 Objetivos:
 
@@ -36,7 +42,9 @@ Objetivos:
 
 ## Meta 4: Aprendizado de máquina para apoiar a fiscalização da Lei Rouanet
 
-**7.1.4. Pacote de Trabalho: Estudo de técnicas de Aprendizado de Máquina para apoiar a fiscalização da Lei Rouanet**
+Pacote de trabalho na EAP:
+
+* 7.1.4. Pacote de Trabalho: Estudo de técnicas de Aprendizado de Máquina para apoiar a fiscalização da Lei Rouanet
 
 Objetivos:
 
@@ -46,7 +54,9 @@ Objetivos:
 
 ## Meta 5: Visualização de dados e criação de Dashboards
 
-**7.1.5. Pacote de Trabalho: Visualização de dados e criação de Dashboards**
+Pacote de trabalho na EAP:
+
+* 7.1.5. Pacote de Trabalho: Visualização de dados e criação de Dashboards
 
 Objetivos:
 
@@ -56,7 +66,9 @@ Objetivos:
 
 ## Meta 6: Estudos dos processos técnicos e gerenciais MinC para aferição e aceitação de produtos de software
 
-**7.1.6. Pacote de Trabalho: Estudos dos processos técnicos e gerenciais MinC para aferição e aceitação de produtos de software**
+Pacote de trabalho na EAP:
+
+* 7.1.6. Pacote de Trabalho: Estudos dos processos técnicos e gerenciais MinC para aferição e aceitação de produtos de software
 
 Objetivos:
 
