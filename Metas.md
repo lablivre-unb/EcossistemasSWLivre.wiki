@@ -12,7 +12,7 @@ Objetivos:
 
 ## Meta 2: Disponibilizar catálogo de softwares de apoio às atividades culturais
 
-7.1.2. Pacote de Trabalho: Estudo sobre catálogos de Software Culturais.
+**7.1.2. Pacote de Trabalho: Estudo sobre catálogos de Software Culturais**
 
 Objetivos:
 
@@ -22,6 +22,8 @@ Objetivos:
 * Transferência de conhecimento e capacitar a equipe de servidores e técnicos do MinC em práticas de gestão e desenvolvimento de software aberto, colaborativo e contínuo.
 
 ## Meta 3: Estudos sobre práticas de gestão colaborativa em comunidades de software aberto
+
+**7.1.3. Pacote de Trabalho: Estudos sobre práticas de gestão colaborativa em comunidades de software aberto**
 
 Objetivos:
 
