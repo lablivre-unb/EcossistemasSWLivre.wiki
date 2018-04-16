@@ -2,7 +2,7 @@
 
 ## Meta 1: Transformação de software legado em comunidades de software aberto
 
-Pacote de Trabalho: 7.1.1.
+**7.1.1. Pacote de Trabalho: Estratégia/modelo de transformação de softwares legados em comunidades de software aberto**
 
 Objetivos:
 
@@ -36,6 +36,8 @@ Objetivos:
 
 ## Meta 4: Aprendizado de máquina para apoiar a fiscalização da Lei Rouanet
 
+**7.1.4. Pacote de Trabalho: Estudo de técnicas de Aprendizado de Máquina para apoiar a fiscalização da Lei Rouanet**
+
 Objetivos:
 
 * Realizar estudos e propor técnicas de processamento de linguagem natural, aprendizado supervisionado e o desenvolvimento de chatbots para interagir com proponentes da Lei Rouanet;
@@ -44,6 +46,8 @@ Objetivos:
 
 ## Meta 5: Visualização de dados e criação de Dashboards
 
+**7.1.5. Pacote de Trabalho: Visualização de dados e criação de Dashboards**
+
 Objetivos:
 
 * Painéis com estatísticas sobre projetos cadastrados no Salic.
@@ -51,6 +55,8 @@ Objetivos:
 * Dashboard para a visualização e análise das relações entre proponentes e financiadores por meio de grafos.
 
 ## Meta 6: Estudos dos processos técnicos e gerenciais MinC para aferição e aceitação de produtos de software
+
+**7.1.6. Pacote de Trabalho: Estudos dos processos técnicos e gerenciais MinC para aferição e aceitação de produtos de software**
 
 Objetivos:
 
