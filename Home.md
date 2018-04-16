@@ -17,7 +17,7 @@
 * Chat: https://chat.lappis.rocks/
 * [[MiniLappisConf]]
 
-## Etapa 0
+## Etapa 0 - E0
 
 * start do projeto (Outubro 2017) ([ver mês 1 no cronograma para detalhes sobre esta etapa](https://docs.google.com/spreadsheets/d/1zZGTrlYAiDfj4ezYtsOulN9JAc8MWr5eLovIHiih1fw/edit?usp=sharing))
 
