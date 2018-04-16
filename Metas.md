@@ -12,6 +12,8 @@ Objetivos:
 
 ## Meta 2: Disponibilizar catálogo de softwares de apoio às atividades culturais
 
+7.1.2. Pacote de Trabalho: Estudo sobre catálogos de Software Culturais.
+
 Objetivos:
 
 * Aplicação de práticas de experimentação e inovação contínua no desenvolvimento do projeto de Catálogo de Software Culturais;
