@@ -1,15 +1,5 @@
 ## Próximo evento
 
-### Segunda-feira, 16 de abril de 2018, 17h
-
-|    | Palestrante     | Tema                                    | Duração |
-| -- | --------------- | --------------------------------------- | ------- |
-| 1º | David Carlos    | Introdução a Web Components com Polymer | 30 min  |
-| 2º | Arthur Jahn     | PRPL Pattern e estratégias para servir progressive web applications | 30 min |
-| 3º | Fabiana Goa     | GNU Health                              | 30 min  |
-
-## Próximos eventos
-
 ### Segunda-feira, 23 de abril de 2018, 17h
 
 | Palestrante     | Tema                                    | Duração |
@@ -17,6 +7,8 @@
 | Luciano Prestes | Blender                                 | 30 min  |
 | Matheus Faria   | Unity                                   | 30 min  |
 | Jonathan Moraes | Siltzkey                                | 60 min  |
+
+## Próximos eventos
 
 ### Segunda-feira, 30 de abril de 2018, 17h
 
@@ -40,6 +32,14 @@
 
 
 ## Eventos passados
+
+### Segunda-feira, 16 de abril de 2018, 17h
+
+|    | Palestrante     | Tema                                    | Duração |
+| -- | --------------- | --------------------------------------- | ------- |
+| 1º | David Carlos    | Introdução a Web Components com Polymer | 30 min  |
+| 2º | Arthur Jahn     | PRPL Pattern e estratégias para servir progressive web applications | 30 min |
+| 3º | Fabiana Goa     | GNU Health                              | 30 min  |
 
 ### Segunda-feira, 09 de abril de 2018, 17h
 
