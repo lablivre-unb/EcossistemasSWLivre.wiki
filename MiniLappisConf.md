@@ -4,8 +4,6 @@
 
 | Palestrante     | Tema                                    | Duração |
 | --------------- | --------------------------------------- | ------- |
-| Luciano Prestes | Blender                                 | 30 min  |
-| Matheus Faria   | Unity                                   | 30 min  |
 | Jonathan Moraes | Siltzkey                                | 60 min  |
 
 ## Próximos eventos
@@ -20,6 +18,8 @@
 | Valéssio Brito  | ?                                       | 30 min  |
 | ???             | ???                                     | 30 min  |
 | ???             | ???                                     | 30 min  |
+| Luciano Prestes | Blender                                 | 30 min  |
+| Matheus Faria   | Unity                                   | 30 min  |
 
 ### Segunda-feira, 07 de maio de 2018, 17h
 
@@ -29,7 +29,6 @@
 | ???             | ???                                     | 30 min  |
 | ???             | ???                                     | 30 min  |
 | Luan            | Sintetizador de som com Puredata        | 30 min  |
-
 
 ## Eventos passados
 
