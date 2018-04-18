@@ -12,23 +12,29 @@
 
 | Palestrante     | Tema                                    | Duração |
 | --------------- | --------------------------------------- | ------- |
-| Arthur Temporim | Conhecimento empírico em Arch Linux     | 30 min  |
-| Arthur Diniz    | Aplicações nativas com Flutter          | 30 min  |
-| Heloise Cullen  | Design e Usabilidade                    | 30 min  |
-| Valéssio Brito  | ?                                       | 30 min  |
-| ???             | ???                                     | 30 min  |
-| ???             | ???                                     | 30 min  |
+| Henrique Campos | ???                                     | 30 min  |
 | Luciano Prestes | Blender                                 | 30 min  |
 | Matheus Faria   | Unity                                   | 30 min  |
+| ???             | ???                                     | 30 min  |
 
 ### Segunda-feira, 07 de maio de 2018, 17h
 
 | Palestrante     | Tema                                    | Duração |
 | --------------- | --------------------------------------- | ------- |
 | Heloise Cullen  | Net Art                                 | 30 min  |
+| Arthur Temporim | Conhecimento empírico em Arch Linux     | 30 min  |
+| Arthur Diniz    | Aplicações nativas com Flutter          | 30 min  |
 | ???             | ???                                     | 30 min  |
-| ???             | ???                                     | 30 min  |
+
+### Segunda-feira, 14 de maio de 2018, 17h
+
+| Palestrante     | Tema                                    | Duração |
+| --------------- | --------------------------------------- | ------- |
 | Luan            | Sintetizador de som com Puredata        | 30 min  |
+| Valéssio Brito  | ?                                       | 30 min  |
+| Heloise Cullen  | Design e Usabilidade                    | 30 min  |
+| ???             | ???                                     | 30 min  |
+| ???             | ???                                     | 30 min  |
 
 ## Eventos passados
 
