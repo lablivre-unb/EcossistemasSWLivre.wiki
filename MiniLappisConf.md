@@ -1,14 +1,12 @@
 ## Próximo evento
 
-### Segunda-feira, 23 de abril de 2018, 17h
+### Segunda-feira, 30 de abril de 2018, 17h
 
-| Palestrante     | Tema                                    | Duração |
-| --------------- | --------------------------------------- | ------- |
-| Jonathan Moraes | Siltzkey                                | 60 min  |
+**não haverá evento por conta do feriado terça-feira dia 01 de maio**
 
 ## Próximos eventos
 
-### Segunda-feira, 30 de abril de 2018, 17h
+### Segunda-feira, 07 de maio de 2018, 17h
 
 | Palestrante     | Tema                                    | Duração |
 | --------------- | --------------------------------------- | ------- |
@@ -17,7 +15,7 @@
 | Matheus Faria   | Unity                                   | 30 min  |
 | ???             | ???                                     | 30 min  |
 
-### Segunda-feira, 07 de maio de 2018, 17h
+### Segunda-feira, 14 de maio de 2018, 17h
 
 | Palestrante     | Tema                                    | Duração |
 | --------------- | --------------------------------------- | ------- |
@@ -26,7 +24,7 @@
 | Arthur Diniz    | Aplicações nativas com Flutter          | 30 min  |
 | ???             | ???                                     | 30 min  |
 
-### Segunda-feira, 14 de maio de 2018, 17h
+### Segunda-feira, 21 de maio de 2018, 17h
 
 | Palestrante     | Tema                                    | Duração |
 | --------------- | --------------------------------------- | ------- |
@@ -37,6 +35,12 @@
 | ???             | ???                                     | 30 min  |
 
 ## Eventos passados
+
+### Segunda-feira, 23 de abril de 2018, 17h
+
+|    | Palestrante     | Tema                                    | Duração |
+| -- | --------------- | --------------------------------------- | ------- |
+| 1º | Jonathan Moraes | Siltzkey                                | 60 min  |
 
 ### Segunda-feira, 16 de abril de 2018, 17h
 
