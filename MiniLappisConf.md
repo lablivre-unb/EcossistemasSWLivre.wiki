@@ -2,7 +2,7 @@
 
 ### Segunda-feira, 30 de abril de 2018, 17h
 
-**não haverá evento por conta do feriado terça-feira dia 01 de maio**
+**não haverá palestra neste dia por conta do feriado terça-feira dia 01 de maio**
 
 ## Próximos eventos
 
