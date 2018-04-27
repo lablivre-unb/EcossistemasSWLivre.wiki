@@ -13,7 +13,8 @@
 | Henrique Campos | ???                                     | 30 min  |
 | Luciano Prestes | Blender                                 | 30 min  |
 | Matheus Faria   | Unity                                   | 30 min  |
-| ???             | ???                                     | 30 min  |
+| Arthur Jahn     | NGINX e domínios mútiplos               | 30 min  |
+
 
 ### Segunda-feira, 14 de maio de 2018, 17h
 
@@ -22,6 +23,7 @@
 | Heloise Cullen  | Net Art                                 | 30 min  |
 | Arthur Temporim | Conhecimento empírico em Arch Linux     | 30 min  |
 | Arthur Diniz    | Aplicações nativas com Flutter          | 30 min  |
+| ???             | ???                                     | 30 min  |
 | ???             | ???                                     | 30 min  |
 
 ### Segunda-feira, 21 de maio de 2018, 17h
