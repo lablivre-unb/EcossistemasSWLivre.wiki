@@ -23,7 +23,7 @@
 | Heloise Cullen  | Net Art                                 | 30 min  |
 | Arthur Temporim | Conhecimento empírico em Arch Linux     | 30 min  |
 | Arthur Diniz    | Aplicações nativas com Flutter          | 30 min  |
-| ???             | ???                                     | 30 min  |
+| Vitor Falcão    | CTF - Hack the world                    | 30 min  |
 | ???             | ???                                     | 30 min  |
 
 ### Segunda-feira, 21 de maio de 2018, 17h
