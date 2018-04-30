@@ -36,6 +36,16 @@
 | ???             | ???                                     | 30 min  |
 | ???             | ???                                     | 30 min  |
 
+### Segunda-feira, 28 de maio de 2018, 17h
+
+| Palestrante     | Tema                                    | Duração |
+| --------------- | --------------------------------------- | ------- |
+| ???             | ???                                     | 30 min  |
+| ???             | ???                                     | 30 min  |
+| ???             | ???                                     | 30 min  |
+| ???             | ???                                     | 30 min  |
+| ???             | ???                                     | 30 min  |
+
 ## Eventos passados
 
 ### Segunda-feira, 23 de abril de 2018, 17h
