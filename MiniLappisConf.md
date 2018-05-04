@@ -1,4 +1,4 @@
-**ATENÇÃO!** As informações deste evento estão no repositório abaixo.
+**ATENÇÃO!** As informações sobre o evento MiniLappisConf foram movidas para o repositório abaixo.
 
 **Acesse:** https://github.com/lappis-unb/minilappisconf
 
