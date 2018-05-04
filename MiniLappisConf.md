@@ -8,5 +8,5 @@
 * Subir um site a partir do repositório em http://miniconf.lappis.rocks
 * Dar permissão de escrita a todos que participarem da MiniLappisConf
 * Deploy automático do site sempre que houver um commit no repositório
-* Armazenar no repositório e disponibilizar no site slides para as palestras e outros materiais
+* Armazenar e disponibilizar slides das palestras e outros materiais relacionados
 * Disponibilizar fotos e vídeos do evento no repositório
