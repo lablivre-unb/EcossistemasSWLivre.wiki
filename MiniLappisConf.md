@@ -10,3 +10,4 @@
 * Deploy automático do site sempre que houver um commit no repositório
 * Armazenar e disponibilizar slides das palestras e outros materiais relacionados
 * Disponibilizar fotos e vídeos do evento no repositório
+* Manter a simplicidade, a transparência e criar um processo de governança horizontal e inclusivo
