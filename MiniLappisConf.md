@@ -85,3 +85,11 @@
 | 2º | Fábio Mendes    | FGAme                                  | 30 min  |
 | 3º | Ricardo Poppi   | Máquina de Anticítera                  | 20 min  |
 | 4º | Jonathan Moraes | Paradigma funcional e Elixir           | 30 min  |
+
+## Plano para organizar e divulgar melhor o evento
+
+* Criar repositório em http://github.com/lappis-unb/minilappisconf
+* Subir um site para desse repositório em http://miniconf.lappis.rocks
+* Dar permissão de escrita a todos que participarem da MiniLappisConf
+* Deploy automático do site sempre que houver um commit no repositório
+* Armazenar no repositório e disponibilizar no site slides para as palestras e outros materiais
