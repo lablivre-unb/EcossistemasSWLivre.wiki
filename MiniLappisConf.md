@@ -4,7 +4,7 @@
 
 | Palestrante     | Tema                                    | Duração |
 | --------------- | --------------------------------------- | ------- |
-| Henrique Campos | ???                                     | 30 min  |
+| Henrique Campos | Roasting Unity                          | 30 min  |
 | Luciano Prestes | Blender                                 | 30 min  |
 | Matheus Faria   | Unity                                   | 30 min  |
 | Arthur Jahn     | NGINX e domínios mútiplos               | 30 min  |
