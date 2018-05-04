@@ -4,8 +4,9 @@
 
 ## Plano para organizar e divulgar melhor o evento
 
-* Criar repositório em http://github.com/lappis-unb/minilappisconf
+* :ok: Criar repositório em http://github.com/lappis-unb/minilappisconf
 * Subir um site para desse repositório em http://miniconf.lappis.rocks
 * Dar permissão de escrita a todos que participarem da MiniLappisConf
 * Deploy automático do site sempre que houver um commit no repositório
 * Armazenar no repositório e disponibilizar no site slides para as palestras e outros materiais
+* Disponibilizar fotos e vídeos do evento no repositório
