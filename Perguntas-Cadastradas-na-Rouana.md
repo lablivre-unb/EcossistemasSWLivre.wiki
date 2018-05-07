@@ -1,5 +1,7 @@
 --------------------------------------------------------------------------------
 
+**Pergunta 1**
+
 **Label:** admissibilidade-projeto-homologado
 
 **Pergunta:** Meu projeto está com a situação D52 projeto homologado, o que significa
@@ -8,6 +10,8 @@
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 2**
 
 **Label:** admissibilidade-fase-de-adequacao-do-projeto
 
@@ -18,6 +22,8 @@
 
 --------------------------------------------------------------------------------
 
+**Pergunta 3**
+
 **Label:** admissibilidade-fase-de-adequacao-do-projeto-sem-alteracao
 
 **Pergunta:** prosseguir com e90
@@ -26,6 +32,8 @@
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 4**
 
 **Label:** admissibilidade-fase-de-adequacao-do-projeto-com-alteracao
 
@@ -36,6 +44,8 @@
 
 --------------------------------------------------------------------------------
 
+**Pergunta 5**
+
 **Label:** admissibilidade-fase-de-enquadramento-do-projeto
 
 **Pergunta:** Meu projeto foi enquadrado, como faço para desistir do prazo recursal ou para encaminhar recurso  ?
@@ -44,6 +54,8 @@
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 6**
 
 **Label:** admissibilidade-pedido-de-reativacao
 
@@ -54,6 +66,8 @@
 
 --------------------------------------------------------------------------------
 
+**Pergunta 7**
+
 **Label:** admissibilidade-recuperacao-de-senha
 
 **Pergunta:** Me cadastrei a muito tempo no Salic, mas não me recordo da senha de acesso. Como faço para resolver ?
@@ -62,6 +76,8 @@
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 8**
 
 **Label:** admissibilidade-captacao-de-recursos
 
@@ -72,6 +88,8 @@
 
 --------------------------------------------------------------------------------
 
+**Pergunta 9**
+
 **Label:** admissibilidade-cadastro-agencia-bancaria
 
 **Pergunta:** Estou preenchendo a proposta via Salic, porém ao cadastrar a agência, o sistema indica inválida. Como resolver ?
@@ -81,6 +99,8 @@
 
 --------------------------------------------------------------------------------
 
+**Pergunta 10**
+
 **Label:** admissibilidade-cadastro-do-proponente-no-salic
 
 **Pergunta:** Como cadastrar o proponente via Salic ?
@@ -89,6 +109,8 @@
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 11**
 
 **Label:** admissibilidade-cadastro-email-proponente-salic
 
@@ -117,6 +139,8 @@ Prontinho!
 
 --------------------------------------------------------------------------------
 
+**Pergunta 12**
+
 **Label:** admissibilidade-cadastro-endereco-proponente-salic
 
 **Pergunta:** Como faço para cadastrar ou atualizar o endereço do proponente ?
@@ -139,6 +163,8 @@ Se este proponente já estiver cadastrado o sistema vai buscar os dadosaí na se
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 13**
 
 **Label:** admissibilidade-cadastro-telefone-proponente-salic
 
@@ -166,6 +192,8 @@ E pronto! =)
 
 --------------------------------------------------------------------------------
 
+**Pergunta 14**
+
 **Label:** admissibilidade-data-de-nascimento-proponente-salic
 
 **Pergunta:** O sistema me pede a data de nascimento do proponente, como faço para cadastrar ?
@@ -189,6 +217,8 @@ Prontinho!
 
 --------------------------------------------------------------------------------
 
+**Pergunta 15**
+
 **Label:** admissibilidade-problemas-no-sistema
 
 **Pergunta:** Estou com problemas no Salic. Qual setor posso tirar minhas dúvidas ?
@@ -197,6 +227,8 @@ Prontinho!
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 16**
 
 **Label:** execucao-beneficio-de-incentivo-a-projetos
 
@@ -207,6 +239,8 @@ Prontinho!
 
 --------------------------------------------------------------------------------
 
+**Pergunta 17**
+
 **Label:** execucao-empresas-que-se-beficiam-de-incentivos-fiscais
 
 **Pergunta:** Qualquer empresa pode se beneficiar de incentivos fiscais, apoiando projetos culturais ?
@@ -215,6 +249,8 @@ Prontinho!
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 18**
 
 **Label:** execucao-parentes-nao-podem-incentivar-projetos
 
@@ -229,6 +265,8 @@ Tanto do doador, quanto do patrocinador, dos titulares, administradores, acionis
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 19**
 
 **Label:** execucao-deduzir-impostos-de-renda-incentivador-de-projetos
 
@@ -265,6 +303,8 @@ Lei 9.874/99: http://www.planalto.gov.br/ccivil_03/leis/l9874.htm
 
 --------------------------------------------------------------------------------
 
+**Pergunta 20**
+
 **Label:** execucao-diferenca-entre-contrato-de-pratocinio-e-carta-de-intencao
 
 **Pergunta:** Tem diferenças entre contrato de patrocínio e carta de intenção
@@ -273,6 +313,8 @@ Lei 9.874/99: http://www.planalto.gov.br/ccivil_03/leis/l9874.htm
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 21**
 
 **Label:** execucao-deducao-de-imposto-de-renda
 
@@ -283,6 +325,8 @@ Lei 9.874/99: http://www.planalto.gov.br/ccivil_03/leis/l9874.htm
 
 --------------------------------------------------------------------------------
 
+**Pergunta 22**
+
 **Label:** execucao-deducao-de-imposto-de-pessoas-juridicas-tributadas
 
 **Pergunta:** Pessoas Jurídicas tributadas com base no lucro presumido ou arbitrado podem deduzir o imposto de renda as doações e patrocínios a atividades culturais?
@@ -291,6 +335,8 @@ Lei 9.874/99: http://www.planalto.gov.br/ccivil_03/leis/l9874.htm
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 23**
 
 **Label:** execucao-microempresas-podem-deduzir-as-doacoes-e-patrocinios
 
@@ -301,6 +347,8 @@ Lei 9.874/99: http://www.planalto.gov.br/ccivil_03/leis/l9874.htm
 
 --------------------------------------------------------------------------------
 
+**Pergunta 24**
+
 **Label:** execucao-doacoes-patrocinios-nao-sofrem-retencao
 
 **Pergunta:** As doações ou patrocínios a atividades culturais sofrem retenção de imposto de renda na Fonte?
@@ -309,6 +357,8 @@ Lei 9.874/99: http://www.planalto.gov.br/ccivil_03/leis/l9874.htm
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 25**
 
 **Label:** execucao-contas-podem-ser-abertas-em-qualquer-banco
 
@@ -319,6 +369,8 @@ Lei 9.874/99: http://www.planalto.gov.br/ccivil_03/leis/l9874.htm
 
 --------------------------------------------------------------------------------
 
+**Pergunta 26**
+
 **Label:** execucao-procedimentos-para-abertura-das-contas
 
 **Pergunta:** Qual o procedimento para a abertura das contas ?
@@ -327,6 +379,8 @@ Lei 9.874/99: http://www.planalto.gov.br/ccivil_03/leis/l9874.htm
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 27**
 
 **Label:** execucao-procedimentos-para-captacao-de-recursos
 
@@ -341,6 +395,8 @@ b) Transferência Eletrônica Disponível (TED) ou Documento de Operação de Cr
 
 --------------------------------------------------------------------------------
 
+**Pergunta 28**
+
 **Label:** execucao-aplicacao-financeira-com-os-recursos-do-projeto
 
 **Pergunta:** Posso realizar aplicação financeira com os recursos do projeto ?
@@ -349,6 +405,8 @@ b) Transferência Eletrônica Disponível (TED) ou Documento de Operação de Cr
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 29**
 
 **Label:** execucao-inicio-de-movimentacao-de-conta
 
@@ -359,6 +417,8 @@ b) Transferência Eletrônica Disponível (TED) ou Documento de Operação de Cr
 
 --------------------------------------------------------------------------------
 
+**Pergunta 30**
+
 **Label:** execucao-tempo-para-transferencia-de-recursos-conta-bloqueada-conta-movimento
 
 **Pergunta:** Quanto tempo leva para o MinC transferir os recursos da conta bloqueada para a conta movimento?
@@ -367,6 +427,8 @@ b) Transferência Eletrônica Disponível (TED) ou Documento de Operação de Cr
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 31**
 
 **Label:** execucao-deposito-na-conta-do-pronac-errado
 
@@ -381,6 +443,8 @@ b) Transferência Eletrônica Disponível (TED) ou Documento de Operação de Cr
 
 --------------------------------------------------------------------------------
 
+**Pergunta 32**
+
 **Label:** execucao-procedimento-para-captacao-do-valor-acima-autorizado-pelo-minc
 
 **Pergunta:** O que fazer se for captado valor acima do autorizado pelo Ministério da Cultura?
@@ -389,6 +453,8 @@ b) Transferência Eletrônica Disponível (TED) ou Documento de Operação de Cr
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 33**
 
 **Label:** execucao-impedimento-para-receber-aportes
 
@@ -399,6 +465,8 @@ b) Transferência Eletrônica Disponível (TED) ou Documento de Operação de Cr
 
 --------------------------------------------------------------------------------
 
+**Pergunta 34**
+
 **Label:** execucao-prazo-limite-para-pedir-prorrogacao-de-prazo
 
 **Pergunta:** Qual o prazo limite para pedir a prorrogação de prazo para captação de recursos e/ou de execução do projeto ?
@@ -407,6 +475,8 @@ b) Transferência Eletrônica Disponível (TED) ou Documento de Operação de Cr
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 35**
 
 **Label:** execucao-tempo-para-analisar-pedidos-de-prorrogacao
 
@@ -417,6 +487,8 @@ b) Transferência Eletrônica Disponível (TED) ou Documento de Operação de Cr
 
 --------------------------------------------------------------------------------
 
+**Pergunta 36**
+
 **Label:** execucao-renovacao-do-prazo-de-captacao
 
 **Pergunta:** O prazo de execução renova o de captação?
@@ -425,6 +497,8 @@ b) Transferência Eletrônica Disponível (TED) ou Documento de Operação de Cr
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 37**
 
 **Label:** execucao-diferenca-prazo-de-captacao-e-execucao
 
@@ -435,6 +509,8 @@ b) Transferência Eletrônica Disponível (TED) ou Documento de Operação de Cr
 
 --------------------------------------------------------------------------------
 
+**Pergunta 38**
+
 **Label:** execucao-possuo-prazo-para-executar-o-projeto
 
 **Pergunta:** O período de execução informado quando da apresentação da proposta garante que eu possuo prazo para executar o projeto?
@@ -444,6 +520,8 @@ b) Transferência Eletrônica Disponível (TED) ou Documento de Operação de Cr
 
 --------------------------------------------------------------------------------
 
+**Pergunta 39**
+
 **Label:** execucao-projeto-aprovado-para-execucao-no-periodo-de-dois-anos
 
 **Pergunta:** Se o projeto cultural foi aprovado para execução no período de dois anos , devo solicitar prorrogação de prazo de captação/execução no final do primeiro ano?
@@ -452,6 +530,8 @@ b) Transferência Eletrônica Disponível (TED) ou Documento de Operação de Cr
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 40**
 
 **Label:** execucao-tempo-que-o-projeto-podera-ser-prorrogado
 
@@ -465,6 +545,8 @@ b) Não serão prorrogados projetos relativos a planos anuais de atividades e pr
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 41**
 
 **Label:** execucao-procedimento-para-captacao-incompleta
 
@@ -483,6 +565,8 @@ b) Não serão prorrogados projetos relativos a planos anuais de atividades e pr
 
 --------------------------------------------------------------------------------
 
+**Pergunta 42**
+
 **Label:** execucao-solitacao-da-prorrogacao-de-captacao
 
 **Pergunta:** Caso eu não solicite a prorrogação de captação e o prazo do projeto expirar, o que acontece ?
@@ -491,6 +575,8 @@ b) Não serão prorrogados projetos relativos a planos anuais de atividades e pr
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 43**
 
 **Label:** execucao-prazo-de-execucao-do-projeto-expirou
 
@@ -501,6 +587,8 @@ b) Não serão prorrogados projetos relativos a planos anuais de atividades e pr
 
 --------------------------------------------------------------------------------
 
+**Pergunta 44**
+
 **Label:** execucao-prazo-para-pedir-recurso
 
 **Pergunta:** Qual o prazo para pedir reconsideração/recurso de uma decisão proferida pelo MinC?
@@ -510,6 +598,8 @@ b) Não serão prorrogados projetos relativos a planos anuais de atividades e pr
 
 --------------------------------------------------------------------------------
 
+**Pergunta 45**
+
 **Label:** execucao-prazo-para-apresentacao-de-contas
 
 **Pergunta:** O prazo para apresentação da prestação de contas final é considerado período de execução do projeto ?
@@ -518,6 +608,8 @@ b) Não serão prorrogados projetos relativos a planos anuais de atividades e pr
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 46**
 
 **Label:** execucao-remanejar-despesas-da-planilha-financeira
 
@@ -534,6 +626,8 @@ c) Os remanejamentos não podem ser feitos para itens retirados pelo MinC na apr
 
 --------------------------------------------------------------------------------
 
+**Pergunta 47**
+
 **Label:** execucao-solicitar-alteracao-do-valor-aprovado
 
 **Pergunta:** Posso solicitar alteração do valor aprovado para a execução do projeto, com redução ou complementação de verba?
@@ -542,6 +636,8 @@ c) Os remanejamentos não podem ser feitos para itens retirados pelo MinC na apr
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 48**
 
 **Label:** execucao-planilha-orcamentaria-do-projeto-cultural
 
@@ -552,6 +648,8 @@ c) Os remanejamentos não podem ser feitos para itens retirados pelo MinC na apr
 
 --------------------------------------------------------------------------------
 
+**Pergunta 49**
+
 **Label:** execucao-fontes-de-recurso-para-fazer-pagamento
 
 **Pergunta:** Posso utilizar diferentes fontes de recursos para fazer o pagamento de um mesmo item orçamentário?
@@ -560,6 +658,8 @@ c) Os remanejamentos não podem ser feitos para itens retirados pelo MinC na apr
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 50**
 
 **Label:** execucao-autorizacao-para-remanejamento-de-despesas
 
@@ -570,6 +670,8 @@ c) Os remanejamentos não podem ser feitos para itens retirados pelo MinC na apr
 
 --------------------------------------------------------------------------------
 
+**Pergunta 51**
+
 **Label:** execucao-valor-total-menor-do-que-o-solicitado
 
 **Pergunta:** A redução (ou complementação) orçamentária do projeto cultural foi aprovada pelo MinC com um valor total abaixo do solicitado. Houve algum erro de cálculo ?
@@ -578,6 +680,8 @@ c) Os remanejamentos não podem ser feitos para itens retirados pelo MinC na apr
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 52**
 
 **Label:** execucao-saldo-da-aplicacao-financeira-para-pagamento
 
@@ -594,6 +698,8 @@ A solicitação só poderá ocorrer após a captação de 20% dos recursos aprov
 
 --------------------------------------------------------------------------------
 
+**Pergunta 53**
+
 **Label:** execucao-alteracao-do-plano-de-distribuicao
 
 **Pergunta:** Posso alterar o plano de distribuição aprovado para o projeto ?
@@ -607,6 +713,8 @@ b) Caso o projeto apresente comercialização de produtos, deve-se manter preço
 
 --------------------------------------------------------------------------------
 
+**Pergunta 54**
+
 **Label:** execucao-produto-cultural-do-projeto
 
 **Pergunta:** Quando o produto cultural do projeto é realizado com diferentes fontes de recursos (incentivados ou não), os exemplares (unidades) pagos com recursos de outras fontes devem ser incluídos no plano de distribuição aprovado pelo MinC?
@@ -615,6 +723,8 @@ b) Caso o projeto apresente comercialização de produtos, deve-se manter preço
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 55**
 
 **Label:** execucao-produto-cultural-inicial-do-projeto-sendo-executado
 
@@ -631,6 +741,8 @@ O pedido só poderá ser efetuado após a captação de, pelo menos, 20% dos rec
 
 --------------------------------------------------------------------------------
 
+**Pergunta 56**
+
 **Label:** execucao-produto-cultural-do-projeto-fontes-de-recursos
 
 **Pergunta:** Quando o produto cultural do projeto é realizado com diferentes fontes de recursos (incentivados ou não), os exemplares (unidades) pagos com recursos de outras fontes deverão apresentar as marcas do PRONAC?
@@ -639,6 +751,8 @@ O pedido só poderá ser efetuado após a captação de, pelo menos, 20% dos rec
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 57**
 
 **Label:** execucao-regras-de-aplicacao-do-pronac
 
@@ -649,6 +763,8 @@ O pedido só poderá ser efetuado após a captação de, pelo menos, 20% dos rec
 
 --------------------------------------------------------------------------------
 
+**Pergunta 58**
+
 **Label:** execucao-logotipos-da-lei-rouanet
 
 **Pergunta:** Onde consigo os logotipos da Lei Federal de Incentivo à Cultura (Lei Rouanet), Ministério da Cultura e Governo Federal?
@@ -657,6 +773,8 @@ O pedido só poderá ser efetuado após a captação de, pelo menos, 20% dos rec
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 59**
 
 **Label:** execucao-identificacao-dos-grupos-de-logomarcas
 
@@ -667,6 +785,8 @@ O pedido só poderá ser efetuado após a captação de, pelo menos, 20% dos rec
 
 --------------------------------------------------------------------------------
 
+**Pergunta 60**
+
 **Label:** execucao-material-de-divulgacao-indeferido-pelo-minc
 
 **Pergunta:** Meu material de divulgação foi indeferido com a justificativa de que a expressão "Ministério da Cultura apresenta" deve estar escrita por extenso. Como devo proceder nesse caso?
@@ -675,6 +795,8 @@ O pedido só poderá ser efetuado após a captação de, pelo menos, 20% dos rec
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 61**
 
 **Label:** execucao-anexar-arquivo-audio-video-para-analise
 
@@ -685,6 +807,8 @@ O pedido só poderá ser efetuado após a captação de, pelo menos, 20% dos rec
 
 --------------------------------------------------------------------------------
 
+**Pergunta 62**
+
 **Label:** execucao-extensoes-de-arquivos-para-anexacao
 
 **Pergunta:** Quais extensões de arquivo que o Novo Salic suporta?
@@ -693,6 +817,8 @@ O pedido só poderá ser efetuado após a captação de, pelo menos, 20% dos rec
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 63**
 
 **Label:** execucao-anexar-material-divulgacao-para-analise
 
@@ -707,6 +833,8 @@ O pedido só poderá ser efetuado após a captação de, pelo menos, 20% dos rec
 
 --------------------------------------------------------------------------------
 
+**Pergunta 64**
+
 **Label:** execucao-quando-solicitar-arquivamento-projeto
 
 **Pergunta:** Quando devo solicitar o arquivamento do projeto ?
@@ -715,6 +843,8 @@ O pedido só poderá ser efetuado após a captação de, pelo menos, 20% dos rec
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 65**
 
 **Label:** execucao-como-fazer-solicitacao-arquivamento-projeto
 
@@ -725,6 +855,8 @@ O pedido só poderá ser efetuado após a captação de, pelo menos, 20% dos rec
 
 --------------------------------------------------------------------------------
 
+**Pergunta 66**
+
 **Label:** execucao-encerramento-das-contas-do-projeto
 
 **Pergunta:** Quando o projeto for arquivado ou quando a prestação de contas for apresentada, as contas do projeto serão encerradas ?
@@ -733,6 +865,8 @@ O pedido só poderá ser efetuado após a captação de, pelo menos, 20% dos rec
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 67**
 
 **Label:** execucao-solicitacao-de-desarquivamento
 
@@ -747,6 +881,8 @@ b) Agora... se o projeto tiver sido aprovado, mas arquivado antes da autorizaç�
 
 --------------------------------------------------------------------------------
 
+**Pergunta 68**
+
 **Label:** execucao-pedido-de-alteracao-no-novo-salic
 
 **Pergunta:** Não é possível realizar o pedido de alteração (local de realização, plano de distribuição, nome, proponente) pelo Novo Salic. Como devo proceder?
@@ -755,6 +891,8 @@ b) Agora... se o projeto tiver sido aprovado, mas arquivado antes da autorizaç�
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 69**
 
 **Label:** execucao-pedido-de-prorrogacao-no-novo-salic
 
@@ -766,6 +904,8 @@ Isso acontece pois o módulo de solicitação é bloqueado para projetos com pra
 
 --------------------------------------------------------------------------------
 
+**Pergunta 70**
+
 **Label:** lei-rouanet-definicao
 
 **Pergunta:** O que é Lei Rouanet?
@@ -774,6 +914,8 @@ Isso acontece pois o módulo de solicitação é bloqueado para projetos com pra
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 71**
 
 **Label:** lei-rouanet-projetos
 
@@ -784,6 +926,8 @@ Isso acontece pois o módulo de solicitação é bloqueado para projetos com pra
 
 --------------------------------------------------------------------------------
 
+**Pergunta 72**
+
 **Label:** lei-rouanet-elegibilidade
 
 **Pergunta:** quem pode se inscrever na lei rouanet?
@@ -792,6 +936,8 @@ Isso acontece pois o módulo de solicitação é bloqueado para projetos com pra
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 73**
 
 **Label:** lei-rouanet-arrecadamento
 
@@ -802,6 +948,8 @@ Isso acontece pois o módulo de solicitação é bloqueado para projetos com pra
 
 --------------------------------------------------------------------------------
 
+**Pergunta 74**
+
 **Label:** lei-rouanet-denuncia
 
 **Pergunta:** quero denunciar um projeto
@@ -811,6 +959,8 @@ Isso acontece pois o módulo de solicitação é bloqueado para projetos com pra
 
 --------------------------------------------------------------------------------
 
+**Pergunta 75**
+
 **Label:** lei-rouanet-papeis
 
 **Pergunta:** Qual o papel do ministério da cultura na lei rouanet?
@@ -819,6 +969,8 @@ Isso acontece pois o módulo de solicitação é bloqueado para projetos com pra
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 76**
 
 **Label:** preenchimento-vinculo-de-propostas
 
@@ -835,6 +987,8 @@ Isso acontece pois o módulo de solicitação é bloqueado para projetos com pra
 
 --------------------------------------------------------------------------------
 
+**Pergunta 77**
+
 **Label:** preenchimento-custos-vinculados
 
 **Pergunta:** Estou preenchendo a planilha orçamentária, porém, o sistema não me permite cadastrar as rubricas em custos vinculados. Como resolver?
@@ -843,6 +997,8 @@ Isso acontece pois o módulo de solicitação é bloqueado para projetos com pra
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 78**
 
 **Label:** preenchimento-visualizar-propostas-projetos
 
@@ -859,6 +1015,8 @@ Aparecerão todas as propostas ativas no sistema
 
 --------------------------------------------------------------------------------
 
+**Pergunta 79**
+
 **Label:** preenchimento-aceitar-vinculo
 
 **Pergunta:** Sou responsável por inserir a proposta no sistema, mas o sistema acusa como solicitação de vínculo pendente. Como resolver?
@@ -867,6 +1025,8 @@ Aparecerão todas as propostas ativas no sistema
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 80**
 
 **Label:** preenchimento-apresentar-proposta-cultural
 
@@ -877,6 +1037,8 @@ Aparecerão todas as propostas ativas no sistema
 
 --------------------------------------------------------------------------------
 
+**Pergunta 81**
+
 **Label:** preenchimento-valor-por-beneficiario
 
 **Pergunta:** O sistema informa que o custo por beneficiário não pode ultrapassar o valor de 250,00, mas não irei comercializar ingressos ou o ingresso não ultrapassa o valor citado. Como resolver?
@@ -886,6 +1048,8 @@ Aparecerão todas as propostas ativas no sistema
 
 --------------------------------------------------------------------------------
 
+**Pergunta 82**
+
 **Label:** preenchimento-definicao-modal
 
 **Pergunta:** O que é a modal?
@@ -894,6 +1058,8 @@ Aparecerão todas as propostas ativas no sistema
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 83**
 
 **Label:** preenchimento-assessoria-contabil-juridica
 
@@ -908,6 +1074,8 @@ Aparecerão todas as propostas ativas no sistema
 
 --------------------------------------------------------------------------------
 
+**Pergunta 84**
+
 **Label:** preenchimento-prazo-envio-cnae
 
 **Pergunta:** Qual é o prazo limite para envio do CNAE?
@@ -916,6 +1084,8 @@ Aparecerão todas as propostas ativas no sistema
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 85**
 
 **Label:** preenchimento-planilha-sumiu
 
@@ -926,6 +1096,8 @@ Ao excluir algum produto do plano de distribuição a planilha vai "zerar" e o p
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 86**
 
 **Label:** preenchimento-novo-fluxo
 
@@ -953,6 +1125,8 @@ São no mínimo 90 dias esse trâmite.
 
 
 --------------------------------------------------------------------------------
+
+**Pergunta 87**
 
 **Label:** preenchimento-custo-auditoria
 
