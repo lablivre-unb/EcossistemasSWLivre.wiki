@@ -7,12 +7,12 @@ Abaixo encontram-se 5 questões que devem ser respondidas antes de desenvolver u
 
 ### 1. Que resultados eu quero para o meu produto ou usuários?
 
-Como citado no [artigo](https://chatbotsmagazine.com/to-build-a-successful-chatbot-ask-these-5-questions-b7fe3776c74c)
+Como citado no [[2]](#referências-bibliográficas)
     "Não só construa uma cadeira, construa uma cadeira que as pessoas possam sentar."
 
 Devemos sempre saber o porquê, o que aquilo que geramos terá um propósito.
 
-### 2. Seu chatbot alcança um pedaço do mercado novo?
+### 2. Seu chatbot alcança um pedaço novo do mercado?
 
 Do mesmo jeito que outros produtos, é importante certificar-se de que existem outros produtos que resolvem o mesmo problema, e se sim, no que o seu produto diferencia.
 
@@ -33,7 +33,7 @@ Pensando no bot como produto de sua empresa, é recomendado levar em consideraç
 
 Não existe a necessidade de categorizar o bot em desenvolvimento, mas fazê-lo ajuda na compreensão da abrangência do bot, tanto quanto o que e quanto este bot pode expandir.
 
-As categorias de um bot segundo o artigo [AI won't change companies without great UX](https://hbr.org/2017/04/ai-wont-change-companies-without-great-ux) são:
+As categorias de um bot segundo o artigo [[3]](#referências-bibliográficas) são:
 
 ### Assistants
 
@@ -58,5 +58,58 @@ A <i>Colleague</i> é como o <i>Consultant</i>, mas é movida a análises de dad
 
 O <i>Boss</i>, como próprio nome diz, delega e manda o ser humano realizar as tarefas, isso ainda no ambiente restrito da organização. Exemplos de ações que o <i>Boss</i> pode mandar fazer são: Começar ou terminar um trabalho, mudar cronograma, mandar memorandos ao time, etc.
 
+## Personalidade do Bot
 
-https://chatbotsmagazine.com/storytelling-and-bot-making-5fb1b5eaff9
+Atribuir uma personalidade ao chatbot em desenvolvimento cria um melhor percepção do objetivo do bot e também como ele irá se comunicar, o tom, humor, estilo de conversa. Claro que assumir que um bot tem vida é um erro, mas saber que uma pessoa irá atribuir uma personalidade a ele querendo ou não, ajuda a construir algo que se relacionará com o usuário de maneira mais natural.[[4]](#referências-bibliográficas)
+
+Um bom ponto de partida para gerar uma personalidade é espelhar a do usuário e desenrolar a conversa como se este estivesse falando com alguém próximo, como um amigo, causando um maior engajamento do usuário.
+
+Um exemplo, citado pelo artigo, desta estratégia aplicada são lojas de roupas de jovens, que tendem a contratar outros jovens que se vestem e falam de maneira similar ao consumidor alvo, acarretando na empatia deste.
+
+### Quem cria as personalidades
+
+As pessoas aptas a criar personalidade são aquelas que entendem a importancia de <i>personas</i>.
+
+Escritores e <i>designers</i> normalmente são criativos e conseguem trasnmitir a mensagem, normalmente curta, de maneira agradável.
+
+### Construindo a personalidade
+
+#### Escolha o público-alvo
+
+É sempre importante definir o público-alvo, e mesmo possuindo alguém na equipe capaz de desenvolver a personalidade do bot, é necessário procurar <i>feedback</i> de pessoas quem seriam possíveis usuários para saber este bot fala da mesma forma que ele.
+
+Um exemplo do artigo [[4]](#referências-bibliográficas) é que um gerente de <i>marketing</i> de 47 anos não seria de todo o mais adequado a avaliar se um bot voltado para adolescente está apropriado.
+
+#### Qual é a tarefa do bot
+
+Novamente, é necessário destacar que o objetivo do bot é algo que deve ser claro. Saber se ele será genérico ou especialista é relevante de maneira a deixar claro o quão profundo será o seu vocabulário para o seu domínio.
+
+### Tipos de Personalidade
+   
+O artigo descreve que associar as <i>personas</i> do bot com o tipo de personalidade [Myers-Briggs](#referências-bibliiográficas) funciona bem para determinar os pontos fortes e as fraquezas, assim como seus interesses, desagrados e habilidades. Consequentemente, definir como o bot reagirá em certas situações, o tom de voz, se ele terá ações mais introvertidas ou extrovertidas se torna mais fácil.
+
+#### Diversidade e Gênero
+
+A discussão sobre gênero e representatividade também atinge a área de chatbots. De acordo com uma pesquisa feita em 2016 por Maxus Survey[6](#referências-bibliográficas), apesar de 56% dos bots que possuem gênero serem mulheres, 100% dos bot analisados na área de Direito e Finanças são homens, enquanto aqueles bots que são <i>virtual assistants</i> são comumente mulheres.
+
+Estes que bots que são identificados como mulheres possuem uma personalidade atraente, agem de maneira sedutora e mais aberta, enquanto bots que agem em áreas mais "sérias" são predominantemente masculinos.
+
+Uma tendência para alterar essa estatísticas, seria desenvolver o bot sem gênero, cuidando do tom de voz e sotaques, além de suas atitude. Então, mesmo que o bot tenha voz feminina, suas atitudes não deve remeter aos esteriótipos.
+
+
+  
+
+
+# Referências Bibliográficas
+
+>[1. Storytelling and Bot Making](https://chatbotsmagazine.com/storytelling-and-bot-making-5fb1b5eaff9)
+
+>[2. To Build a successful Chatbot Ask These 5 Questions](https://chatbotsmagazine.com/to-build-a-successful-chatbot-ask-these-5-questions-b7fe3776c74c)
+
+>[3. AI won't change companies without great UX](https://hbr.org/2017/04/ai-wont-change-companies-without-great-ux) 
+
+>[4. A guide to developing bot personalities](https://blog.prototypr.io/a-guide-to-developing-bot-personalities-c6eba213d77b)
+
+>[5. Myers-Briggs - 16 Personalities](https://www.16personalities.com/free-personality-test)
+
+>[6. Siri, Cortana, Alexa, Marcus. Do bots really need a gender?](https://medium.com/@HealthinarE/siri-cortana-alexa-marcus-do-bots-really-need-a-gender-b2510ba10197)
