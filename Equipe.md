@@ -5,31 +5,29 @@
 1. Matheus Miranda
 1. Izabela
 1. Bruna Pinos
+1. Arthur Temporim
 
 ## SALIC-ML:
 1. **Felipe Duerno**
 1. Marlon
 1. Alexandre Torres
-
-## API:
-1. **Luciano**
-1. **Marcos Ronaldo**
-1. _nova bolsista_
+1. Luciano
 
 ## DevOps
 1. Edson Ma
 1. **Vitor Falcão**
 1. Victor Moura
 1. Guilherme
-1. Arthur Temporim
 
-## Design / VerSalic
+## Promova Cultura
 1. **Peter**
 1. **Rodrigo Maia**
 1. Fábio Teixera
 1. Eduardo Nunes
 1. Victor Navarro
-1. "joenio e carla"
+1. João Guilherme
+1. Marcos Ronaldo
+1. Francisco
 
 ## Coordenação
 1. **Carla Rocha**
@@ -44,4 +42,3 @@
 ## Governança
 1. **Ricardo Poppi**
 1. Valéssion Brito
-1. Joao Guilherme
