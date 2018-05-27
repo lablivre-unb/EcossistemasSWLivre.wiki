@@ -117,7 +117,6 @@ No livro [Designing Bots](#referências-bibliográficas) de Amir Shevat, existe 
 * Valores: Nada mais é que os valores associados ao bot, tais como: entrerter as pessoas, facilitar sua comunicação...
 
 * Personalidade derivada: O que viria a ser algo a mais ao bot, como ele ser divertido, informal, carinhoso, ou coisas assim que tornariam ele uma pouco mais atraente para o público alvo.
-  
 
 
 # Referências Bibliográficas

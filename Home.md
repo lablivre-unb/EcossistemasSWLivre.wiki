@@ -15,7 +15,7 @@
 
 * Email: https://groups.google.com/d/forum/lappis-minc
 * Chat: https://chat.lappis.rocks/
-* [[MiniLappisConf]]
+* [[MiniLappisConf]]: http://lappis-unb.github.io/minilappisconf
 
 ## Etapa 0 - boot
 
