@@ -86,11 +86,11 @@ Novamente, é necessário destacar que o objetivo do bot é algo que deve ser cl
 
 ### Tipos de Personalidade
    
-O artigo descreve que associar as <i>personas</i> do bot com o tipo de personalidade [Myers-Briggs](#referências-bibliiográficas) funciona bem para determinar os pontos fortes e as fraquezas, assim como seus interesses, desagrados e habilidades. Consequentemente, definir como o bot reagirá em certas situações, o tom de voz, se ele terá ações mais introvertidas ou extrovertidas se torna mais fácil.
+O artigo descreve que associar as <i>personas</i> do bot com o tipo de personalidade Myers-Briggs[[5]](#referências-bibliiográficas) funciona bem para determinar os pontos fortes e as fraquezas, assim como seus interesses, desagrados e habilidades. Consequentemente, definir como o bot reagirá em certas situações, o tom de voz, se ele terá ações mais introvertidas ou extrovertidas se torna mais fácil.
 
 #### Diversidade e Gênero
 
-A discussão sobre gênero e representatividade também atinge a área de chatbots. De acordo com uma pesquisa feita em 2016 por Maxus Survey[6](#referências-bibliográficas), apesar de 56% dos bots que possuem gênero serem mulheres, 100% dos bot analisados na área de Direito e Finanças são homens, enquanto aqueles bots que são <i>virtual assistants</i> são comumente mulheres.
+A discussão sobre gênero e representatividade também atinge a área de chatbots. De acordo com uma pesquisa feita em 2016 por Maxus Survey[[6]](#referências-bibliográficas), apesar de 56% dos bots que possuem gênero serem mulheres, 100% dos bot analisados na área de Direito e Finanças são homens, enquanto aqueles bots que são <i>virtual assistants</i> são comumente mulheres.
 
 Estes que bots que são identificados como mulheres possuem uma personalidade atraente, agem de maneira sedutora e mais aberta, enquanto bots que agem em áreas mais "sérias" são predominantemente masculinos.
 
@@ -98,7 +98,7 @@ Uma tendência para alterar essa estatísticas, seria desenvolver o bot sem gên
 
 ### Definindo a Persona
 
-No livro [Designing Bots](#referências-bibliográficas) de Amir Shevat, existe um <i>template</i> para começar a rascunhar a <i>persona</i> do bot. Este possui os seguintes tópicos:
+No livro Designing Bots[[7]](#referências-bibliográficas) de Amir Shevat, existe um <i>template</i> para começar a rascunhar a <i>persona</i> do bot. Este possui os seguintes tópicos:
 
 * Nome: Nome para o bot.
 
@@ -118,8 +118,100 @@ No livro [Designing Bots](#referências-bibliográficas) de Amir Shevat, existe 
 
 * Personalidade derivada: O que viria a ser algo a mais ao bot, como ele ser divertido, informal, carinhoso, ou coisas assim que tornariam ele uma pouco mais atraente para o público alvo.
 
+## Fluxo de Conversa
 
-# Referências Bibliográficas
+A conversa é o cerne da interação entre o bot e o usuário. Para construí-la, existem várias maneiras, e fica a critério do desenvolvedor. 
+
+Neste tópico, é descrito algumas práticas que não é consenso, mas já foram experimentadas por outros desenvolvedores.
+
+### Desenhando o Fluxo
+
+No estudo de caso de [[8]](#referências-bibliográficas), eles primeiramente desenharam em um quadro brnaco um mapa mental relacionando os objetivos do bot.
+
+![Fluxo Inicial](https://user-images.githubusercontent.com/18364727/40591465-47ce24aa-61e8-11e8-89d0-98e78e06924d.jpeg)
+
+[Estágio inicial do fluxo](https://medium.com/swlh/conversational-ui-principles-complete-process-of-designing-a-website-chatbot-d0c2a5fee376)
+
+Feito isso, eles dividiram as partes funcionais e que possuiam algum padrão ou que era muito atrelado ao obejtivo, aqules que eram para caracterizar um diálogo normal, e os que possuiam alguma informação extra. Ao final, esta divisão ficou da seguinte maneira:
+
+* Opening
+
+* Extra(s)
+
+* Skip(s)
+
+* Core(s)
+
+* Chatter(s)
+
+* Ending 
+
+![Blocos de conversação](https://user-images.githubusercontent.com/18364727/40591486-9dd15908-61e8-11e8-80c2-5f0ad8e9bff4.png)
+
+E a partir destes blocos, criaram-se os scrips de conversação.
+
+Agora, os artigos [[9]](#referências-bibiográficas) e [[10]](#referências-bibliográficas) falam que diagrama é uma forma de se mostrar como se imagina a interação. Segundo o artigo [[9]](#referências-bibliográficas), uma conversa não deve possuir mais de 3 interações, e modelá-los traz uma visão melhor para a escrita do script.
+
+Os diagramas não possuem padrão para escreve-los, mas um coisa em comum é a diferenciação entre o usuário e o bot.
+
+Neste diagrama, ele utiliza a diferenciação tanto por cor, quanto por formato, e mostra quando existe validação e armazenamento de dados.
+
+![diagrama1](https://user-images.githubusercontent.com/18364727/40620017-a4031124-626d-11e8-943a-e7fe2bd7f705.png)
+
+[Fluxo do RestaurantBot](https://chatbotslife.com/dialogflow-restaurant-bot-tutorial-d29b665eb975)
+
+Já nesse caso, não foi definido as validações e armazenamento, mas continuou-se com as ramificações para cada ação que deve ser tomada.
+
+![diagrama2](https://user-images.githubusercontent.com/18364727/40620015-a3d83922-626d-11e8-906d-0784886eca01.png)
+
+[Fluxo Simples](https://chatbotsmagazine.com/building-great-bots-an-enterprise-chatbot-methodology-c89aa188da2f)
+
+
+### Scripts
+
+Algumas práticas adotadas para a construção do scripts são:
+
+#### O bot deve iniciar a conversa
+
+Sempre que houver uma nova conversa, o bot deve iniciá-la, deixando claro suas capacidades e seus objetivos. Não se deve esperar que o usuário inicie a conversa. Use a primeira mensagem também para sugerir o que o usuário deve fazer primeiro. [[12]](#referências-bibliográficas)
+
+As mensagens de boas vindas/ introdução não devem ter mais de 160 caracteres. [[11]](#referências-bibliográficas)
+
+
+#### Parágrafos ou Frases?
+
+As pessoas não costumam conversar em parágrafos, ao invés utiliza-se frases simples. Normalmente os usuários não ficam entretidos com o bot quando se deparam com mensagens grandes. Assim, é preferível separar a fala do bot em diversas sentenças. [[8]](#referências-bibliográficas)
+
+Algo importante a se considerar é o intervalo de tempo entre as mensagens. Este deve ser proporcional ao tempo de leitura da mensagem anterior, para evitar que as mensagens cheguem ao mesmo tempo, ou que demore muito para aparecer. [[14]](#referências-bibliográficas)
+
+
+#### Direcione as respostas
+
+Direcionar as respostas é uma forma de evitar que o usuário escreva algo que o bot não suporta. Ao invés de perguntar algo como "Sobre o que você gostaria de falar?", pergunte "Você gostaria de falar sobre o clima de hoje ou  de amanhã?", sempre algo que leve para algum dos fluxos pré-estabelicidos. [[8]](#referências-bibliográficas)
+
+Porém, deve-se ter cuidado de não construir frases que sejam ambíguas.
+
+#### Continue e Controle a Interação
+
+Após fornecer o conteúdo que o usuário deseja, forneça o próximo passo, aquilo que pode estar relacionado e que possivelmente seria um incremento para o usuário. [[12]](#referências-bibliográficas)
+
+#### Feedbacks e Erros
+
+Coletar feedbacks tanto positivos quanto negativos é uma parte importante para a evolução bot, então deve-se criar um script dedicado a esta parte.
+
+Quanto aos erros, em [[7]](#referências-bibliográficas), existem 4 categorias de erros e como lidar:
+
+* <i>Chitchat</i>: são entradas aceitas, que não são relevantes para a conversa, mas são boas para reconhecer.
+
+* <i>Entity extration issues</i>: entradas inválidas que aconteceram enquanto era analisadas outras informações fornecidas pelo usuário.
+
+* Abuso: entradas como ofensas, palavrões e discurssos de ódio.
+
+* Genéricos: mensagens de erros que devem ser mostradas que não se encaixam em outra categoria.
+
+
+
+## Referências Bibliográficas
 
 >[1. Storytelling and Bot Making](https://chatbotsmagazine.com/storytelling-and-bot-making-5fb1b5eaff9)
 
@@ -133,4 +225,18 @@ No livro [Designing Bots](#referências-bibliográficas) de Amir Shevat, existe 
 
 >[6. Siri, Cortana, Alexa, Marcus. Do bots really need a gender?](https://medium.com/@HealthinarE/siri-cortana-alexa-marcus-do-bots-really-need-a-gender-b2510ba10197)
 
-> Designing Bots - Creating Conversational Experiences, Amir Shevat
+>7. Designing Bots - Creating Conversational Experiences, Amir Shevat
+
+> [8. conversational UI Principles Complete process of Designing a Website Chatbot](https://medium.com/swlh/conversational-ui-principles-complete-process-of-designing-a-website-chatbot-d0c2a5fee376)
+
+>[9. Building Great Bots an Enterprise Chatbot Methodology](https://chatbotsmagazine.com/building-great-bots-an-enterprise-chatbot-methodology-c89aa188da2f)
+
+>[10. Dialogflow Restaurant bot Tutorial](https://chatbotslife.com/dialogflow-restaurant-bot-tutorial-d29b665eb9i5)
+
+>[11. Conversational UX Design. All Facebook Messenger Bots Interactions](https://chatbotsmagazine.com/cheat-sheet-all-facebook-chatbot-interactions-4b14e4e00178)
+
+>[12. The Bot Playbook ](https://chatbotsmagazine.com/the-bot-playbook-7bb6d181a6a9)
+
+>[13. Designing chatbots - A step by step guide with example](https://uxdesign.cc/how-to-design-a-robust-chatbot-interaction-8bb6dfae34fb)
+
+>[14. 6 User Experience Tips for Designing Your Best Chatbot](https://chatbotsmagazine.com/6-tips-for-designing-your-best-chatbot-591aba9c9eff)
