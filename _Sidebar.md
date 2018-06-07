@@ -14,6 +14,7 @@
 
 ## Conteúdo Extra
  * [Estudo sobre ferramentas de bots](Estudo-sobre-ferramentas-de-bots)
+ * [Estudo sobre melhores práticas de bot](Estudo-sobre-melhores-práticas-de-bots)
  * [Acessando banco de dados via VPN](Acessando-banco-de-dados-via-VPN)
 
 
