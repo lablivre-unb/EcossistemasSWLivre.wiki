@@ -68,7 +68,7 @@ Um exemplo, citado pelo artigo, desta estratégia aplicada são lojas de roupas 
 
 ### Quem cria as personalidades
 
-As pessoas aptas a criar personalidade são aquelas que entendem a importancia de <i>personas</i>.
+As pessoas aptas a criar personalidade são aquelas que entendem a importância de <i>personas</i>.
 
 Escritores e <i>designers</i> normalmente são criativos e conseguem trasnmitir a mensagem, normalmente curta, de maneira agradável.
 
