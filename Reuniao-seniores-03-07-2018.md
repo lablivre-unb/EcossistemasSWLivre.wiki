@@ -1,6 +1,6 @@
-Reunião Lappis Minc
+# Reunião Lappis Minc
 
--> Bot
+## Bot
 
 Expertise — trabalhar com o texto, contato humano. Necessidade de um outro perfil.. 
 1 vaga — comunicação, jornalismos
@@ -25,7 +25,8 @@ Expertise — trabalhar com o texto, contato humano. Necessidade de um outro per
 
 
 
->>>> Promova Cultura
+## Promova Cultura
+
 Terminando a primeira ideia
 Colocar no contexto do minc (dataviz)
 Metodologia
@@ -35,7 +36,7 @@ Joao
 Colocar datas para publico externo
 Eventos fora (metas)
 
->>> ML
+## ML
 Indicadores — 
 Roadmap
 
