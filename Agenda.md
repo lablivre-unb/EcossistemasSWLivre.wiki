@@ -1,3 +1,6 @@
+## Julho 2018
+
+ * 04/07, terça-feira[[Reuniao Seniores/Plenos|Reuniao-seniores-03-07-2018]]
 ## Março 2018
 
   * 12.03, segunda-feira: [[Reunião CHATBOT|Reuniao-12-03-2018-CHATBOT]]
