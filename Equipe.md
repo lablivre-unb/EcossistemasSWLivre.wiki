@@ -3,32 +3,37 @@
 ## Chatbot
 1. **Matheus Faria**
 1. Matheus Miranda
-1. Guilherme
+1. Gabriela
+1. Navarro
 1. Bruna Pinos
 1. Arthur Temporim
 
 ## SALIC-ML:
-1. **Felipe Duerno**
+### Salic-datascience
+1. **Daniel** 
+1. Felipe Duerno
 1. Marlon
+1. Kamilla 
 1. Alexandre Torres
+
+### Salic-arquitetura
+1. **Joenio** 
 1. Luciano
 1. Moura
-1. Fabio
 
 ## DevOps
 1. Edson Ma
-1. **Vitor Falcão**
-1. Navarro
-
 
 ## Promova Cultura
 1. **Peter**
 1. **Rodrigo Maia**
-1. Eduardo Nunes
 1. João Guilherme
 1. Marcos Ronaldo
+1. Vitor Falcão
+1. Guilherme
 1. Francisco
-1. Anie
+1. Ania
+1. Eduardo Nunes
 
 ## Coordenação
 1. **Carla Rocha**
