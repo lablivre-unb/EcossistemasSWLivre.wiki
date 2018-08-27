@@ -3,11 +3,7 @@ Planejamento referente à Etapa II do projeto (Setembro 2018 à Novembro 2018)
 ## Metas Estratégicas
 * Apoiar tríade de atendimento da Lei Rouanet, em caráter de urgência
 * Iniciar processo de aceleração da análise de resultados
-* ~~Identificar grau de complexidade da prestação de contas de projetos em análise de resultados~~
 * Solidificar atividades colaborativas Lappis + SEFIC + CGTEC
-* ~~Iniciar o processo de transferência de tecnologias e conhecimentos para as equipes do MinC~~
-* ~~Sistematizar refinamento e homologação de produtos~~
-
 
 
 
@@ -16,7 +12,7 @@ Planejamento referente à Etapa II do projeto (Setembro 2018 à Novembro 2018)
 
 ### Assistente virtual
 * Plano de transição/transferência de conhecimento
-* Colocar a Taís em produção
+* Colocar a Taís em produção -> até 24/09
 * Criar plano de entrega contínua
 * Ampliar conteúdo da Taís em beta-teste
     * Preenchimento Propostas 
