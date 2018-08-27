@@ -1,6 +1,12 @@
 Planejamento referente à Etapa II do projeto (Setembro 2018 à Novembro 2018)
 
 ## Metas Estratégicas
+* Apoiar tríade de atendimento da Lei Rouanet, em caráter de urgência
+* Identificar grau de complexidade da prestação de contas de projetos em análise de resultados
+* Iniciar o processo de transferência de tecnologias e conhecimentos para as equipes do MinC
+
+
+
 
 
 ## Épicas
