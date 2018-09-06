@@ -34,7 +34,8 @@
 
 ## Etapa 3 - E3
 
-* [[Metas e objetivos do projeto - Etapa 3|Metas-Etapa-3]] (Julho 2018 à Outubro 2018)
+* [[Metas e objetivos do projeto - Etapa 3|Planejamento-Estratégico-Etapa-III]] (Julho 2018 à Outubro 2018)
+* [Material Acompanhamento Entrega II (relatório, anexos, apresentação etc)](https://github.com/lappis-unb/EcossistemasSWLivre/blob/master/Relatorios/R3/RELAT%C3%93RIO%20ETAPA%203.pdf)
 
 ## Etapa 4 - E4
 
