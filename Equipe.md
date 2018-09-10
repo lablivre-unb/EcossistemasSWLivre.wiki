@@ -7,6 +7,7 @@
 1. Navarro
 1. Bruna Pinos
 1. Arthur Temporim
+1. Paloma Mamede
 
 ## SALIC-ML:
 ### Salic-datascience
@@ -17,11 +18,11 @@
 1. Alexandre Torres
 
 ### Salic-arquitetura
-1. **Joenio** 
-1. Luciano
+1. **Luciano**
 1. Moura
 
 ## DevOps
+1. **Joenio** 
 1. Edson Ma
 
 ## Promova Cultura
@@ -47,4 +48,4 @@
 
 ## Governança
 1. **Ricardo Poppi**
-1. Valéssion Brito
+1. Valéssio Brito
