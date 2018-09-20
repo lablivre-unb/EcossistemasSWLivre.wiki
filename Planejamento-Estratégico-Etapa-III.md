@@ -1,4 +1,4 @@
-Planejamento referente à Etapa II do projeto (Setembro 2018 à Novembro 2018)
+Planejamento referente à Etapa II do projeto (Outubro 2018 à Novembro 2018)
 
 ## Metas Estratégicas
 * Apoiar tríade de atendimento da Lei Rouanet, em caráter de urgência
@@ -11,14 +11,15 @@ Planejamento referente à Etapa II do projeto (Setembro 2018 à Novembro 2018)
 ## Épicas
 
 ### Assistente virtual
-* Plano de transição/transferência de conhecimento
 * Colocar a Taís em produção -> até 24/09
-* Criar plano de entrega contínua
+* Monitorar a Taís em produção
+    * Automatizar monitoria com ferramenta de analytics
+* Evoluir o motor de treinamento e inteligência da Taís
+* Formalizar plano de entrega contínua
+    * Acompanhar beta-teste
 * Ampliar conteúdo da Taís em beta-teste
-    * Preenchimento Propostas 
-      OU
-    * Visão Geral do Fluxo
-
+    * Solicitar lista de tópicos ao MinC
+    * Adicionar definições dessess tópicos à base de conhecimento da Taís
 
 ### Salic ML 
 * Plano de integração
