@@ -109,7 +109,7 @@ Na reunião de planejamento estratégico foram estabelecidos os seguintes objeti
 
 ### 1. Integrar o ML no Salic, 2. Colocar o ML em produção e 3. Monitorar a ML em produção
 
-A primeira versão do relatório de complexidade foi completada no final de Outubro. Estável o suficiente para iniciar a integração com o SALIC. Entretanto, a sobrecarga de tarefas urgentes ocupou a equipe de técnicos da CGTEC de tal forma que a subida em produção foi adiada. Com isso, todas as atividades relacionadas foram colocadas em espera.
+A primeira versão do relatório de complexidade foi completada no final de Outubro. Estável o suficiente para iniciar a integração com o SALIC. Esse serviço acessa o banco de dados do Salic tanto para realizar o treinamento dos modelos, quanto para estimar as métricas dos projetos. Foi diagnosticado pela CGTEC um alto volume de requisições ao banco do salic (pois além do salic, o versalic também acessa o banco). Por esse motivo, além da sobrecarga de tarefas urgentes ocupou a equipe de técnicos da CGTEC,  a subida em produção foi adiada. Com isso, todas as atividades relacionadas foram colocadas em espera.
 
 ### 4. Acurácia dos modelos
 Realizamos uma série de estudos para testar distribuições de probabilidade que gerassem modelos de "estereótipo vs. outlier" mais precisos. Definimos o limiar de outlier em 5% e comparamos as seguintes distribuições de probabilidade: Log-Normal, Gammma, KDE-Gauss com a distribuição gaussiana usada até então. Tudo isso em conjunto com o algoritmo de comparação "Lof".
