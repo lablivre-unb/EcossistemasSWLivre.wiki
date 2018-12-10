@@ -45,6 +45,44 @@ de acordo com o cronograma, no período citado.
 
 # SALIC-ML
 
+## Objetivos
+
+Na reunião de planejamento estratégico foram estabelecidos os seguintes objetivos:
+
+1. Integrar o ML no Salic
+2. Colocar o ML em produção
+3. Monitorar a ML em produção
+4. Evoluir a acurácia dos modelos
+5. Formalizar o plano de Entrega Continua - modelo workshop
+6. Sistema de Recomendação com base em Indicadores de Complexidade
+7. Sistema de Recomendação com base na Recomendação de projetos similares
+
+## Avanços/Resultados
+
+### 1. Integrar o ML no Salic, 2. Colocar o ML em produção e 3. Monitorar a ML em produção
+
+A primeira versão do relatório de complexidade foi completada no final de Outubro. Estável o suficiente para iniciar a integração com o SALIC. Entretanto, a sobrecarga de tarefas urgentes ocupou a equipe de técnicos da CGTEC de tal forma que a subida em produção foi adiada. Com isso, todas as atividades relacionadas foram colocadas em espera.
+
+### 4. Acurácia dos modelos
+Realizamos uma série de estudos para testar distribuições de probabilidade que gerassem modelos de "estereótipo vs. outlier" mais precisos. Definimos o limiar de outlier em 5% e comparamos as seguintes distribuições de probabilidade: Log-Normal, Gammma, KDE-Gauss com a distribuição gaussiana usada até então. Tudo isso em conjunto com o algoritmo de comparação "Lof".
+
+De forma geral, KDE-Gauss foi a mais precisa porém alguns indicadores de complexidade renderam resultados mais precisos com outras distribuições. O detalhe dos estudos para cada métrica está disponível aqui:
+
+- https://github.com/lappis-unb/salic-ml/blob/master/notebooks/report/analysis_of_approved_funds.ipynb
+- https://github.com/lappis-unb/salic-ml/blob/master/notebooks/report/analysis_of_common_items.ipynb
+- https://github.com/lappis-unb/salic-ml/blob/master/notebooks/report/analysis_of_common_items.ipynb
+- https://github.com/lappis-unb/salic-ml/blob/master/notebooks/report/analysis_of_items_price.ipynb
+- https://github.com/lappis-unb/salic-ml/blob/master/notebooks/report/analysis_of_items_receipts_ratio.ipynb
+- https://github.com/lappis-unb/salic-ml/blob/master/notebooks/report/analysis_of_new_providers.ipynb
+- https://github.com/lappis-unb/salic-ml/blob/master/notebooks/report/analysis_of_number_of_items.ipynb
+- https://github.com/lappis-unb/salic-ml/blob/master/notebooks/report/analysis_of_number_of_receipts.ipynb
+- https://github.com/lappis-unb/salic-ml/blob/master/notebooks/report/analysis_of_proponent_projects.ipynb
+- https://github.com/lappis-unb/salic-ml/blob/master/notebooks/report/analysis_of_raised_funds.ipynb
+- https://github.com/lappis-unb/salic-ml/blob/master/notebooks/report/analysis_of_verified_and_raised_funds_ratio.ipynb
+- https://github.com/lappis-unb/salic-ml/blob/master/notebooks/report/analysis_of_verified_funds.ipynb
+
+O próximo passo é implementar as técnicas identificadas nesses estudos na ferramenta de diagnóstico de complexidade.
+
 
 
 ------
