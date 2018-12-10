@@ -83,6 +83,19 @@ De forma geral, KDE-Gauss foi a mais precisa porém alguns indicadores de comple
 
 O próximo passo é implementar as técnicas identificadas nesses estudos na ferramenta de diagnóstico de complexidade.
 
+### 5. Formalizar o plano de Entrega Continua - modelo workshop e 6. Sistema de Recomendação com base em Indicadores de Complexidade
+A dinâmica de entrega contínua funcionou particularmente bem com os dois workshops realizados onde pudemos apresentar as evoluções parciais à equipe da SEFIC e validar a fundo estas evoluções.
+
+Ficou clara a necessidade de separar o diagnóstico de complexidade em duas partes: **complexidade da análise de resultado**, com a maioria das métricas trabalhadas até então, e **saúde do projeto**, com métricas que fazem mais sentido na fase de acessibilidade. 
+
+Nos aprofundamos na complexidade da análise de resultado, refatorando e recombinando algumas métricas. Também identificamos uma nova métrica, que considera a quantidade de comprovantes para cada tipo de transação financeira realizada durante a execução. A versão mais recente da página de diagnóstico contém as seguintes métricas:
+
+![Diagnóstico de complexidade de análise](https://user-images.githubusercontent.com/13748586/49753066-63d68880-fc99-11e8-9a8f-7cf60503aaa0.png)
+
+Tivemos também a oportunidade de identificar dimensões que podem ser parametrizadas para acelerar a análise de objeto. Essas dimensões serão investigadas nas próximas etapas do projeto.
+
+### 7. Sistema de Recomendação com base na Recomendação de projetos similares
+
 
 
 ------
