@@ -30,8 +30,9 @@
 
 ## Coordenação
 1. **Carla Rocha**
+1. Hilmer Neri (fundador)
 1. Fábio Mendes
-1. Lilian
+1. Lilian Lima
 1. Joenio Costa
 1. Rodrigo Maia
 1. Ricardo Poppi
